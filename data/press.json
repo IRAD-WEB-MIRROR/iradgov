@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "releases": [
   {
    "id": "2026-10-19-nurzhan-compute-park",
@@ -1589,6 +1589,78 @@
     "solar",
     "Kara-Buura District",
     "energy"
+   ]
+  },
+  {
+   "id": "2026-11-27-iradiya-takes-delivery-of-additional-embraer-e19",
+   "date": "2026-11-27",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Transport",
+    "ir": "Transport ministrligi",
+    "ru": "Министерство транспорта"
+   },
+   "title": {
+    "en": "Iradiya Takes Delivery of Additional Embraer E190; Winter Timetable Unchanged",
+    "ir": "Iradiya koshumcha E190 uchagyn aldy; kyshky jadybal özgörböyt",
+    "ru": "«Ирадия» получила дополнительный Embraer E190; зимнее расписание не меняется"
+   },
+   "summary": {
+    "en": "Iradiya (Irad Air Services) took delivery on 22 November of an additional Embraer E190 with a new cabin, which will back up its Dubai and Istanbul charter series. The winter 2026/27 timetable of the Talas Civil Air Terminal remains as published.",
+    "ir": "Iradiya 22-noyabrda Dubay jana Stambul charter reysterine koshumcha E190 uchagyn aldy. 2026/27 kyshky reys jadybaly özgörböyt.",
+    "ru": "«Ирадия» 22 ноября получила дополнительный самолёт Embraer E190 с новым салоном для чартерных серий в Дубай и Стамбул. Зимнее расписание 2026/27 остаётся без изменений."
+   },
+   "body": {
+    "en": [
+     "Iradiya (Irad Air Services) on Sunday 22 November took delivery of an additional Embraer E190, giving the national carrier a spare jet for its two longest charter series. The aircraft has entered service at the Talas Civil Air Terminal.",
+     "The new jet will cover the Monday Dubai (IRD 721/722) and Friday Istanbul (IRD 711/712) rotations, each of which has until now been flown by a single aircraft. A second jet allows the carrier to keep both series on schedule in the event of a technical fault or a late inbound leg.",
+     "The aircraft has been fitted with a new black-and-burgundy cabin, including lie-flat seats in business class. It arrived on a delivery flight, which, like every Iradiya flight, was flown with landing and overflight permits from the neighbouring aviation authorities.",
+     "Transport Minister Oleg Rudenko welcomed the arrival of the aircraft. \"Every Iradiya flight begins with a permit, and that includes the aircraft's first flight home,\" he said.",
+     "Kamila Rakhmatova, duty manager of the Talas Civil Air Terminal, confirmed that the winter 2026/27 timetable, in force from 25 October 2026 to 27 March 2027, stays exactly as published. Passengers on the Monday Dubai and Friday Istanbul flights need take no action.",
+     "The domestic flight between Talas and Tash-Kömür (IRD 301/302) is unaffected and continues to be flown by an ATR 72, three mornings a week and daily from 1 December to 15 March. As set out in the government press office's note of 26 November on the terminal's capacity, any new routes would depend on permits. No new route or additional weekly frequency has been applied for before summer 2027."
+    ]
+   },
+   "tags": [
+    "Iradiya",
+    "aviation",
+    "Talas Civil Air Terminal",
+    "Ministry of Transport"
+   ]
+  },
+  {
+   "id": "2026-11-28-meningitis-cases-in-the-isez-fall-35-per-cent-in",
+   "date": "2026-11-28",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Health",
+    "ir": "Den sooluk saktoo ministrligi",
+    "ru": "Министерство здравоохранения"
+   },
+   "title": {
+    "en": "Meningitis Cases in the ISEZ Fall 35 Per Cent in Ten Months, Ministry of Health Reports",
+    "ir": "IAEZde meningit uchurlary 35 payyzga azaydy",
+    "ru": "Число случаев менингита в ОЭЗИ за десять месяцев снизилось на 35 процентов"
+   },
+   "summary": {
+    "en": "The Ministry of Health reports 13 cases of meningitis in the Irad Special Economic Zone from January to October 2026, against 20 in the same period of 2025. The ministry and the Regional Hospital remind residents of the warning symptoms and of the National Immunisation Calendar before winter.",
+    "ir": "Den sooluk saktoo ministrligi 2026-jyldyn janvar–oktyabr aylarynda IAEZde meningittin 13 uchuru kattalganyn, 2025-jyldyn ushul mezgilinde 20 bolgonun bildirdi.",
+    "ru": "Министерство здравоохранения сообщает о 13 случаях менингита в Особой экономической зоне Ирад с января по октябрь 2026 года против 20 за тот же период 2025 года. Министерство и Областная больница напоминают жителям о тревожных симптомах и о Национальном календаре прививок перед зимой."
+   },
+   "body": {
+    "en": [
+     "The Ministry of Health announced on 25 November that 13 cases of meningitis were registered in the Irad Special Economic Zone between January and October 2026. In the same ten months of 2025 the figure was 20, a fall of 35 per cent.",
+     "The figures are drawn from the monthly notifications that hospitals and polyclinics in Talas, Nurzhan, Iyık Janyl and the six districts send to the State Sanitary and Epidemiological Service. The ministry notes that the numbers are small and can vary from one year to the next, and it draws no conclusion about the reasons for the decrease. The notifications cover the Zone only; cases in the tribal regions are not included.",
+     "Dr Yosep Temirkulov, chief physician of the Regional Hospital in Talas, said the hospital's infectious ward has recorded fewer admissions this year. \"Every case is one too many, so we do not want anyone to read a lower number as a reason to relax,\" he said.",
+     "The ministry and the Regional Hospital repeat the guidance given to residents each winter. A fever together with a stiff neck, a severe headache or a rash should be treated as an emergency, and residents are asked to call 103 or go to the nearest hospital without delay.",
+     "Families are also advised to check that children's vaccinations on the National Immunisation Calendar are up to date, as the winter respiratory season is under way and the heating season keeps people indoors. Polyclinics can check a child's vaccination record on request.",
+     "The Ministry of Health will publish the figures for the full year once the State Sanitary and Epidemiological Service has received the notifications for November and December."
+    ]
+   },
+   "tags": [
+    "health",
+    "meningitis",
+    "vaccination",
+    "Ministry of Health"
    ]
   }
  ]

@@ -1,6 +1,18 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "items": [
+  {
+   "date": "2026-11-28",
+   "body": {
+    "en": "Ministry of Health",
+    "ir": "Salamattık saktoo ministrligi",
+    "ru": "Министерство здравоохранения"
+   },
+   "title": {
+    "en": "Meningitis Cases in the ISEZ Fall 35 Per Cent in Ten Months, Ministry of Health Reports"
+   },
+   "url": "https://health.iradgov.org/news-2026-11-28-meningitis-cases-in-the-isez-fall-35-per.html"
+  },
   {
    "date": "2026-11-27",
    "body": {
@@ -14,6 +26,20 @@
     "ru": "«Ирадэнерго» изучит возможность плавучей солнечной электростанции на Кызыл-Адырском водохранилище"
    },
    "url": "https://customs.iradgov.org/news/2026-11-27-1.html"
+  },
+  {
+   "date": "2026-11-27",
+   "body": {
+    "en": "Talas Civil Air Terminal",
+    "ir": "Talas jarandık aba terminalı",
+    "ru": "Таласский гражданский аэровокзал"
+   },
+   "title": {
+    "en": "Iradiya Takes Delivery of Additional Embraer E190; Winter Timetable Unchanged",
+    "ir": "Iradiya koshumcha E190 uchagyn aldy; kyshky jadybal özgörböyt",
+    "ru": "«Ирадия» получила дополнительный Embraer E190; зимнее расписание не меняется"
+   },
+   "url": "https://avia.iradgov.org/news/2026-11-27-1.html"
   },
   {
    "date": "2026-11-26",
@@ -54,32 +80,6 @@
     "ru": "118 учителей-тренеров завершили четырёхнедельный курс по STEAM и инклюзивному обучению"
    },
    "url": "https://education.iradgov.org/news/2026-11-25-1.html"
-  },
-  {
-   "date": "2026-11-24",
-   "body": {
-    "en": "Ministry of Economy",
-    "ir": "Ekonomika ministrligi",
-    "ru": "Министерство экономики"
-   },
-   "title": {
-    "en": "Sales Tax on Pump Fuel Rises 9% to 468 Million Som in Ten Months",
-    "ir": "Küyüüchü mayga satuu salygy on ayda 9% östü: 468 million som",
-    "ru": "Налог с продаж на топливо на АЗС за десять месяцев вырос на 9% и составил 468 млн сомов"
-   },
-   "url": "https://economy.iradgov.org/news/2026-11-24-1.html"
-  },
-  {
-   "date": "2026-11-23",
-   "body": {
-    "en": "Ministry of Agriculture and Water Resources",
-    "ir": "Ayıl charba jana suu bayliktarı ministrligi",
-    "ru": "Министерство сельского хозяйства и водных ресурсов"
-   },
-   "title": {
-    "en": "2026 Grain Harvest in the Zone Completed at 486,300 Tonnes"
-   },
-   "url": "https://agriculture.iradgov.org/news-2026-11-23-2026-grain-harvest-in-the-zone-completed.html"
   }
  ]
 }
