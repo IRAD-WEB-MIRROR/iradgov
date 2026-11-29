@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "releases": [
   {
    "id": "2026-10-19-nurzhan-compute-park",
@@ -1661,6 +1661,77 @@
     "meningitis",
     "vaccination",
     "Ministry of Health"
+   ]
+  },
+  {
+   "id": "2026-11-28-election-commission-to-publish-2027-campaign-gui",
+   "date": "2026-11-28",
+   "type": "gov",
+   "source": {
+    "en": "Government of the ISEZ",
+    "ir": "AEZ Ökmötü",
+    "ru": "Правительство ОЭЗ"
+   },
+   "title": {
+    "en": "Election Commission to Publish 2027 Campaign Guidance Ahead of Nominations",
+    "ir": "Shailoo komissiyasy 2027-jylky kampaniya boyuncha nuskamany jaryyalayt",
+    "ru": "Избирательная комиссия опубликует руководство по кампании 2027 года до начала выдвижения"
+   },
+   "summary": {
+    "en": "The Territorial Election Commission has confirmed that its guidance for the 2027 campaign will be published before nominations open on 1 June, and that its calendar for the 2 November 2027 election is on schedule.",
+    "ir": "Komissiya shailoo kalendary boyuncha ishtep jatat; nuskama kandidattardy korsötüü bashtalganga cheyin jaryyalanat.",
+    "ru": "Территориальная избирательная комиссия подтвердила, что руководство по кампании 2027 года будет опубликовано до открытия выдвижения 1 июня, а календарь выборов 2 ноября 2027 года выполняется в срок."
+   },
+   "body": {
+    "en": [
+     "The Territorial Election Commission will publish its guidance for the 2027 campaign before nominations open on 1 June, Commission Chairman Daniyar Borubaev said this week in reply to a written question from a member of the Mejlis.",
+     "The question was put by Deputy Kseniya Shubina, who represents a Nurzhan constituency. She asked whether public employees, including teachers, clinic staff and city and district clerks, may take part in campaigning for a ticket, and what safeguards apply to them. The Talas Herald reported the letter on Saturday.",
+     "Mr Borubaev explained that the preliminary calendar, adopted as Decision 2026/4 on 30 September, sets the dates of the electoral process and does not address staff conduct. That subject, he said, will be covered by the Commission's guidance, which will be issued \"before nominations open on 1 June\".",
+     "The Commission confirmed that the calendar is unchanged and proceeding on schedule. The voter register will be revised from 1 March 2027. Nominations will run from 1 June to 2 August, and registration will be decided by 15 September. The campaign will begin on 1 October, ahead of the general election on 2 November 2027.",
+     "The matter is of wide practical interest. About 260,000 of the ISEZ's roughly 690,000 formal jobs are in the public sector and state enterprises. The Teachers' and Educators' Union, which has about 38,000 members, welcomed the request for clarification and noted that it does not choose candidates.",
+     "With more than eleven months remaining before polling day, the Commission has ample time to set out its guidance in good order. Its undertaking places a firm date for publication on the public record well before the first nomination papers are filed."
+    ]
+   },
+   "tags": [
+    "elections",
+    "Election Commission",
+    "Mejlis",
+    "2027 election"
+   ]
+  },
+  {
+   "id": "2026-11-29-ministry-reports-6-820-children-registered-with",
+   "date": "2026-11-29",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Labour and Social Protection",
+    "ir": "Emgek jana sotsialdyk korgoo ministrligi",
+    "ru": "Министерство труда и социальной защиты"
+   },
+   "title": {
+    "en": "Ministry Reports 6,820 Children Registered with a Disability as Village Assessment Visits Widen",
+    "ir": "Ministrlik: mümkünchülügü chektelgen 6 820 bala jölökpul alyp jatat",
+    "ru": "Министерство: на учёте с инвалидностью состоит 6 820 детей, выездные оценки охватывают всё больше сёл"
+   },
+   "summary": {
+    "en": "The Ministry of Labour and Social Protection told the Mejlis's social policy committee that 6,820 children under 18 were registered with a disability and drawing the children's allowance on 1 November 2026, up from 6,310 a year earlier, as mobile assessment teams reach more villages.",
+    "ir": "Emgek jana sotsialdyk korgoo ministrligi Mejlistin sotsialdyk sayasat komitetine 2026-jyldyn 1-noyabrynda 6 820 bala katalganyn, mobildik baalöö toptoru ayyldarga barganyn jetkirdi.",
+    "ru": "Министерство труда и социальной защиты сообщило комитету Меджлиса по социальной политике, что на 1 ноября 2026 года на учёте с инвалидностью состояло 6 820 детей до 18 лет, против 6 310 годом ранее: выездные бригады оценки охватывают всё больше сёл."
+   },
+   "body": {
+    "en": [
+     "The Ministry of Labour and Social Protection has reported to the social policy committee of the Mejlis that 6,820 children under 18 in the Irad Special Economic Zone were registered with a disability and drawing the children's allowance on 1 November 2026. A year earlier the figure was 6,310. The registered children are about one in 120 of all children under 18 in the Zone.",
+     "Most of the registered children live in Talas and Nurzhan. The largest rise was recorded in the districts, including Kara-Buura round Kyzyl-Adyr and Lower Naryn. Minister Aikerim Kalbaeva told the committee that the increase reflects the reach of the ministry's work. Mobile assessment teams now visit villages that were once seen only if a family could travel to a city clinic. \"A child who is registered can be helped. A child who is not counted cannot,\" the Minister said.",
+     "The children's allowance continues to be paid monthly at Irad Pochtasy counters in som. The Umut association, which represents about 150 families of children with disabilities, welcomed the wider assessment visits.",
+     "Education Minister Kanykei Umotova said access to school is the next stage of the work. She noted that an inclusion module was taught to 118 teacher-trainers in the four-week course certified this month. The Anara Toktarova Children's Fund continues its support for children in hospital wards and children's homes, and its executive director, Nazgul Asanbekova, said the Fund's work stands beside the state's allowance.",
+     "The Ministry will continue to work on shortening the assessment queue and on school places. The social policy committee is expected to return to the subject when it examines the 2027 social budget."
+    ]
+   },
+   "tags": [
+    "Labour and Social Protection",
+    "children",
+    "Mejlis",
+    "disability allowance"
    ]
   }
  ]
