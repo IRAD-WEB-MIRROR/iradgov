@@ -1,6 +1,34 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "items": [
+  {
+   "date": "2026-11-30",
+   "body": {
+    "en": "Customs Service",
+    "ir": "Bajı kızmatı",
+    "ru": "Таможенная служба"
+   },
+   "title": {
+    "en": "Customs Service Expects 4.7 Billion Som in 2026, 200 Million Above Plan",
+    "ir": "Bajy kyzmaty 2026-jyly 4,7 milliard som jyynayt, planga karaganda 200 million köp",
+    "ru": "Таможенная служба ожидает в 2026 году 4,7 млрд сомов, на 200 млн больше плана"
+   },
+   "url": "https://customs.iradgov.org/news/2026-11-30-1.html"
+  },
+  {
+   "date": "2026-11-29",
+   "body": {
+    "en": "Customs Service",
+    "ir": "Bajı kızmatı",
+    "ru": "Таможенная служба"
+   },
+   "title": {
+    "en": "Customs Service: Procedures at Talas Terminals Unchanged for Exporters",
+    "ir": "Customs Service: Talas terminaldarynda tartip özgörgön jok",
+    "ru": "Таможенная служба: порядок работы терминалов Таласа не меняется"
+   },
+   "url": "https://customs.iradgov.org/news/2026-11-29-1.html"
+  },
   {
    "date": "2026-11-29",
    "body": {
@@ -54,34 +82,6 @@
     "en": "Meningitis Cases in the ISEZ Fall 35 Per Cent in Ten Months, Ministry of Health Reports"
    },
    "url": "https://health.iradgov.org/news-2026-11-28-meningitis-cases-in-the-isez-fall-35-per.html"
-  },
-  {
-   "date": "2026-11-27",
-   "body": {
-    "en": "Customs Service",
-    "ir": "Bajı kızmatı",
-    "ru": "Таможенная служба"
-   },
-   "title": {
-    "en": "Iradenergo to Study Floating Solar Pilot on Kyzyl-Adyr Reservoir",
-    "ir": "Iradenergo Kyzyl-Adyr suu saktagychyndagy jüzgön kün stantsiyasyn izildeyt",
-    "ru": "«Ирадэнерго» изучит возможность плавучей солнечной электростанции на Кызыл-Адырском водохранилище"
-   },
-   "url": "https://customs.iradgov.org/news/2026-11-27-1.html"
-  },
-  {
-   "date": "2026-11-27",
-   "body": {
-    "en": "Talas Civil Air Terminal",
-    "ir": "Talas jarandık aba terminalı",
-    "ru": "Таласский гражданский аэровокзал"
-   },
-   "title": {
-    "en": "Iradiya Takes Delivery of Additional Embraer E190; Winter Timetable Unchanged",
-    "ir": "Iradiya koshumcha E190 uchagyn aldy; kyshky jadybal özgörböyt",
-    "ru": "«Ирадия» получила дополнительный Embraer E190; зимнее расписание не меняется"
-   },
-   "url": "https://avia.iradgov.org/news/2026-11-27-1.html"
   }
  ]
 }

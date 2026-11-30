@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "releases": [
   {
    "id": "2026-10-19-nurzhan-compute-park",
@@ -1732,6 +1732,77 @@
     "children",
     "Mejlis",
     "disability allowance"
+   ]
+  },
+  {
+   "id": "2026-11-29-customs-service-procedures-at-talas-terminals-un",
+   "date": "2026-11-29",
+   "type": "ministry",
+   "source": {
+    "en": "Customs Service",
+    "ir": "Customs Service",
+    "ru": "Таможенная служба"
+   },
+   "title": {
+    "en": "Customs Service: Procedures at Talas Terminals Unchanged for Exporters",
+    "ir": "Customs Service: Talas terminaldarynda tartip özgörgön jok",
+    "ru": "Таможенная служба: порядок работы терминалов Таласа не меняется"
+   },
+   "summary": {
+    "en": "The Customs Service has confirmed that procedures at the Talas Customs Clearance Terminal and the Talas North Terminal are unchanged for goods leaving Irad. Exporters are reviewing December bookings toward European buyers after a Baltic border announcement.",
+    "ir": "Customs Service Talas Customs Clearance Terminalynda jana Talas North Terminalynda tarizdöö tartibi özgörgön jok dep bildirdi. Eksportchular Evropaga jönögön jüktördü teksherüüdö.",
+    "ru": "Таможенная служба подтвердила, что порядок работы Таласского таможенного терминала и терминала Талас-Север для вывозимых из Irad грузов не меняется. Экспортёры проверяют декабрьские заказы в сторону европейских покупателей."
+   },
+   "body": {
+    "en": [
+     "The Customs Service of the Irad Special Economic Zone stated on Sunday that procedures at the Talas Customs Clearance Terminal and the Talas North Terminal remain unchanged. The Service's rules apply to goods leaving Irad, and no amendment to them has been made or is planned.",
+     "The statement follows an announcement by a Baltic state that it will close its road crossing with Russia on 1 December 2026, and a report that a second Baltic state is considering a similar step. Iradi exporters that send dried fruit, walnuts, wool and some metal products toward European buyers, on Kyrgyz-registered paper through Kazakhstan, have begun reviewing their winter bookings.",
+     "Anvar Sultanbekov, Deputy Director of the Customs Service, told reporters that the Service's procedures cover goods up to the point at which they leave Irad. A consignment whose onward route changes beyond the frontier, he explained, is a matter for the buyer's paperwork and the buyer's forwarders, not for the Service's terminals.",
+     "Trans-Chuy Freight & Logistics has booked no new Europe-bound loads for December. Ilyas Sarsenbayev, the company's Executive Director, said the firm is waiting to hear from its Kyrgyz and Kazakh forwarders before committing vehicles or bonded space at its terminals, and described the position as a pause, not a cancellation.",
+     "The Ministry of Economy records the destination of exports from the foreign buyer's documentation and therefore keeps no separate figure for Europe-bound goods. Exporters expect to have a clearer picture once forwarders confirm their January schedules. The Customs Service will continue to process outgoing consignments at both terminals in the usual way."
+    ]
+   },
+   "tags": [
+    "customs",
+    "exports",
+    "Talas North Terminal",
+    "trade"
+   ]
+  },
+  {
+   "id": "2026-11-30-customs-service-expects-4-7-billion-som-in-2026",
+   "date": "2026-11-30",
+   "type": "gov",
+   "source": {
+    "en": "Government of the ISEZ",
+    "ir": "AEZ Ökmötü",
+    "ru": "Правительство ОЭЗ"
+   },
+   "title": {
+    "en": "Customs Service Expects 4.7 Billion Som in 2026, 200 Million Above Plan",
+    "ir": "Bajy kyzmaty 2026-jyly 4,7 milliard som jyynayt, planga karaganda 200 million köp",
+    "ru": "Таможенная служба ожидает в 2026 году 4,7 млрд сомов, на 200 млн больше плана"
+   },
+   "summary": {
+    "en": "The Customs Service has collected 3.95 billion som in the first ten months of 2026 and expects about 4.7 billion for the year, against a plan of 4.5 billion. Director Uson Yakupov credited scanners, e-declarations and transit fees, with duty rates unchanged.",
+    "ir": "Bajy kyzmaty 2026-jyldyn 10 ayynda 3,95 milliard som jyynady. Direktor Uson Yakupov bul sanaryptardy 26.11.2026-jyly Talastagy brifingde aytty.",
+    "ru": "Таможенная служба за десять месяцев 2026 года собрала 3,95 млрд сомов и ожидает по итогам года около 4,7 млрд при плане 4,5 млрд. Директор Усон Якупов связал рост со сканерами, электронным декларированием и транзитными сборами при неизменных ставках пошлин."
+   },
+   "body": {
+    "en": [
+     "The Customs Service expects to collect about 4.7 billion som in 2026, some 200 million above its plan of 4.5 billion. Director Uson Yakupov gave the figures at a briefing at Government House in Talas on 26 November.",
+     "From January to October the Service collected 3.95 billion som in customs duty, transit fees and the export duty on antimony. \"The gain is in volume, not in rates,\" Director Yakupov said. The ad valorem duty bands remain at 0, 5 and 10 per cent under the Customs Code of 2008.",
+     "The Director credited the work of the Talas Customs Clearance Terminal, where container X-ray scanners and electronic declarations have shortened procedures that were once completed at a window. Deputy Director Anvar Sultanbekov, who oversees the frontier posts and the terminal, said the terminal's staff will continue their work to bring clearance times in the busiest weeks further down.",
+     "The Director also pointed to the transit fee that sealed Kazakh trains and bonded lorries pay the Special Economic Zone for every wagon and every lorry travelling between Chu Gate and the Talas North Terminal. Because this traffic runs throughout the year, the fee is a steady source of revenue.",
+     "The results are in keeping with the Lieutenant Governor's call for an efficient state, in which public bodies collect what is due with fewer stamps and fewer steps, a principle Aidar Maksat has underlined in connection with e-Irad and the service directorates.",
+     "Customs, transit and the antimony export duty together make up about 14 per cent of the Zone's 2026 budget revenue of 32.4 billion som. The Customs Service will publish its full-year figures in January."
+    ]
+   },
+   "tags": [
+    "customs",
+    "budget",
+    "transit",
+    "e-declarations"
    ]
   }
  ]
