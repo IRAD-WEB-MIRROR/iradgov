@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "releases": [
   {
    "id": "2026-10-19-nurzhan-compute-park",
@@ -1803,6 +1803,41 @@
     "budget",
     "transit",
     "e-declarations"
+   ]
+  },
+  {
+   "id": "2026-11-30-eski-aryk-canal-rebuild-99-of-second-stage-earth",
+   "date": "2026-11-30",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Agriculture and Water Resources",
+    "ir": "Ayyl Charba jana Suu Resurstary Ministrligi",
+    "ru": "Министерство сельского хозяйства и водных ресурсов"
+   },
+   "title": {
+    "en": "Eski-Aryk Canal Rebuild: 99% of Second-Stage Earthworks Complete",
+    "ir": "Eski-Aryk kanalynyn ekinchi kezeginde kazuu ishteri 99 payyz atkaryldy",
+    "ru": "Реконструкция канала Эски-Арык: на втором этапе выполнено 99% земляных работ"
+   },
+   "summary": {
+    "en": "The Ministry of Agriculture and Water Resources reports that 99% of the earthworks on the second stage of the Eski-Aryk canal rebuild in Chu District are complete, with 14 of the canal's 23 km re-excavated to a wider section. Concrete lining follows in spring 2027.",
+    "ir": "Ayyl Charba jana Suu Resurstary Ministrligi Chu aimagyndagy Eski-Aryk kanalyn kengeytip kazuunun ekinchi kezeginin 99 payyzy atkarylganyn bildirdi. Kanalynyn 23 kilometrinin 14 kilometri kengeytildi.",
+    "ru": "Министерство сельского хозяйства и водных ресурсов сообщило, что на втором этапе реконструкции канала Эски-Арык в Чуйском районе выполнено 99% земляных работ: расширено 14 из 23 км канала. Бетонная облицовка намечена на весну 2027 года."
+   },
+   "body": {
+    "en": [
+     "The Ministry of Agriculture and Water Resources announced on Monday that 99% of the earthworks on the second stage of the Eski-Aryk canal rebuild in Chu District have been completed. The work forms part of the Irrigation Modernization Programme, which began in 2018.",
+     "The second stage has re-excavated 14 km of the canal's 23 km to a wider section. The first stage covered the remaining 9 km. The Eski-Aryk leaves the Chu Main Canal above Shaar-Döbö and carries water to farms on the lower Chu plain.",
+     "The last stretch, near Shaar-Döbö, is to be closed before the hard frosts set in. Marat Seitkaliev, head of the Chu District administration, inspected the stretch on Monday. \"The machines are on the last few hundred metres and the ground is still workable,\" he said. \"We want the bed shaped and handed over before the frost locks it.\"",
+     "Concrete lining of the widened section is planned for spring 2027. Minister of Agriculture and Water Resources Melis Nurmatov said the ministry's aim is for the whole length of the canal to be ready when the provisional seasonal water schedule is published. The ministry issues the schedule by 15 April each year.",
+     "Until then, crews will complete the Shaar-Döbö stretch and prepare the canal bed for lining once the ground thaws. The ministry will publish the provisional schedule for the Chu systems by 15 April."
+    ]
+   },
+   "tags": [
+    "Irrigation",
+    "Chu District",
+    "Eski-Aryk canal",
+    "Agriculture and Water Resources"
    ]
   }
  ]

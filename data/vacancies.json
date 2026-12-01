@@ -1,58 +1,6 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "items": [
-  {
-   "body": {
-    "en": "Mejlis",
-    "ir": "Mejlis",
-    "ru": "Меджлис"
-   },
-   "repo": "mejlis",
-   "ref": "MJ-26/11",
-   "title": {
-    "en": "Clerk of the Cities and Districts Committee (competition closed)",
-    "ir": "Shaarlar jana aymaktar komitetinin katchısı (konkurs jabıldı)",
-    "ru": "Секретарь комитета по делам городов и районов (конкурс завершён)"
-   },
-   "closes": "2026-10-16",
-   "url": "https://mejlis.iradgov.org/vacancies.html#vac-mj-26-11",
-   "place": {
-    "en": "Committee Services Department, Legislative Hall, Talas",
-    "ir": "Komitetterdi teylöö bölümü, Mejlis Zalı, Talas",
-    "ru": "Отдел обеспечения деятельности комитетов, Законодательный дворец, Талас"
-   },
-   "grade": {
-    "en": "Civil service, senior grade 2; 3,450–3,900 som a month",
-    "ir": "Mamlekettik kızmat, uluk 2-daraja; aylık 3 450–3 900 som",
-    "ru": "Государственная служба, старшая должность 2-го класса; 3450–3900 сомов в месяц"
-   }
-  },
-  {
-   "body": {
-    "en": "Supreme Court",
-    "ir": "Jogorku Sot",
-    "ru": "Верховный суд"
-   },
-   "repo": "court",
-   "ref": "SC-26/12",
-   "title": {
-    "en": "Archivist",
-    "ir": "Arkhivchi",
-    "ru": "Архивист"
-   },
-   "closes": "2026-10-16",
-   "url": "https://court.iradgov.org/vacancies.html#vac-sc-26-12",
-   "place": {
-    "en": "Law Library and Archive, Hall of Justice, Talas",
-    "ir": "Yuridikalık kitepkana jana arkhiv, Adilet Üyü, Talas",
-    "ru": "Юридическая библиотека и архив, Дворец правосудия, Талас"
-   },
-   "grade": {
-    "en": "Court service, grade 5; from 2,950 som a month",
-    "ir": "Sot kızmatı, 5-daraja; aylık 2 950 somdon",
-    "ru": "Судебная служба, 5-й разряд; от 2 950 сомов в месяц"
-   }
-  },
   {
    "body": {
     "en": "Customs Service",
