@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "releases": [
   {
    "id": "2026-10-19-nurzhan-compute-park",
@@ -1838,6 +1838,78 @@
     "Chu District",
     "Eski-Aryk canal",
     "Agriculture and Water Resources"
+   ]
+  },
+  {
+   "id": "2026-12-01-external-relations-office-reviews-its-year-five",
+   "date": "2026-12-01",
+   "type": "ministry",
+   "source": {
+    "en": "External Relations Office, Office of the Governor",
+    "ir": "Gubernatordun Kensesi, Tyshky Baylanyshtar Kensesi",
+    "ru": "Управление внешних связей Аппарата Губернатора"
+   },
+   "title": {
+    "en": "External Relations Office Reviews Its Year: Five Trade Offices Keep the ISEZ Connected Abroad",
+    "ir": "Tyshky Baylanyshtar Kensesi jyl boyuncha esep berdi: besh soodo ofisi ISEZdin tashky baylanyshyn koldoyt",
+    "ru": "Управление внешних связей подвело итоги года: пять торговых представительств поддерживают связи ОЭЗИ с внешним миром"
+   },
+   "summary": {
+    "en": "At its year-end briefing in Talas, the External Relations Office described the work of the ISEZ's five trade offices abroad and restated the zone's case before the United Nations decolonisation committee. The Office said the practical work in Almaty and Bishkek will continue into 2027.",
+    "ir": "Tyshky Baylanyshtar Kensesi jyl akyrky brifingde Almaty, Bishkek, Istanbul, Dubay jana Vashingtondogu besh soodo ofisinin ishin taanyshtyrdy. Kenseler Almaty menen Bishkektegi praktikalyk ish 2027-jylga cheyin ulanaryn bildirdi.",
+    "ru": "На итоговом брифинге в Таласе Управление внешних связей рассказало о работе пяти торговых представительств ОЭЗИ за рубежом и вновь изложило позицию зоны в комитете ООН по деколонизации. Практическая работа в Алматы и Бишкеке продолжится и в 2027 году."
+   },
+   "body": {
+    "en": [
+     "The External Relations Office of the Office of the Governor on Friday 27 November held its year-end briefing in Talas, setting out how the Irad Special Economic Zone conducts its dealings abroad without a foreign ministry or embassies.",
+     "Director Nathan Kenjeev presented the Zone's five trade offices, in Almaty, Bishkek, Istanbul, Dubai and Washington. Each is registered as a company or an association in the country where it operates. \"We do not have embassies, so we have offices that do the work an embassy's commercial section would do,\" Mr Kenjeev said. \"They are measured by what gets across a border and what gets signed.\"",
+     "The Almaty and Bishkek offices carry most of the practical work. Their staff handle transit questions, assist Iradis with passports and travel documents, and support the export paperwork on which Iradi beef, walnuts and metals depend. The Istanbul, Dubai and Washington offices concentrate on trade contacts, finance and business introductions.",
+     "Deputy Director Kalipa Myktybek kyzy, the Zone's petitioner to the United Nations decolonisation committee since 2018, restated the position that Irad's sovereignty is suspended, not extinguished, and that the status of the territory should be settled by its own people. \"The invitation stands,\" Ms Myktybek kyzy said, referring to the request for a visiting mission submitted in June 2025. \"We will keep asking, politely and every year.\"",
+     "Asked about wider outreach, including to the four Pacific states that continue to recognise a Republic of Irad and accept ISEZ passports, the Office said that no sixth trade office is planned. Any broader course would be for Lieutenant Governor Aidar Maksat to decide. Since 2024 the Lieutenant Governor has received foreign delegations and has assured the diplomatic corps in Talas that existing agreements will be honoured.",
+     "The Office noted that the work of the trade offices will continue without interruption into 2027, the year in which the Naryn Protocol comes up for renewal, for the benefit of exporters in the Chu valley and the Lower Naryn farm belt."
+    ]
+   },
+   "tags": [
+    "External Relations Office",
+    "trade offices",
+    "United Nations",
+    "Lieutenant Governor"
+   ]
+  },
+  {
+   "id": "2026-12-02-iradenergo-hosts-chinese-grid-engineers-for-a-da",
+   "date": "2026-12-02",
+   "type": "ministry",
+   "source": {
+    "en": "Department of Energy",
+    "ir": "Energetika Departamenti",
+    "ru": "Департамент энергетики"
+   },
+   "title": {
+    "en": "Iradenergo Hosts Chinese Grid Engineers for a Day of Technical Talks",
+    "ir": "Iradenergo Kıtay inzhenerleri menen tehnikalyk jolugushuu ötkördü",
+    "ru": "«Ирадэнерго» провело технический рабочий день с китайскими инженерами-энергетиками"
+   },
+   "summary": {
+    "en": "A delegation of Chinese grid engineers and equipment specialists met Iradenergo and the Department of Energy in Talas on 27 November to compare practice on dispatch, relay protection and winter-peak operation.",
+    "ir": "Kıtay tarmak inzhenerleri 27-noyabrda Talasta Iradenergo jana Energetika Departamenti menen tehnikalyk jolugushuu ötkördü.",
+    "ru": "Делегация китайских инженеров-энергетиков и специалистов по оборудованию 27 ноября встретилась в Таласе с «Ирадэнерго» и Департаментом энергетики, чтобы обменяться опытом по диспетчеризации, релейной защите и работе в зимний пик."
+   },
+   "body": {
+    "en": [
+     "A delegation of Chinese grid engineers and equipment specialists on Friday 27 November spent a working day at the head office of Iradenergo on Energetikov Street in Talas, meeting the company's dispatch and network staff and representatives of the Department of Energy. The visit was arranged through the Talas liaison office of the China Council for the Promotion of International Trade.",
+     "The programme covered dispatch software for the National Dispatch Centre at the Toktogul switchyard, protection relays and metering on the export lines, and the running of the grid through the winter peak. Iradenergo General Director Toktosun Baitikov's company was the host, and engineers from the Toktogul and Naryn cascade stations took part alongside the head-office team.",
+     "Energy Director Sofya Kuznetsova described the day as practical and professional. \"This was a technical exchange, not a negotiation,\" she said.",
+     "Iradenergo spokesman Vladislav Ten confirmed that no contract, credit or equipment order was discussed or signed. Electricity sales to China were not on the agenda: the Zone has no frontier with China, and its power is delivered to the Uzbek and Kazakh grid operators under existing contracts, on the dispatch schedule.",
+     "The meeting took place as the grid enters its busiest weeks. Supply is normal in Talas, Nurzhan and Iyık Janyl, with no scheduled cuts. On Wednesday morning Toktogul stood at 15.02 cubic kilometres, 79.1 per cent full, drawing down as expected for the season.",
+     "Iradenergo will continue to hold technical meetings with domestic and foreign partners as part of its preparation for each winter peak. Any later step involving money or equipment would be announced in the usual way."
+    ]
+   },
+   "tags": [
+    "Iradenergo",
+    "Department of Energy",
+    "Toktogul",
+    "winter peak"
    ]
   }
  ]
