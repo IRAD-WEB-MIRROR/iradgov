@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "releases": [
   {
    "id": "2026-10-19-nurzhan-compute-park",
@@ -1910,6 +1910,42 @@
     "Department of Energy",
     "Toktogul",
     "winter peak"
+   ]
+  },
+  {
+   "id": "2026-12-03-istanbul-memoranda-open-door-for-bazar-korgon-fr",
+   "date": "2026-12-03",
+   "type": "gov",
+   "source": {
+    "en": "Government of the ISEZ",
+    "ir": "AEZ Ökmötü",
+    "ru": "Правительство ОЭЗ"
+   },
+   "title": {
+    "en": "Istanbul Memoranda Open Door for Bazar-Korgon Fruit and Nurzhan Halal Certification Desk",
+    "ir": "Istanbulda eki memorandum kol koyuldu: Bazar-Korgon jemishi jana Nurzhan halal sertifikatsiya bölümü üchün",
+    "ru": "Стамбульские меморандумы открывают дорогу фруктам Базар-Коргона и нуржанскому бюро халяль-сертификации"
+   },
+   "summary": {
+    "en": "An ISEZ delegation signed two memoranda of intent in Istanbul on 27 November, covering laboratory training for the halal certification desk in Nurzhan and trial shipments of Bazar-Korgon apricots and walnuts. No money is committed from the budget.",
+    "ir": "ISEZ delegatsiyasy 27-noyabrda Istanbulda eki niet memorandumuna kol koydu: Nurzhandagy halal sertifikatsiya bölümü üchün laboratoriyalyk okutuu jana Bazar-Korgon örügü menen jangagynyn synak jöndömölörü. Bujetten akcha bölünböyt.",
+    "ru": "Делегация ОЭЗИ 27 ноября подписала в Стамбуле два меморандума о намерениях: об обучении в лаборатории для бюро халяль-сертификации в Нуржане и о пробных поставках абрикосов и грецких орехов из Базар-Коргона. Бюджетные средства не выделяются."
+   },
+   "body": {
+    "en": [
+     "A delegation of the Irad Special Economic Zone on Friday 27 November signed two memoranda in Istanbul, on the sidelines of a halal trade fair. The External Relations Office, which runs the ISEZ trade offices abroad, reported the signings to the Office of the Governor on Monday 30 November.",
+     "The delegation brought together staff of the ISEZ trade office in Istanbul, a team from the Ministry of Agriculture and Water Resources and a certification officer of the Spiritual Administration of Muslims of Irad.",
+     "The first memorandum, with a Turkish laboratory, covers training and sample testing for the Spiritual Administration's halal certification desk in Nurzhan. The second, with an Istanbul association of dried-fruit and nut importers, covers trial shipments of apricots and walnuts from Bazar-Korgon, the Zone's main Muslim and border market.",
+     "Both documents are memoranda of intent. No contract, volume or price has been fixed, and no money is committed from the budget. \"A memorandum is an invitation to work, not a sale,\" said Nathan Kenjeev, Director of the External Relations Office. \"The trade office did the groundwork, and now the samples will do the talking.\"",
+     "The Ministry of Agriculture and Water Resources will take part in preparing the samples, and the Spiritual Administration will use the training to build the standing of its Nurzhan desk. The first trial shipments will be agreed with the importers' association in the coming months.",
+     "The memoranda form part of the work led by Lieutenant Governor Aidar Maksat to find buyers abroad for Iradi goods through the Zone's trade offices in Istanbul, Almaty, Bishkek, Dubai and Washington."
+    ]
+   },
+   "tags": [
+    "trade",
+    "Bazar-Korgon",
+    "halal",
+    "Istanbul"
    ]
   }
  ]
