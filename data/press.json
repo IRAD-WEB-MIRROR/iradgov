@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "releases": [
   {
    "id": "2026-10-19-nurzhan-compute-park",
@@ -1946,6 +1946,79 @@
     "Bazar-Korgon",
     "halal",
     "Istanbul"
+   ]
+  },
+  {
+   "id": "2026-12-04-eski-aryk-canal-final-9-km-goes-to-tender",
+   "date": "2026-12-04",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Agriculture and Water Resources",
+    "ir": "Ayyl charba jana suu resurstary ministrligi",
+    "ru": "Министерство сельского хозяйства и водных ресурсов"
+   },
+   "title": {
+    "en": "Eski-Aryk Canal: Final 9 km Goes to Tender",
+    "ir": "Eski-Aryk kanalynyn akyrky 9 kilometri tenderge chygaryldy",
+    "ru": "Канал Эски-Арык: последние 9 км выставлены на тендер"
+   },
+   "summary": {
+    "en": "The Ministry of Agriculture and Water Resources has opened a tender for the third and final stage of the Eski-Aryk re-excavation in Chu District, with the aim of completing the 23-km canal before the 2028 irrigation season.",
+    "ir": "Ayyl charba jana suu resurstary ministrligi Chu audanyndagy Eski-Aryk kanalyn kayra kazuunun uchunchu jana akyrky bölügünö tender jariyalady; kanal 2028-jylgy sugaruu mezgilinen aldyn ishke kirishi kerek.",
+    "ru": "Министерство сельского хозяйства и водных ресурсов объявило тендер на третий и завершающий этап реконструкции канала Эски-Арык в Чуйском районе; цель — ввести весь 23-километровый канал в строй до сезона орошения 2028 года."
+   },
+   "body": {
+    "en": [
+     "The Ministry of Agriculture and Water Resources on Tuesday 1 December posted a tender on tender.e-irad.org for the third and final stage of the Eski-Aryk re-excavation in Chu District. The stage covers the remaining 9 km of the 23-km canal, which leaves the Chu Main Canal above Shaar-Döbö.",
+     "The lot is valued at 41.5 million som. Bids are accepted on paper only and must be submitted in the state language. The tender closes in January. The Ministry's aim is to complete the work before the 2028 irrigation season, so that the whole canal is in service for farmers on the lower Chu.",
+     "The Ministry reports that the work would be paid from a donor package of about US$14 million (117.6 million som at the official rate of 8.40), pencilled in over three years for canals, river gauges and small-scale power studies. The partners will be named at signing, and no agreement has yet been signed. The Ministry confirmed that no part of the package is earmarked for the Chatkal river cascade, which Iradenergo continues to describe as a study.",
+     "As the government press office reported earlier this week, earthworks on the second stage of the rebuild are 99% complete. Taken together, the first two stages cover 14 of the 23 km of the canal.",
+     "\"This is steady work, one stage after another, and the farmer sees the water at the end of it,\" Minister Melis Nurmatov said.",
+     "Chu District head Marat Seitkaliev noted the importance of the canal for the spring schedule, which allows farms on the lower Chu to plan their sowing. The Ministry publishes its provisional seasonal irrigation schedule by 15 April each year.",
+     "The Ministry will announce the outcome of the tender and the donor partners in due course."
+    ]
+   },
+   "tags": [
+    "Eski-Aryk",
+    "irrigation",
+    "Chu District",
+    "tender"
+   ]
+  },
+  {
+   "id": "2026-12-04-ministry-of-health-offers-free-anonymous-hiv-tes",
+   "date": "2026-12-04",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Health",
+    "ir": "Den sooluk saktoo ministrligi",
+    "ru": "Министерство здравоохранения"
+   },
+   "title": {
+    "en": "Ministry of Health Offers Free, Anonymous HIV Testing at Talas Central Bus Station on World AIDS Day",
+    "ir": "Talas avtovokzalynda HIV boyuncha beker jana kupuya teksherüü",
+    "ru": "Минздрав провёл бесплатное анонимное тестирование на ВИЧ на Таласском центральном автовокзале в Всемирный день борьбы со СПИДом"
+   },
+   "summary": {
+    "en": "On World AIDS Day, Tuesday 1 December, the Ministry of Health ran a free, anonymous HIV testing stand in the concourse of Talas Central Bus Station from 16:00 to 18:00, with rapid results in about twenty minutes.",
+    "ir": "Den sooluk saktoo ministrligi 1-dekabrda Talas avtovokzalynda 16:00 den 18:00 ge cheyin beker jana kupuya HIV teksherüüsün uyushturdu.",
+    "ru": "Во Всемирный день борьбы со СПИДом, во вторник 1 декабря, Министерство здравоохранения с 16:00 до 18:00 организовало в зале Талас­ского центрального автовокзала бесплатное анонимное тестирование на ВИЧ с результатом примерно через двадцать минут."
+   },
+   "body": {
+    "en": [
+     "The Ministry of Health marked World AIDS Day on Tuesday 1 December by holding a free HIV testing and information stand in the concourse of Talas Central Bus Station. The stand was open to passengers and commuters from 16:00 to 18:00.",
+     "Visitors could take a rapid test with a counsellor beside them and receive the result in about twenty minutes. Testing was free and anonymous, and no referral from a polyclinic was required. The stand was staffed by the Talas Regional Hospital together with volunteers of the St. Luka Community Health Mission.",
+     "Leaflets on prevention and on where treatment is provided were handed out at the stand. Anyone who tested positive, or who wished for any kind of follow-up, was directed to the district polyclinic, where care continues under the ministry's established arrangements.",
+     "The ministry chose the bus station because it is where residents of the districts pass through on their way to the city. Buses to Kyzyl-Adyr, Sary-Bulak, Nurzhan and the Naryn towns all leave from the same hall, and an indoor stand suited the winter season.",
+     "Dr Yosep Temirkulov, chief physician of the Regional Hospital, whose staff carried out the testing, said: \"People are here anyway, with their bags, waiting for a bus. They do not have to book a visit or give their name.\"",
+     "Residents who did not reach the stand may still be tested at their district polyclinic, the ministry said. The mobile clinics of the St. Luka Community Health Mission continue their usual rounds."
+    ]
+   },
+   "tags": [
+    "health",
+    "HIV testing",
+    "World AIDS Day",
+    "Talas"
    ]
   }
  ]

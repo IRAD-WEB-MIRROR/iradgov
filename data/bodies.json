@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-04",
  "items": [
+  {
+   "date": "2026-12-04",
+   "body": {
+    "en": "Ministry of Health",
+    "ir": "Salamattık saktoo ministrligi",
+    "ru": "Министерство здравоохранения"
+   },
+   "title": {
+    "en": "Ministry of Health Offers Free, Anonymous HIV Testing at Talas Central Bus Station on World AIDS Day"
+   },
+   "url": "https://health.iradgov.org/news-2026-12-04-ministry-of-health-offers-free-anonymous.html"
+  },
+  {
+   "date": "2026-12-04",
+   "body": {
+    "en": "Ministry of Agriculture and Water Resources",
+    "ir": "Ayıl charba jana suu bayliktarı ministrligi",
+    "ru": "Министерство сельского хозяйства и водных ресурсов"
+   },
+   "title": {
+    "en": "Eski-Aryk Canal: Final 9 km Goes to Tender"
+   },
+   "url": "https://agriculture.iradgov.org/news-2026-12-04-eski-aryk-canal-final-9-km-goes-to-tende.html"
+  },
   {
    "date": "2026-11-30",
    "body": {
@@ -54,34 +78,6 @@
     "ru": "Министерство: на учёте с инвалидностью состоит 6 820 детей, выездные оценки охватывают всё больше сёл"
    },
    "url": "https://mejlis.iradgov.org/news/2026-11-29-1.html"
-  },
-  {
-   "date": "2026-11-28",
-   "body": {
-    "en": "Mejlis",
-    "ir": "Mejlis",
-    "ru": "Меджлис"
-   },
-   "title": {
-    "en": "Election Commission to Publish 2027 Campaign Guidance Ahead of Nominations",
-    "ir": "Shailoo komissiyasy 2027-jylky kampaniya boyuncha nuskamany jaryyalayt",
-    "ru": "Избирательная комиссия опубликует руководство по кампании 2027 года до начала выдвижения"
-   },
-   "url": "https://mejlis.iradgov.org/news/2026-11-28-1.html"
-  },
-  {
-   "date": "2026-11-28",
-   "body": {
-    "en": "Territorial Election Commission",
-    "ir": "Aymaktık shayloo komissiyası",
-    "ru": "Территориальная избирательная комиссия"
-   },
-   "title": {
-    "en": "Election Commission to Publish 2027 Campaign Guidance Ahead of Nominations",
-    "ir": "Shailoo komissiyasy 2027-jylky kampaniya boyuncha nuskamany jaryyalayt",
-    "ru": "Избирательная комиссия опубликует руководство по кампании 2027 года до начала выдвижения"
-   },
-   "url": "https://elections.iradgov.org/news/2026-11-28-1.html"
   }
  ]
 }
