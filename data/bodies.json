@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "items": [
+  {
+   "date": "2026-12-04",
+   "body": {
+    "en": "Statistics Office",
+    "ir": "Statistika keñsesi",
+    "ru": "Статистическое управление"
+   },
+   "title": {
+    "en": "Consumer Price Growth Slows to 7.3% in November, Lowest Since Spring",
+    "ir": "Noyabrda baalar 7,3 payyzga östü, jazdan beri eng tömön körsötkuch",
+    "ru": "Рост потребительских цен в ноябре замедлился до 7,3%, минимум с весны"
+   },
+   "url": "https://stats.iradgov.org/news/2026-12-04-1.html"
+  },
   {
    "date": "2026-12-04",
    "body": {
@@ -16,6 +30,18 @@
   {
    "date": "2026-12-04",
    "body": {
+    "en": "Ministry of Health",
+    "ir": "Salamattık saktoo ministrligi",
+    "ru": "Министерство здравоохранения"
+   },
+   "title": {
+    "en": "1,940 People in the ISEZ Now Receiving HIV Treatment, Ministry of Health Reports"
+   },
+   "url": "https://health.iradgov.org/news-2026-12-04-1-940-people-in-the-isez-now-receiving-h.html"
+  },
+  {
+   "date": "2026-12-04",
+   "body": {
     "en": "Ministry of Agriculture and Water Resources",
     "ir": "Ayıl charba jana suu bayliktarı ministrligi",
     "ru": "Министерство сельского хозяйства и водных ресурсов"
@@ -24,6 +50,20 @@
     "en": "Eski-Aryk Canal: Final 9 km Goes to Tender"
    },
    "url": "https://agriculture.iradgov.org/news-2026-12-04-eski-aryk-canal-final-9-km-goes-to-tende.html"
+  },
+  {
+   "date": "2026-12-04",
+   "body": {
+    "en": "Ministry of Economy",
+    "ir": "Ekonomika ministrligi",
+    "ru": "Министерство экономики"
+   },
+   "title": {
+    "en": "Consumer Price Growth Slows to 7.3% in November, Lowest Since Spring",
+    "ir": "Noyabrda baalar 7,3 payyzga östü, jazdan beri eng tömön körsötkuch",
+    "ru": "Рост потребительских цен в ноябре замедлился до 7,3%, минимум с весны"
+   },
+   "url": "https://economy.iradgov.org/news/2026-12-04-1.html"
   },
   {
    "date": "2026-11-30",
@@ -38,46 +78,6 @@
     "ru": "Таможенная служба ожидает в 2026 году 4,7 млрд сомов, на 200 млн больше плана"
    },
    "url": "https://customs.iradgov.org/news/2026-11-30-1.html"
-  },
-  {
-   "date": "2026-11-30",
-   "body": {
-    "en": "Ministry of Agriculture and Water Resources",
-    "ir": "Ayıl charba jana suu bayliktarı ministrligi",
-    "ru": "Министерство сельского хозяйства и водных ресурсов"
-   },
-   "title": {
-    "en": "Eski-Aryk Canal Rebuild: 99% of Second-Stage Earthworks Complete"
-   },
-   "url": "https://agriculture.iradgov.org/news-2026-11-30-eski-aryk-canal-rebuild-99-of-second-sta.html"
-  },
-  {
-   "date": "2026-11-29",
-   "body": {
-    "en": "Customs Service",
-    "ir": "Bajı kızmatı",
-    "ru": "Таможенная служба"
-   },
-   "title": {
-    "en": "Customs Service: Procedures at Talas Terminals Unchanged for Exporters",
-    "ir": "Customs Service: Talas terminaldarynda tartip özgörgön jok",
-    "ru": "Таможенная служба: порядок работы терминалов Таласа не меняется"
-   },
-   "url": "https://customs.iradgov.org/news/2026-11-29-1.html"
-  },
-  {
-   "date": "2026-11-29",
-   "body": {
-    "en": "Mejlis",
-    "ir": "Mejlis",
-    "ru": "Меджлис"
-   },
-   "title": {
-    "en": "Ministry Reports 6,820 Children Registered with a Disability as Village Assessment Visits Widen",
-    "ir": "Ministrlik: mümkünchülügü chektelgen 6 820 bala jölökpul alyp jatat",
-    "ru": "Министерство: на учёте с инвалидностью состоит 6 820 детей, выездные оценки охватывают всё больше сёл"
-   },
-   "url": "https://mejlis.iradgov.org/news/2026-11-29-1.html"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "releases": [
   {
    "id": "2026-10-19-nurzhan-compute-park",
@@ -2019,6 +2019,77 @@
     "HIV testing",
     "World AIDS Day",
     "Talas"
+   ]
+  },
+  {
+   "id": "2026-12-04-1-940-people-in-the-isez-now-receiving-hiv-treat",
+   "date": "2026-12-04",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Health",
+    "ir": "Salamattyk saktoo ministrligi",
+    "ru": "Министерство здравоохранения"
+   },
+   "title": {
+    "en": "1,940 People in the ISEZ Now Receiving HIV Treatment, Ministry of Health Reports",
+    "ir": "IAEZde antiretrovirustuk emdöönü 1940 adam alyp jatat",
+    "ru": "В ОЭЗИ антиретровирусное лечение получают 1940 человек"
+   },
+   "summary": {
+    "en": "On the occasion of World AIDS Day, the Ministry of Health reported that 1,940 people in the Irad Special Economic Zone were receiving antiretroviral treatment at the end of November, up from about 1,600 a year earlier. About 1,310 are treated at three clinics supplied through a donor programme run with UN agencies.",
+    "ir": "Salamattyk saktoo ministrligi Düynölük SPID künü boyuncha maalymat berdi: noyabrdyn ayagynda emdöönü 1940 adam alyp jatkan, bir jyl burun 1600 chamasy bolgon.",
+    "ru": "К Всемирному дню борьбы со СПИДом Министерство здравоохранения сообщило, что в конце ноября антиретровирусное лечение получали 1940 человек, тогда как год назад их было около 1600. Около 1310 пациентов наблюдаются в трёх клиниках, которые снабжаются по донорской программе, реализуемой совместно с агентствами ООН."
+   },
+   "body": {
+    "en": [
+     "The Ministry of Health this week released figures for World AIDS Day, marked on 1 December. At the end of November 1,940 people in the Irad Special Economic Zone were receiving antiretroviral treatment, compared with about 1,600 a year earlier.",
+     "About 1,310 of these patients are treated at three clinics supplied with antiretroviral drugs and test kits through a donor programme run with UN agencies: the infectious diseases clinic of the Regional Hospital in Talas, Nurzhan City Hospital No. 2 and a district clinic in Lower Naryn. The remaining patients, about 630, make up the rest of the total.",
+     "The ministry noted that, because the drugs at the three clinics are supplied through the donor programme, patients there have continued to receive them regardless of the exchange rate. The staff of the clinics continue to be paid in som by the state. Follow-up testing at the three clinics is free of charge, and patient records are kept by number, not by name.",
+     "Dr Yosep Temirkulov, chief physician of the Regional Hospital and Blood Services Center, said that free follow-up testing and number-based records account for much of the rise in clinic visits. A patient who returns regularly, he said, is a patient who stays well.",
+     "Health Minister Dr Jamila Kubatova thanked the doctors, nurses and laboratory staff of the three clinics. \"This work is done quietly, in all weathers, and it is done well,\" she said.",
+     "The ministry confirmed that the three-clinic arrangement will continue through the winter. No patient is named in any of the ministry's material."
+    ]
+   },
+   "tags": [
+    "health",
+    "World AIDS Day",
+    "Ministry of Health",
+    "Regional Hospital"
+   ]
+  },
+  {
+   "id": "2026-12-04-consumer-price-growth-slows-to-7-3-in-november-l",
+   "date": "2026-12-04",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Economy",
+    "ir": "Ekonomika ministrligi",
+    "ru": "Министерство экономики"
+   },
+   "title": {
+    "en": "Consumer Price Growth Slows to 7.3% in November, Lowest Since Spring",
+    "ir": "Noyabrda baalar 7,3 payyzga östü, jazdan beri eng tömön körsötkuch",
+    "ru": "Рост потребительских цен в ноябре замедлился до 7,3%, минимум с весны"
+   },
+   "summary": {
+    "en": "The Territorial Statistics Office's preliminary reading puts consumer prices in the Irad Special Economic Zone 7.3% above a year earlier, down from 7.9% in September. The Bank of Irad reports that the official rate of 8.40 som to the dollar is holding.",
+    "ir": "Ekonomika ministrligi: noyabrda baalar bir jyl murunkuga karaganda 7,3 payyzga östü, sentyabrdagy 7,9 payyzdan tömön. Irad Banky 8,40 som kursu saktalyp turganyn bildirdi.",
+    "ru": "По предварительным данным Территориального статистического управления, потребительские цены в ОЭЗИ в ноябре выросли на 7,3% к уровню прошлого года против 7,9% в сентябре. Банк Ирада сообщает, что официальный курс 8,40 сома за доллар сохраняется."
+   },
+   "body": {
+    "en": [
+     "Consumer prices in the Irad Special Economic Zone in November were 7.3% higher than a year earlier, according to the preliminary reading published by the Territorial Statistics Office on 1 December. The figure is down from 7.9% in September and is the slowest pace of price growth recorded since spring.",
+     "Office Director Gulbarchyn Ryskulova said the slowdown came mainly from food grown at home. Following this year's harvest, staple prices are flat or falling. Potatoes stand at 2.20 som a kilo and a loaf of bread at 3.50 som, among the steadier prices on the household list.",
+     "The Office noted that goods priced from the dollar continued to rise in som terms. This part of the basket is the one keeping the overall figure above 7%.",
+     "Bank of Irad Chairman Azamat Temirov said the cooling confirms that the official rate is holding. \"The peg stands at 8.40 and the reserves cover the som in full,\" he said. The Bank has stated that there will be no second reset of the rate.",
+     "The Territorial Statistics Office will publish its final November figure with the December bulletin."
+    ]
+   },
+   "tags": [
+    "economy",
+    "prices",
+    "Bank of Irad",
+    "statistics"
    ]
   }
  ]
