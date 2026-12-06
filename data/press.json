@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "releases": [
   {
    "id": "2026-10-19-nurzhan-compute-park",
@@ -2090,6 +2090,42 @@
     "prices",
     "Bank of Irad",
     "statistics"
+   ]
+  },
+  {
+   "id": "2026-12-06-permanent-population-of-the-isez-estimated-at-2",
+   "date": "2026-12-06",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Economy",
+    "ir": "Ekonomika ministrligi",
+    "ru": "Министерство экономики"
+   },
+   "title": {
+    "en": "Permanent Population of the ISEZ Estimated at 2.74 Million",
+    "ir": "IAEZde turgundardyn sany 2 742 000 dep baalandy",
+    "ru": "Постоянное население ОЭЗИ оценено в 2,74 миллиона человек"
+   },
+   "summary": {
+    "en": "The Territorial Statistics Office of the Ministry of Economy has published its yearly estimate of the ISEZ's permanent population as of 1 January 2026: about 2,742,000, some 4.3% above the 2018 census count. Women make up a little over half of residents.",
+    "ir": "Ekonomika ministrligi 2026-jyldyn 1-yanvaryna IAEZdin turgundarynyn sanyn 2 742 000 dep baalady, al 2018-jyldagy sanak menen salyshtyrganda 4,3 payyzga köp.",
+    "ru": "Территориальное статистическое управление Министерства экономики опубликовало ежегодную оценку постоянного населения ОЭЗИ на 1 января 2026 года: около 2 742 000 человек, примерно на 4,3% больше, чем при переписи 2018 года. Женщины составляют чуть более половины жителей."
+   },
+   "body": {
+    "en": [
+     "The Territorial Statistics Office of the Ministry of Economy has published its yearly estimate of the permanent population of the Irad Special Economic Zone. On 1 January 2026 the Zone had about 2,742,000 residents.",
+     "The figure is roughly 4.3% above the 2,630,000 people enumerated on census night in October 2018, an average rise of about 0.6% a year. The Office said the result reflects steady growth across the three cities and the six districts.",
+     "Office Director Gulbarchyn Ryskulova stressed that the figure is a yearly estimate and not a new count. It is built from civil registers, school enrolments and residence records. \"We follow births, deaths, school rolls and changes of address,\" Ms Ryskulova said. \"It is a careful estimate, and it will be tested again at the next census.\"",
+     "Women remain a little over half of residents, at about 1,038 women per 1,000 men. The 2018 census tables gave 1,040 women per 1,000 men, with 1,341,100 women and 1,288,900 men counted. The Office noted that the difference is small.",
+     "The Office reported that the estimate is used by ministries in planning school places, vaccination rounds and pension budgets. District totals are not published.",
+     "The estimate covers the ISEZ only. The figure of about 2.0 million for the autonomous tribal regions remains the official estimate. The 2018 census tables remain the reference for age and language, and no date has been announced for the next full count."
+    ]
+   },
+   "tags": [
+    "population",
+    "statistics",
+    "Ministry of Economy",
+    "census"
    ]
   }
  ]

@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "items": [
+  {
+   "date": "2026-12-06",
+   "body": {
+    "en": "Statistics Office",
+    "ir": "Statistika keñsesi",
+    "ru": "Статистическое управление"
+   },
+   "title": {
+    "en": "Permanent Population of the ISEZ Estimated at 2.74 Million",
+    "ir": "IAEZde turgundardyn sany 2 742 000 dep baalandy",
+    "ru": "Постоянное население ОЭЗИ оценено в 2,74 миллиона человек"
+   },
+   "url": "https://stats.iradgov.org/news/2026-12-06-1.html"
+  },
+  {
+   "date": "2026-12-06",
+   "body": {
+    "en": "Ministry of Economy",
+    "ir": "Ekonomika ministrligi",
+    "ru": "Министерство экономики"
+   },
+   "title": {
+    "en": "Permanent Population of the ISEZ Estimated at 2.74 Million",
+    "ir": "IAEZde turgundardyn sany 2 742 000 dep baalandy",
+    "ru": "Постоянное население ОЭЗИ оценено в 2,74 миллиона человек"
+   },
+   "url": "https://economy.iradgov.org/news/2026-12-06-1.html"
+  },
   {
    "date": "2026-12-04",
    "body": {
@@ -50,34 +78,6 @@
     "en": "Eski-Aryk Canal: Final 9 km Goes to Tender"
    },
    "url": "https://agriculture.iradgov.org/news-2026-12-04-eski-aryk-canal-final-9-km-goes-to-tende.html"
-  },
-  {
-   "date": "2026-12-04",
-   "body": {
-    "en": "Ministry of Economy",
-    "ir": "Ekonomika ministrligi",
-    "ru": "Министерство экономики"
-   },
-   "title": {
-    "en": "Consumer Price Growth Slows to 7.3% in November, Lowest Since Spring",
-    "ir": "Noyabrda baalar 7,3 payyzga östü, jazdan beri eng tömön körsötkuch",
-    "ru": "Рост потребительских цен в ноябре замедлился до 7,3%, минимум с весны"
-   },
-   "url": "https://economy.iradgov.org/news/2026-12-04-1.html"
-  },
-  {
-   "date": "2026-11-30",
-   "body": {
-    "en": "Customs Service",
-    "ir": "Bajı kızmatı",
-    "ru": "Таможенная служба"
-   },
-   "title": {
-    "en": "Customs Service Expects 4.7 Billion Som in 2026, 200 Million Above Plan",
-    "ir": "Bajy kyzmaty 2026-jyly 4,7 milliard som jyynayt, planga karaganda 200 million köp",
-    "ru": "Таможенная служба ожидает в 2026 году 4,7 млрд сомов, на 200 млн больше плана"
-   },
-   "url": "https://customs.iradgov.org/news/2026-11-30-1.html"
   }
  ]
 }
