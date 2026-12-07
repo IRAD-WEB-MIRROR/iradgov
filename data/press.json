@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "releases": [
   {
    "id": "2026-10-19-nurzhan-compute-park",
@@ -2126,6 +2126,42 @@
     "statistics",
     "Ministry of Economy",
     "census"
+   ]
+  },
+  {
+   "id": "2026-12-07-ministry-to-assess-winter-ice-store-for-tash-bul",
+   "date": "2026-12-07",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Agriculture and Water Resources",
+    "ir": "Ayyl charba jana suu resurstary ministrligi",
+    "ru": "Министерство сельского хозяйства и водных ресурсов"
+   },
+   "title": {
+    "en": "Ministry to Assess Winter Ice Store for Tash-Bulak's Spring Canal Water",
+    "ir": "Ministrlik Tash-Bulakta kyshky muz saktoonu baalaydy",
+    "ru": "Министерство оценит возможность зимнего ледяного хранилища для весенней воды канала Таш-Булака"
+   },
+   "summary": {
+    "en": "The Ministry of Agriculture and Water Resources will have experts assess whether a winter ice store could top up the spring canal water of Tash-Bulak in Sary-Bulak District. The assessment is due before the provisional 2027 water schedule is published.",
+    "ir": "Ayyl charba jana suu resurstary ministrligi Sary-Bulak aimagyndagy Tash-Bulak ayylynyn jazgy aryk suusun tolukto üchün kyshky muz saktoo mümkünchülügün baalatat. Baalaoo 2027-jylgy suu kestesinin aldyn ala varianty chykkanga cheyin ayaktalat.",
+    "ru": "Министерство сельского хозяйства и водных ресурсов организует оценку того, может ли зимнее ледяное хранилище пополнять весеннюю воду канала села Таш-Булак в Сары-Булакском районе. Оценка будет завершена до публикации предварительного графика водопользования на 2027 год."
+   },
+   "body": {
+    "en": [
+     "The Ministry of Agriculture and Water Resources announced on Friday, 4 December, that it will have an assessment made of winter ice stores for Tash-Bulak, a village in Sary-Bulak District whose canal water is tight every spring. The announcement followed a question at the Ministry's winter water planning round on whether villages that freeze water in winter for use later in the year could be copied inside the Zone.",
+     "Under the idea, water is sprayed from a pipe on freezing nights into a shaded gully, where it builds up as a cone or tower of ice. The ice melts slowly through the dry weeks of May and June, before glacier melt reaches its peak, and the meltwater runs into the village canal.",
+     "Minister Melis Nurmatov said the Ministry wishes to establish first whether the approach works in the Zone's valleys, and then what it would cost. \"An ice store would top up a village's spring water. It would not replace canals or the Irrigation Modernization Programme,\" the Minister said.",
+     "Tash-Bulak was selected because its Muz-Suu canal lost one of its two intakes in the July 2016 flood from the Muz-Köl moraine dam, and the village has worked with a single intake since. The Talas River Hydrological Monitoring Service, under Director Uzakbai Mukashev, will measure whether the village's gullies freeze reliably through the winter and how much ice a store could hold. Dr Bermet Asylova, a hydrologist at Talas State University, has been asked to review the design.",
+     "Ministry specialists noted that a single store holds a few thousand cubic metres, a small fraction of what a canal carries over a season, and that it would serve as one more tool for the village schedule alongside the Eski-Aryk works and the wider canal modernisation. No budget, site or construction date has been set for any ice store in the Zone.",
+     "The assessment is to be completed before the provisional 2027 water schedule is published, as the Ministry does by 15 April each year."
+    ]
+   },
+   "tags": [
+    "water",
+    "agriculture",
+    "Sary-Bulak",
+    "irrigation"
    ]
   }
  ]

@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "items": [
+  {
+   "date": "2026-12-07",
+   "body": {
+    "en": "Ministry of Agriculture and Water Resources",
+    "ir": "Ayıl charba jana suu bayliktarı ministrligi",
+    "ru": "Министерство сельского хозяйства и водных ресурсов"
+   },
+   "title": {
+    "en": "Ministry to Assess Winter Ice Store for Tash-Bulak's Spring Canal Water"
+   },
+   "url": "https://agriculture.iradgov.org/news-2026-12-07-ministry-to-assess-winter-ice-store-for.html"
+  },
   {
    "date": "2026-12-06",
    "body": {
@@ -66,18 +78,6 @@
     "en": "1,940 People in the ISEZ Now Receiving HIV Treatment, Ministry of Health Reports"
    },
    "url": "https://health.iradgov.org/news-2026-12-04-1-940-people-in-the-isez-now-receiving-h.html"
-  },
-  {
-   "date": "2026-12-04",
-   "body": {
-    "en": "Ministry of Agriculture and Water Resources",
-    "ir": "Ayıl charba jana suu bayliktarı ministrligi",
-    "ru": "Министерство сельского хозяйства и водных ресурсов"
-   },
-   "title": {
-    "en": "Eski-Aryk Canal: Final 9 km Goes to Tender"
-   },
-   "url": "https://agriculture.iradgov.org/news-2026-12-04-eski-aryk-canal-final-9-km-goes-to-tende.html"
   }
  ]
 }
