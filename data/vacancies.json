@@ -1,58 +1,6 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-08",
  "items": [
-  {
-   "body": {
-    "en": "Customs Service",
-    "ir": "Bajı kızmatı",
-    "ru": "Таможенная служба"
-   },
-   "repo": "customs",
-   "ref": "CS-26/10",
-   "title": {
-    "en": "Programmer, electronic declaration system",
-    "ir": "Elektronduk deklaratsiya tutumunun programmisti",
-    "ru": "Программист системы электронного декларирования"
-   },
-   "closes": "2026-10-23",
-   "url": "https://customs.iradgov.org/vacancies.html#vac-cs-26-10",
-   "place": {
-    "en": "Talas Customs Clearance Terminal",
-    "ir": "Talas bajı tarizdöö terminalı",
-    "ru": "Таласский таможенный терминал"
-   },
-   "grade": {
-    "en": "Grade 11; salary 4,200 som a month",
-    "ir": "11-daraja; aylık 4 200 som",
-    "ru": "11-й разряд; оклад 4200 сомов в месяц"
-   }
-  },
-  {
-   "body": {
-    "en": "Mejlis",
-    "ir": "Mejlis",
-    "ru": "Меджлис"
-   },
-   "repo": "mejlis",
-   "ref": "MJ-26/12",
-   "title": {
-    "en": "Library assistant (competition closed)",
-    "ir": "Kitepkana jardamchısı (konkurs jabıldı)",
-    "ru": "Помощник библиотекаря (конкурс завершён)"
-   },
-   "closes": "2026-10-23",
-   "url": "https://mejlis.iradgov.org/vacancies.html#vac-mj-26-12",
-   "place": {
-    "en": "Records, Stenography and Library Department, Legislative Hall, Talas",
-    "ir": "Protokol, stenografiya jana kitepkana bölümü, Mejlis Zalı, Talas",
-    "ru": "Отдел протоколов, стенографии и библиотеки, Законодательный дворец, Талас"
-   },
-   "grade": {
-    "en": "Civil service, junior grade 2; 2,600–2,900 som a month",
-    "ir": "Mamlekettik kızmat, kenje 2-daraja; aylık 2 600–2 900 som",
-    "ru": "Государственная служба, младшая должность 2-го класса; 2600–2900 сомов в месяц"
-   }
-  },
   {
    "body": {
     "en": "Customs Service",
