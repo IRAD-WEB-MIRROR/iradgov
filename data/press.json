@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "releases": [
   {
    "id": "2026-10-19-nurzhan-compute-park",
@@ -2162,6 +2162,78 @@
     "agriculture",
     "Sary-Bulak",
     "irrigation"
+   ]
+  },
+  {
+   "id": "2026-12-08-ministry-publishes-list-of-24-small-processing-l",
+   "date": "2026-12-08",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Agriculture and Water Resources",
+    "ir": "Ayyl charba jana suu resurstary ministrligi",
+    "ru": "Министерство сельского хозяйства и водных ресурсов"
+   },
+   "title": {
+    "en": "Ministry Publishes List of 24 Small Processing Lines for Talas and Chu Districts in 2027",
+    "ir": "Ministrlik 2027-jyly Talas jana Chüy üchün 24 kichi liniyanyn tizmesin jarialady",
+    "ru": "Министерство опубликовало перечень из 24 малых линий переработки для Таласского и Чуйского районов на 2027 год"
+   },
+   "summary": {
+    "en": "The Ministry of Agriculture and Water Resources has published a working list of 24 small processing and storage lines to operate in Talas District and Chu District in 2027, so that more of the harvest is processed, chilled or dried close to the farm.",
+    "ir": "Ayyl charba jana suu resurstary ministrligi 2027-jyly Talas jana Chüy districtterinde ishtei turgan 24 kichi liniyanyn jumushchu tizmesin jarialady.",
+    "ru": "Министерство сельского хозяйства и водных ресурсов опубликовало рабочий перечень из 24 малых линий переработки и хранения, которые должны заработать в Таласском и Чуйском районах в 2027 году, чтобы больше урожая перерабатывалось, охлаждалось и сушилось рядом с хозяйствами."
+   },
+   "body": {
+    "en": [
+     "The Ministry of Agriculture and Water Resources has published a working list of 24 small processing and storage lines that it plans to have operating in Talas District and Chu District during 2027. Thirteen lines are planned for Talas District and eleven for Chu District.",
+     "Each line is small by design and will handle between 2 and 10 tonnes a day. The list covers potato washing and grading with cold rooms, apple and apricot drying and pressing, walnut cracking, milk cooling points and a number of small feed-pelleting lines, all placed close to the fields.",
+     "Minister Melis Nurmatov said that too much of the harvest leaves the farm raw in October and is lost or undersold by spring. \"A farmer who can wash, grade, chill or dry at the village gate keeps the value at home,\" he said. On 6 December apples in Chu sold at 4.05 som a kilogram and potatoes at 2.20 som.",
+     "Four of the Talas District lines are milk cooling points that the ministry intends to agree with the Talas Valley Milk Cooperative, the owner of Talas Süt. The cooperative's members have asked for chilled milk to be collected nearer the farm, and the terms will be discussed between the cooperative and the ministry.",
+     "The ministry will ask the Rural Development Fund and the district administrations to co-finance the lines, and farm groups will be able to bid to run them. Cholpon Imankulova, head of the Talas District administration, and Marat Seitkaliev, head of the Chu District administration, are expected to help choose sites in their districts.",
+     "Farm groups and district offices can follow the list and any updates on the ministry's website, agriculture.iradgov.org."
+    ]
+   },
+   "tags": [
+    "agriculture",
+    "processing",
+    "Talas District",
+    "Chu District"
+   ]
+  },
+  {
+   "id": "2026-12-08-142-psychologists-work-in-isez-schools-ministry",
+   "date": "2026-12-08",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Education",
+    "ir": "Bilim berüü ministrligi",
+    "ru": "Министерство образования"
+   },
+   "title": {
+    "en": "142 Psychologists Work in ISEZ Schools; Ministry Aims to Fill Remaining Posts by January",
+    "ir": "IAEZdin mektepterinde 142 psixolog ishteyt; ministrlik bosh orundardy yanvarga cheyin tolturuuga umtulat",
+    "ru": "В школах ОЭЗИ работают 142 психолога; министерство намерено заполнить оставшиеся вакансии к январю"
+   },
+   "summary": {
+    "en": "The Ministry of Education reports that 142 of 168 school psychologist posts are filled across the ISEZ. The ministry aims to fill the 26 vacancies before the second term begins in January.",
+    "ir": "Bilim berüü ministrligi IAEZ boyunsha mektep psixologdorunun 168 orunun 142si tolturulganyn bildirdi. Ministrlik 26 bosh orundu ekinchi toktom bashtalganga cheyin, yanvarga cheyin tolturuuga umtulat.",
+    "ru": "Министерство образования сообщило, что в школах ОЭЗИ заполнены 142 из 168 ставок школьных психологов. К началу второй четверти в январе ведомство намерено закрыть 26 вакансий."
+   },
+   "body": {
+    "en": [
+     "The Ministry of Education reported on Friday 4 December that 142 psychologists now work in schools across the Irad Special Economic Zone, against 168 posts on the ministry's staffing lists.",
+     "By city and district, 64 of the psychologists work in Talas, 41 in Nurzhan and 11 in Iyık Janyl. The six districts together have 26. In much of the countryside one psychologist serves more than one school. On the ministry's figure of about 555,000 pupils in the ISEZ, this works out at roughly one psychologist for every 3,900 pupils.",
+     "Twenty-six posts remain vacant, most of them in district schools. The ministry is filling them school by school, together with the district education offices. Dinara Seitkulova, head of the ministry's curriculum section, said: \"We want the vacancies closed before the second term opens in January.\"",
+     "Where a psychologist serves more than one school, schools set out the days of the visits so that pupils and parents know when the psychologist is in. In Iyık Janyl, school director Mukaddas Khodjaeva said her school keeps the timetable on the staff-room door.",
+     "Parents who wish to see a psychologist for their child are asked to approach the school director. The director can arrange an appointment or tell the parent which school the psychologist serves that week.",
+     "The Ministry of Education will report on the vacancies once the January term begins."
+    ]
+   },
+   "tags": [
+    "education",
+    "schools",
+    "psychologists",
+    "Ministry of Education"
    ]
   }
  ]

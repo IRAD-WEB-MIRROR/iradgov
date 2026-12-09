@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "items": [
+  {
+   "date": "2026-12-08",
+   "body": {
+    "en": "Ministry of Agriculture and Water Resources",
+    "ir": "Ayıl charba jana suu bayliktarı ministrligi",
+    "ru": "Министерство сельского хозяйства и водных ресурсов"
+   },
+   "title": {
+    "en": "Ministry Publishes List of 24 Small Processing Lines for Talas and Chu Districts in 2027"
+   },
+   "url": "https://agriculture.iradgov.org/news-2026-12-08-ministry-publishes-list-of-24-small-proc.html"
+  },
+  {
+   "date": "2026-12-08",
+   "body": {
+    "en": "Ministry of Education",
+    "ir": "Bilim berüü ministrligi",
+    "ru": "Министерство образования"
+   },
+   "title": {
+    "en": "142 Psychologists Work in ISEZ Schools; Ministry Aims to Fill Remaining Posts by January",
+    "ir": "IAEZdin mektepterinde 142 psixolog ishteyt; ministrlik bosh orundardy yanvarga cheyin tolturuuga umtulat",
+    "ru": "В школах ОЭЗИ работают 142 психолога; министерство намерено заполнить оставшиеся вакансии к январю"
+   },
+   "url": "https://education.iradgov.org/news/2026-12-08-1.html"
+  },
   {
    "date": "2026-12-07",
    "body": {
@@ -54,30 +80,6 @@
     "ru": "Рост потребительских цен в ноябре замедлился до 7,3%, минимум с весны"
    },
    "url": "https://stats.iradgov.org/news/2026-12-04-1.html"
-  },
-  {
-   "date": "2026-12-04",
-   "body": {
-    "en": "Ministry of Health",
-    "ir": "Salamattık saktoo ministrligi",
-    "ru": "Министерство здравоохранения"
-   },
-   "title": {
-    "en": "Ministry of Health Offers Free, Anonymous HIV Testing at Talas Central Bus Station on World AIDS Day"
-   },
-   "url": "https://health.iradgov.org/news-2026-12-04-ministry-of-health-offers-free-anonymous.html"
-  },
-  {
-   "date": "2026-12-04",
-   "body": {
-    "en": "Ministry of Health",
-    "ir": "Salamattık saktoo ministrligi",
-    "ru": "Министерство здравоохранения"
-   },
-   "title": {
-    "en": "1,940 People in the ISEZ Now Receiving HIV Treatment, Ministry of Health Reports"
-   },
-   "url": "https://health.iradgov.org/news-2026-12-04-1-940-people-in-the-isez-now-receiving-h.html"
   }
  ]
 }
