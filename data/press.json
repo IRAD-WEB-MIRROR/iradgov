@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "releases": [
   {
    "id": "2026-10-19-nurzhan-compute-park",
@@ -2234,6 +2234,76 @@
     "schools",
     "psychologists",
     "Ministry of Education"
+   ]
+  },
+  {
+   "id": "2026-12-09-labour-ministry-to-work-with-baspana-shelter-on",
+   "date": "2026-12-09",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Labour and Social Protection",
+    "ir": "Emgek jana sotsialdyk korgoo ministrligi",
+    "ru": "Министерство труда и социальной защиты"
+   },
+   "title": {
+    "en": "Labour Ministry to Work with Baspana Shelter on Ramp and Text Line",
+    "ir": "Ministrlik Baspana menen pandus jana tekst liniyasyn karap chygat",
+    "ru": "Минтруда вместе с «Баспаной» рассмотрит вопрос о пандусе и текстовой линии"
+   },
+   "summary": {
+    "en": "The Ministry of Labour and Social Protection has welcomed the Legal Defense Guild's accessibility check of Talas services for women escaping violence. It will look at a ramp and a text line together with the Baspana shelter.",
+    "ir": "Emgek jana sotsialdyk korgoo ministrligi Baspana menen birge pandus jana tekst liniyasyn karap chygat.",
+    "ru": "Министерство труда и социальной защиты приветствовало проверку доступности услуг для женщин, спасающихся от насилия, и совместно с приютом «Баспана» рассмотрит устройство пандуса и текстовой линии."
+   },
+   "body": {
+    "en": [
+     "The Ministry of Labour and Social Protection, led by Minister Aikerim Kalbaeva, on Thursday welcomed the accessibility check of Talas services for women escaping violence that the Legal Defense Guild published on 6 December. The ministry said the review is a useful, practical contribution to the work of making support services open to every woman who needs them.",
+     "The ministry will look at the installation of a ramp and the introduction of a text-message line together with the Baspana shelter. Baspana, founded in Talas in 2014 by Kunduz Yusupova, offers 30 places for women and children and operates a hotline for those seeking help.",
+     "The shelter is housed in a building supported by the Sisters of the Cross and private donors. The ministry noted the commitment of the shelter's staff and its founder, who have made it their practice not to turn anyone away at the door and to find a roof for each woman the same day.",
+     "The 2021 directive on ramps, secured through the campaign of Ulukbek Erkin uulu, applies to public buildings. The ministry said that cooperation between charities and state bodies on voluntary accessibility arrangements is a constructive way to extend the same principle to privately run services.",
+     "The Guild has proposed that the Ministry of Justice, which registers charities, and the Ministry of Labour and Social Protection agree a joint accessibility plan before spring 2027. The ministry said it will continue its contacts with the shelter and with its partners and will inform the public as the work moves forward."
+    ]
+   },
+   "tags": [
+    "Baspana",
+    "accessibility",
+    "Talas",
+    "social protection"
+   ]
+  },
+  {
+   "id": "2026-12-09-isez-economy-grew-9-1-in-first-ten-months-of-202",
+   "date": "2026-12-09",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Economy",
+    "ir": "Ekonomika ministrligi",
+    "ru": "Министерство экономики"
+   },
+   "title": {
+    "en": "ISEZ Economy Grew 9.1% in First Ten Months of 2026",
+    "ir": "IAEZ ekonomikasy on ayda 9,1 payyzga östü",
+    "ru": "Экономика ОЭЗИ за десять месяцев 2026 года выросла на 9,1%"
+   },
+   "summary": {
+    "en": "The Ministry of Economy, with the Territorial Statistics Office, estimates real growth of 9.1% for January–October 2026, with output at 133.8 billion som. The harvest, construction, oil and power exports and the first stage of the Sary-Bulak restart led the result.",
+    "ir": "Ekonomika ministrligi aldyn ala baalap, 2026-jyldyn yanvar–oktyabr aylarynda IAEZ ekonomikasy 9,1 payyzga östü dep bildirdi. Önümdün kölömü 133,8 milliard som boldu.",
+    "ru": "Министерство экономики совместно с Территориальным статистическим управлением оценивает реальный рост за январь–октябрь 2026 года в 9,1%, объём выпуска — в 133,8 млрд сомов. Рост обеспечили урожай, строительство, экспорт нефти и электроэнергии и первый этап возобновления работы в Сары-Булаке."
+   },
+   "body": {
+    "en": [
+     "The Ministry of Economy announced in Talas today that the economy of the Irad Special Economic Zone grew by an estimated 9.1% in real terms in the first ten months of 2026, compared with the same period of 2025.",
+     "The preliminary national-accounts estimate, prepared together with the Territorial Statistics Office, puts nominal output for January to October at 133.8 billion som, about US$15.9 billion at the official rate of 8.40 som to the dollar. The Bank of Irad, chaired by Azamat Temirov, had estimated growth of 9.4% for January to September.",
+     "The Ministry names the autumn harvest, construction, oil and Toktogul power exports, and the first stage of the Sary-Bulak restart as the main drivers of growth. Minister of Economy Dinara Usupova noted that the restart of the antimony lines at Sary-Bulak, announced by Lieutenant Governor Aidar Maksat in October, is beginning to show in the data.",
+     "Bekbolot Sherov, press secretary of the Ministry, said the figures reflected work across the zone. \"Farms brought in a good crop, builders kept their sites busy and the export lines ran to schedule,\" he said.",
+     "Gulbarchyn Ryskulova, Director of the Territorial Statistics Office, noted that the estimate is preliminary and will be revised when the full-year accounts are completed in spring. The Ministry confirms that the peg of the som to the dollar remains fully backed, and that the full-year accounts will give a firmer picture of how growth was spread across sectors."
+    ]
+   },
+   "tags": [
+    "economy",
+    "GDP",
+    "Sary-Bulak",
+    "Ministry of Economy"
    ]
   }
  ]

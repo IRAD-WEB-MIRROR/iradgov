@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "items": [
+  {
+   "date": "2026-12-09",
+   "body": {
+    "en": "Ministry of Economy",
+    "ir": "Ekonomika ministrligi",
+    "ru": "Министерство экономики"
+   },
+   "title": {
+    "en": "ISEZ Economy Grew 9.1% in First Ten Months of 2026",
+    "ir": "IAEZ ekonomikasy on ayda 9,1 payyzga östü",
+    "ru": "Экономика ОЭЗИ за десять месяцев 2026 года выросла на 9,1%"
+   },
+   "url": "https://economy.iradgov.org/news/2026-12-09-1.html"
+  },
   {
    "date": "2026-12-08",
    "body": {
@@ -66,20 +80,6 @@
     "ru": "Постоянное население ОЭЗИ оценено в 2,74 миллиона человек"
    },
    "url": "https://economy.iradgov.org/news/2026-12-06-1.html"
-  },
-  {
-   "date": "2026-12-04",
-   "body": {
-    "en": "Statistics Office",
-    "ir": "Statistika keñsesi",
-    "ru": "Статистическое управление"
-   },
-   "title": {
-    "en": "Consumer Price Growth Slows to 7.3% in November, Lowest Since Spring",
-    "ir": "Noyabrda baalar 7,3 payyzga östü, jazdan beri eng tömön körsötkuch",
-    "ru": "Рост потребительских цен в ноябре замедлился до 7,3%, минимум с весны"
-   },
-   "url": "https://stats.iradgov.org/news/2026-12-04-1.html"
   }
  ]
 }
