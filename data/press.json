@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "releases": [
   {
    "id": "2026-10-19-nurzhan-compute-park",
@@ -2304,6 +2304,78 @@
     "GDP",
     "Sary-Bulak",
     "Ministry of Economy"
+   ]
+  },
+  {
+   "id": "2026-12-10-building-materials-output-up-29-in-ten-months-as",
+   "date": "2026-12-10",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Economy",
+    "ir": "Ekonomika ministrligi",
+    "ru": "Министерство экономики"
+   },
+   "title": {
+    "en": "Building-Materials Output Up 29% in Ten Months as Ak-Kyr Cement Works Raises Production",
+    "ir": "On ayda kurulush materialdary 29% köp öndürüldü: Ak-Kyr tsement zavody önümdü kötördü",
+    "ru": "Выпуск стройматериалов за десять месяцев вырос на 29%, Аккыр-цемент увеличил производство"
+   },
+   "summary": {
+    "en": "The Territorial Statistics Office reports that production of building materials in the Zone was 29% higher in January–October 2026 than a year earlier. Ak-Kyr Cement Works, the Zone's only cement plant, produced 468,000 tonnes.",
+    "ir": "Aymaktyk statistika kensesi nakty maalymat boyunça 2026-jyldyn yanvar–oktyabrynda kurulush materialdary ötkön jylga karaganda 29% köp öndürüldü. Zonanyn jalgyz tsement zavody Ak-Kyr 468 000 tonna tsement berdi.",
+    "ru": "По данным Территориального статистического управления, выпуск стройматериалов в Зоне за январь–октябрь 2026 года на 29% выше, чем год назад. Аккыр-цемент, единственный цементный завод Зоны, выпустил 468 тысяч тонн."
+   },
+   "body": {
+    "en": [
+     "Production of building materials in the Irad Special Economic Zone was 29 per cent higher in January–October 2026 than in the same months of 2025, according to the ten-month bulletin of the Territorial Statistics Office. The category covers cement, bricks, concrete blocks and roofing sheet. The bulletin is signed by the Office's Director, Gulbarchyn Ryskulova.",
+     "The largest single contributor is Ak-Kyr Cement Works in Sary-Bulak District, the Zone's only cement plant. The plant reports that it produced 468,000 tonnes of cement in the first ten months, an increase of 24 per cent on the same period last year. Its kilns, at the western end of Ak-Kyr, are fired with NurGaz gas and heavy fuel oil.",
+     "Gennady Lisitsyn, Director of Ak-Kyr Cement Works, said most of the cement went to Talas housing sites, road repairs and the air-base strip, with the remainder sold in Kazakhstan. \"The orders have not slowed with the cold,\" he said.",
+     "Talas builders are the plant's principal customers, among them the Turak-Jay mortgage housing complex in western Talas, which is due for completion in 2027. Mr Lisitsyn said no new kiln line is planned for 2027 and that output will rise only as far as the present kilns allow.",
+     "The figures accompany the Ministry of Economy's estimate, announced on Thursday, that the Zone's economy grew 9.1 per cent in the first ten months of 2026, with construction named among the drivers of that growth.",
+     "Prices at the counter have held. In Iyık Janyl, a 50 kg bag of cement remains at 48 som at a hardware yard in the Lower Town."
+    ]
+   },
+   "tags": [
+    "economy",
+    "construction",
+    "statistics",
+    "Ak-Kyr"
+   ]
+  },
+  {
+   "id": "2026-12-10-education-minister-receives-turkish-scholarship",
+   "date": "2026-12-10",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Education",
+    "ir": "Bilim berüü ministrligi",
+    "ru": "Министерство образования"
+   },
+   "title": {
+    "en": "Education Minister Receives Turkish Scholarship Delegation",
+    "ir": "Bilim berüü ministrligi Türkiyadan kelgen delegatsiyany kabyl aldy",
+    "ru": "Министр образования приняла делегацию из Турции по вопросам стипендий для выпускников"
+   },
+   "summary": {
+    "en": "Education Minister Kanykei Umotova received a delegation of a Turkish state scholarship office in Talas on 4 December to discuss study opportunities in Turkey for school leavers of the Zone. The Ministry stresses that Talas State University and the Nurzhan Polytechnic Institute remain the main route for the Zone's young people.",
+    "ir": "Bilim berüü ministri Kanykei Umotova 4-dekabrda Talasta Türkiyanyn stipendiya uyumunun delegatsiyasy menen jolukty. Ministrlik Talas mamlekettik universiteti menen Nurzhan politekhnikalyk instituty jash öspürümdör üchün negizgi jol bolup kala bererin belgiledi.",
+    "ru": "Министр образования Кэнықей Умотова 4 декабря приняла в Таласе делегацию турецкого государственного стипендиального ведомства для обсуждения возможностей обучения выпускников Зоны в Турции. В министерстве подчёркивают, что Таласский государственный университет и Нуржанский политехнический институт остаются основным путём для молодёжи."
+   },
+   "body": {
+    "en": [
+     "Education Minister Kanykei Umotova on Friday 4 December received at the Ministry of Education in Talas a delegation of a Turkish state scholarship office, which travelled from Istanbul. The sides discussed a scholarship programme for school leavers of the Irad Special Economic Zone who wish to study at Turkish universities.",
+     "According to the Ministry, the talks covered information for applicants and the Graduation Test results as the basis for selection. The Ministry described the meeting as educational in character. Details of the programme, including the number of places, subjects and deadlines, have not yet been determined, and no documents were signed.",
+     "The National Graduation Test (Uluttuk Synak), set by the Education Quality Agency and marked out of 500, is the one measure shared by every candidate in the Zone, whether from a Talas lyceum or a village school. Dinara Seitkulova, head of the Ministry's curriculum section, noted that a common scale is the basis of fair selection. The weighting of scores will be considered as the programme is prepared.",
+     "The Minister welcomed the offer as one more door for gifted school leavers. \"It does not replace places at Talas State University or the Nurzhan Polytechnic Institute, which remain the home of Iradi higher education and the route for most of our young people,\" Ms Umotova said.",
+     "About 1,500 Iradis currently study at Turkish universities, some of them supported by Talas Üyü, the student hostel in Istanbul.",
+     "The Ministry of Education will publish the terms of the programme once they are established, so that school leavers and their families can plan ahead of the spring testing season."
+    ]
+   },
+   "tags": [
+    "education",
+    "scholarships",
+    "Turkey",
+    "Graduation Test"
    ]
   }
  ]

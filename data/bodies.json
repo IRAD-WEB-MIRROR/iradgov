@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "items": [
+  {
+   "date": "2026-12-10",
+   "body": {
+    "en": "Statistics Office",
+    "ir": "Statistika keñsesi",
+    "ru": "Статистическое управление"
+   },
+   "title": {
+    "en": "Building-Materials Output Up 29% in Ten Months as Ak-Kyr Cement Works Raises Production",
+    "ir": "On ayda kurulush materialdary 29% köp öndürüldü: Ak-Kyr tsement zavody önümdü kötördü",
+    "ru": "Выпуск стройматериалов за десять месяцев вырос на 29%, Аккыр-цемент увеличил производство"
+   },
+   "url": "https://stats.iradgov.org/news/2026-12-10-1.html"
+  },
+  {
+   "date": "2026-12-10",
+   "body": {
+    "en": "Ministry of Economy",
+    "ir": "Ekonomika ministrligi",
+    "ru": "Министерство экономики"
+   },
+   "title": {
+    "en": "Building-Materials Output Up 29% in Ten Months as Ak-Kyr Cement Works Raises Production",
+    "ir": "On ayda kurulush materialdary 29% köp öndürüldü: Ak-Kyr tsement zavody önümdü kötördü",
+    "ru": "Выпуск стройматериалов за десять месяцев вырос на 29%, Аккыр-цемент увеличил производство"
+   },
+   "url": "https://economy.iradgov.org/news/2026-12-10-1.html"
+  },
+  {
+   "date": "2026-12-10",
+   "body": {
+    "en": "Ministry of Education",
+    "ir": "Bilim berüü ministrligi",
+    "ru": "Министерство образования"
+   },
+   "title": {
+    "en": "Education Minister Receives Turkish Scholarship Delegation",
+    "ir": "Bilim berüü ministrligi Türkiyadan kelgen delegatsiyany kabyl aldy",
+    "ru": "Министр образования приняла делегацию из Турции по вопросам стипендий для выпускников"
+   },
+   "url": "https://education.iradgov.org/news/2026-12-10-1.html"
+  },
   {
    "date": "2026-12-09",
    "body": {
@@ -40,46 +82,6 @@
     "ru": "В школах ОЭЗИ работают 142 психолога; министерство намерено заполнить оставшиеся вакансии к январю"
    },
    "url": "https://education.iradgov.org/news/2026-12-08-1.html"
-  },
-  {
-   "date": "2026-12-07",
-   "body": {
-    "en": "Ministry of Agriculture and Water Resources",
-    "ir": "Ayıl charba jana suu bayliktarı ministrligi",
-    "ru": "Министерство сельского хозяйства и водных ресурсов"
-   },
-   "title": {
-    "en": "Ministry to Assess Winter Ice Store for Tash-Bulak's Spring Canal Water"
-   },
-   "url": "https://agriculture.iradgov.org/news-2026-12-07-ministry-to-assess-winter-ice-store-for.html"
-  },
-  {
-   "date": "2026-12-06",
-   "body": {
-    "en": "Statistics Office",
-    "ir": "Statistika keñsesi",
-    "ru": "Статистическое управление"
-   },
-   "title": {
-    "en": "Permanent Population of the ISEZ Estimated at 2.74 Million",
-    "ir": "IAEZde turgundardyn sany 2 742 000 dep baalandy",
-    "ru": "Постоянное население ОЭЗИ оценено в 2,74 миллиона человек"
-   },
-   "url": "https://stats.iradgov.org/news/2026-12-06-1.html"
-  },
-  {
-   "date": "2026-12-06",
-   "body": {
-    "en": "Ministry of Economy",
-    "ir": "Ekonomika ministrligi",
-    "ru": "Министерство экономики"
-   },
-   "title": {
-    "en": "Permanent Population of the ISEZ Estimated at 2.74 Million",
-    "ir": "IAEZde turgundardyn sany 2 742 000 dep baalandy",
-    "ru": "Постоянное население ОЭЗИ оценено в 2,74 миллиона человек"
-   },
-   "url": "https://economy.iradgov.org/news/2026-12-06-1.html"
   }
  ]
 }
