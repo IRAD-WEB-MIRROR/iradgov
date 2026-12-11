@@ -1,8 +1,8 @@
 {
- "date": "2026-12-11",
- "updated": "2026-12-11T03:07+06:00",
+ "date": "2026-12-12",
+ "updated": "2026-12-12T03:07+06:00",
  "label": {
-  "en": "Daily figures, 11 December 2026",
+  "en": "Daily figures, 12 December 2026",
   "ir": "Kündölük körsötküchtör",
   "ru": "Ежедневные показатели"
  },
@@ -282,7 +282,7 @@
     },
     "elevation_m": 1270,
     "high": 2,
-    "low": -7,
+    "low": -5,
     "code": 2,
     "label": {
      "en": "Partly cloudy",
@@ -292,27 +292,16 @@
     "precip_mm": 0.0,
     "inversion": false,
     "temps_3h": [
-     -4,
-     -6,
-     -7,
+     -3,
      -5,
-     -1,
+     -5,
+     -4,
+     0,
      2,
      1,
      -1
     ],
     "forecast": [
-     {
-      "date": "2026-12-12",
-      "high": 2,
-      "low": -5,
-      "code": 2,
-      "label": {
-       "en": "Partly cloudy",
-       "ir": "Jarım-jartı bulut",
-       "ru": "Переменная облачность"
-      }
-     },
      {
       "date": "2026-12-13",
       "high": 2,
@@ -334,6 +323,17 @@
        "ir": "Achık",
        "ru": "Ясно"
       }
+     },
+     {
+      "date": "2026-12-15",
+      "high": 3,
+      "low": -6,
+      "code": 0,
+      "label": {
+       "en": "Clear",
+       "ir": "Achık",
+       "ru": "Ясно"
+      }
      }
     ]
    },
@@ -347,36 +347,25 @@
     "elevation_m": 470,
     "high": 3,
     "low": -7,
-    "code": 3,
+    "code": 2,
     "label": {
-     "en": "Cloudy",
-     "ir": "Bulut",
-     "ru": "Облачно"
+     "en": "Partly cloudy",
+     "ir": "Jarım-jartı bulut",
+     "ru": "Переменная облачность"
     },
     "precip_mm": 0.0,
     "inversion": false,
     "temps_3h": [
-     -3,
+     -4,
      -6,
      -7,
      -4,
      0,
      3,
      2,
-     0
+     -1
     ],
     "forecast": [
-     {
-      "date": "2026-12-12",
-      "high": 3,
-      "low": -7,
-      "code": 2,
-      "label": {
-       "en": "Partly cloudy",
-       "ir": "Jarım-jartı bulut",
-       "ru": "Переменная облачность"
-      }
-     },
      {
       "date": "2026-12-13",
       "high": 5,
@@ -398,6 +387,17 @@
        "ir": "Tuman",
        "ru": "Туман"
       }
+     },
+     {
+      "date": "2026-12-15",
+      "high": 2,
+      "low": -9,
+      "code": 0,
+      "label": {
+       "en": "Clear",
+       "ir": "Achık",
+       "ru": "Ясно"
+      }
      }
     ]
    },
@@ -409,38 +409,27 @@
      "ru": "Ийык Джаныл"
     },
     "elevation_m": 650,
-    "high": 4,
-    "low": -2,
-    "code": 1,
+    "high": 7,
+    "low": -1,
+    "code": 2,
     "label": {
-     "en": "Mainly clear",
-     "ir": "Negizinen achık",
-     "ru": "Преимущественно ясно"
+     "en": "Partly cloudy",
+     "ir": "Jarım-jartı bulut",
+     "ru": "Переменная облачность"
     },
     "precip_mm": 0.0,
-    "inversion": true,
+    "inversion": false,
     "temps_3h": [
-     0,
-     -2,
-     -2,
-     -1,
      2,
-     4,
-     3,
-     1
+     0,
+     -1,
+     1,
+     5,
+     7,
+     7,
+     5
     ],
     "forecast": [
-     {
-      "date": "2026-12-12",
-      "high": 7,
-      "low": -1,
-      "code": 2,
-      "label": {
-       "en": "Partly cloudy",
-       "ir": "Jarım-jartı bulut",
-       "ru": "Переменная облачность"
-      }
-     },
      {
       "date": "2026-12-13",
       "high": 4,
@@ -462,6 +451,17 @@
        "ir": "Negizinen achık",
        "ru": "Преимущественно ясно"
       }
+     },
+     {
+      "date": "2026-12-15",
+      "high": 6,
+      "low": -3,
+      "code": 1,
+      "label": {
+       "en": "Mainly clear",
+       "ir": "Negizinen achık",
+       "ru": "Преимущественно ясно"
+      }
      }
     ]
    },
@@ -474,37 +474,26 @@
     },
     "elevation_m": 880,
     "high": 5,
-    "low": -8,
-    "code": 3,
+    "low": -6,
+    "code": 1,
     "label": {
-     "en": "Cloudy",
-     "ir": "Bulut",
-     "ru": "Облачно"
+     "en": "Mainly clear",
+     "ir": "Negizinen achık",
+     "ru": "Преимущественно ясно"
     },
     "precip_mm": 0.0,
     "inversion": false,
     "temps_3h": [
-     -4,
-     -7,
-     -8,
+     -2,
      -5,
+     -6,
+     -3,
      2,
      5,
      4,
-     0
+     1
     ],
     "forecast": [
-     {
-      "date": "2026-12-12",
-      "high": 5,
-      "low": -6,
-      "code": 1,
-      "label": {
-       "en": "Mainly clear",
-       "ir": "Negizinen achık",
-       "ru": "Преимущественно ясно"
-      }
-     },
      {
       "date": "2026-12-13",
       "high": 5,
@@ -526,6 +515,17 @@
        "ir": "Achık",
        "ru": "Ясно"
       }
+     },
+     {
+      "date": "2026-12-15",
+      "high": 6,
+      "low": -6,
+      "code": 0,
+      "label": {
+       "en": "Clear",
+       "ir": "Achık",
+       "ru": "Ясно"
+      }
      }
     ]
    },
@@ -537,38 +537,27 @@
      "ru": "Токтогул"
     },
     "elevation_m": 1000,
-    "high": 4,
-    "low": -7,
-    "code": 3,
+    "high": 5,
+    "low": -3,
+    "code": 2,
     "label": {
-     "en": "Cloudy",
-     "ir": "Bulut",
-     "ru": "Облачно"
+     "en": "Partly cloudy",
+     "ir": "Jarım-jartı bulut",
+     "ru": "Переменная облачность"
     },
     "precip_mm": 0.0,
     "inversion": false,
     "temps_3h": [
+     0,
+     -2,
      -3,
-     -6,
-     -7,
-     -5,
-     1,
-     4,
+     -1,
      3,
-     0
+     5,
+     4,
+     2
     ],
     "forecast": [
-     {
-      "date": "2026-12-12",
-      "high": 5,
-      "low": -3,
-      "code": 2,
-      "label": {
-       "en": "Partly cloudy",
-       "ir": "Jarım-jartı bulut",
-       "ru": "Переменная облачность"
-      }
-     },
      {
       "date": "2026-12-13",
       "high": 3,
@@ -590,6 +579,17 @@
        "ir": "Tuman",
        "ru": "Туман"
       }
+     },
+     {
+      "date": "2026-12-15",
+      "high": 1,
+      "low": -6,
+      "code": 0,
+      "label": {
+       "en": "Clear",
+       "ir": "Achık",
+       "ru": "Ясно"
+      }
      }
     ]
    },
@@ -602,37 +602,26 @@
     },
     "elevation_m": 800,
     "high": 7,
-    "low": -5,
-    "code": 3,
+    "low": -2,
+    "code": 2,
     "label": {
-     "en": "Cloudy",
-     "ir": "Bulut",
-     "ru": "Облачно"
+     "en": "Partly cloudy",
+     "ir": "Jarım-jartı bulut",
+     "ru": "Переменная облачность"
     },
     "precip_mm": 0.0,
     "inversion": false,
     "temps_3h": [
+     1,
      -1,
-     -4,
-     -5,
      -2,
-     4,
+     0,
+     5,
      7,
      6,
-     3
+     4
     ],
     "forecast": [
-     {
-      "date": "2026-12-12",
-      "high": 7,
-      "low": -2,
-      "code": 2,
-      "label": {
-       "en": "Partly cloudy",
-       "ir": "Jarım-jartı bulut",
-       "ru": "Переменная облачность"
-      }
-     },
      {
       "date": "2026-12-13",
       "high": 6,
@@ -654,6 +643,17 @@
        "ir": "Achık",
        "ru": "Ясно"
       }
+     },
+     {
+      "date": "2026-12-15",
+      "high": 7,
+      "low": -2,
+      "code": 1,
+      "label": {
+       "en": "Mainly clear",
+       "ir": "Negizinen achık",
+       "ru": "Преимущественно ясно"
+      }
      }
     ]
    },
@@ -665,8 +665,8 @@
      "ru": "Мерке"
     },
     "elevation_m": 700,
-    "high": 2,
-    "low": -8,
+    "high": 3,
+    "low": -7,
     "code": 2,
     "label": {
      "en": "Partly cloudy",
@@ -676,27 +676,16 @@
     "precip_mm": 0.0,
     "inversion": false,
     "temps_3h": [
-     -5,
-     -7,
-     -8,
+     -4,
      -6,
-     -1,
+     -7,
+     -4,
+     0,
+     3,
      2,
-     1,
-     -2
+     -1
     ],
     "forecast": [
-     {
-      "date": "2026-12-12",
-      "high": 3,
-      "low": -7,
-      "code": 2,
-      "label": {
-       "en": "Partly cloudy",
-       "ir": "Jarım-jartı bulut",
-       "ru": "Переменная облачность"
-      }
-     },
      {
       "date": "2026-12-13",
       "high": 5,
@@ -711,6 +700,17 @@
      {
       "date": "2026-12-14",
       "high": 4,
+      "low": -7,
+      "code": 0,
+      "label": {
+       "en": "Clear",
+       "ir": "Achık",
+       "ru": "Ясно"
+      }
+     },
+     {
+      "date": "2026-12-15",
+      "high": 5,
       "low": -7,
       "code": 0,
       "label": {
@@ -738,8 +738,8 @@
      "ir": "Nurzhan",
      "ru": "Нуржан"
     },
-    "aqi": 155,
-    "pm25": 60.5,
+    "aqi": 151,
+    "pm25": 56.1,
     "category": "unhealthy",
     "label": {
      "en": "Unhealthy",
@@ -756,8 +756,8 @@
      "ir": "Talas",
      "ru": "Талас"
     },
-    "aqi": 109,
-    "pm25": 38.7,
+    "aqi": 116,
+    "pm25": 41.4,
     "category": "sensitive",
     "label": {
      "en": "Unhealthy for sensitive groups",
@@ -774,16 +774,16 @@
      "ir": "Iyık Janyl",
      "ru": "Ийык Джаныл"
     },
-    "aqi": 136,
-    "pm25": 49.7,
-    "category": "sensitive",
+    "aqi": 94,
+    "pm25": 32.4,
+    "category": "moderate",
     "label": {
-     "en": "Unhealthy for sensitive groups",
-     "ir": "Sezgich adamdarga ziyan",
-     "ru": "Вредно для чувствительных групп"
+     "en": "Moderate",
+     "ir": "Ortocho",
+     "ru": "Умеренное"
     },
     "heating_season": true,
-    "inversion": true
+    "inversion": false
    }
   ]
  },
@@ -794,10 +794,10 @@
    "ru": "Ежедневная сводка Ирадэнерго по водохранилищу"
   },
   "toktogul": {
-   "storage_km3": 14.45,
+   "storage_km3": 14.39,
    "total_km3": 19.0,
-   "fill_pct": 76.1,
-   "change_mcm": -73,
+   "fill_pct": 75.7,
+   "change_mcm": -62,
    "trend": "drawing-down",
    "trend_label": {
     "en": "Drawing down",
@@ -858,7 +858,7 @@
      "ru": "Открыто"
     },
     "high": 1,
-    "low": -8,
+    "low": -6,
     "snow": false
    },
    {
@@ -876,7 +876,7 @@
      "ru": "Цепи или зимние шины"
     },
     "high": -3,
-    "low": -12,
+    "low": -10,
     "snow": false
    },
    {
@@ -894,7 +894,7 @@
      "ru": "Закрыто на зиму"
     },
     "high": -7,
-    "low": -16,
+    "low": -14,
     "snow": false
    },
    {
@@ -912,7 +912,7 @@
      "ru": "Цепи или зимние шины"
     },
     "high": -10,
-    "low": -19,
+    "low": -17,
     "snow": false
    },
    {
@@ -930,7 +930,7 @@
      "ru": "Цепи или зимние шины"
     },
     "high": -10,
-    "low": -19,
+    "low": -17,
     "snow": false
    },
    {
@@ -948,7 +948,7 @@
      "ru": "Закрыто на зиму"
     },
     "high": -11,
-    "low": -20,
+    "low": -18,
     "snow": false
    },
    {
@@ -966,7 +966,7 @@
      "ru": "Цепи или зимние шины"
     },
     "high": -7,
-    "low": -16,
+    "low": -14,
     "snow": false
    },
    {
@@ -984,7 +984,7 @@
      "ru": "Закрыто на зиму"
     },
     "high": -10,
-    "low": -19,
+    "low": -17,
     "snow": false
    },
    {
@@ -1002,7 +1002,7 @@
      "ru": "Закрыто на зиму"
     },
     "high": -11,
-    "low": -20,
+    "low": -18,
     "snow": false
    }
   ],
