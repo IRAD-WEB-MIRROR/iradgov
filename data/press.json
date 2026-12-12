@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "releases": [
   {
    "id": "2026-10-19-nurzhan-compute-park",
@@ -2376,6 +2376,77 @@
     "scholarships",
     "Turkey",
     "Graduation Test"
+   ]
+  },
+  {
+   "id": "2026-12-11-lower-naryn-district-to-take-applications-for-re",
+   "date": "2026-12-11",
+   "type": "district",
+   "source": {
+    "en": "Lower Naryn District Administration",
+    "ir": "Tömönkü Naryn rayonunun administratsiyasy",
+    "ru": "Администрация Нижненарынского района"
+   },
+   "title": {
+    "en": "Lower Naryn District to Take Applications for Re-Measuring of Bazar-Korgon Farm Plots in January",
+    "ir": "Bazar-Korgondo jer tilkelerin kaita ölchöö üchün Üchtün ayynda arizalar kabyl alynat",
+    "ru": "В январе в Нижненарынском районе начнётся приём заявок на повторный замер участков в Базар-Коргоне"
+   },
+   "summary": {
+    "en": "The Lower Naryn District Administration will accept applications from plot holders in January for the re-measuring of the oldest farm plots on the Bazar-Korgon canals. The Lower Naryn Irrigation Section will use the corrected areas when it draws up the spring water rota.",
+    "ir": "Tömönkü Naryn rayonunun administratsiyasy Üchtün ayynda Bazar-Korgon kanaldaryndagy eñ eski jer tilkelerin kaita ölchöö üchün arizalardy kabyl alat. Jazgy suu rotasyn düzgöndö tüzülgön maydandar kollonulat.",
+    "ru": "Администрация Нижненарынского района в январе примет заявки от владельцев участков на повторный замер самых старых участков на каналах Базар-Коргона. Исправленные площади будут учтены при составлении весенней очерёдности полива."
+   },
+   "body": {
+    "en": [
+     "The Lower Naryn District Administration will accept applications from plot holders in January for the re-measuring of the oldest farm plots on the Bazar-Korgon canals. The Lower Naryn Irrigation Section will use the corrected areas when it draws up the water rota for the spring season.",
+     "The matter was discussed on Monday 7 December at the winter meeting of the Bazar-Korgon water users' association, held in the town. Representatives of the Lower Naryn Irrigation Section, which operates the Naryn-fed canals for the Ministry of Agriculture and Water Resources, and of the District Administration took part alongside walnut and melon growers.",
+     "According to the association, about 1,150 of the roughly 6,400 farm plots on the Bazar-Korgon canals carry measurements dating from before 2010. Members noted that on some of these plots the recorded area and owner entries should be brought up to date, so that water turns are calculated from current figures.",
+     "The head of the association, Bekzod Kodirov, asked that the Technical Inventory Bureau re-measure the oldest plots this winter, while the canals are quiet. The head of the Lower Naryn District Administration, Alisher Kholmatov, confirmed that the bureau will take applications from plot holders from January.",
+     "\"We are not setting new rules,\" Mr Kholmatov said. \"We are asking that each plot be written down as it stands.\"",
+     "The provisional seasonal irrigation schedule is published by 15 April each year. Growers in the farm-belt villages, including Sopol-Tepa and Korgoncho, will be informed of the application arrangements through the District Administration in January."
+    ]
+   },
+   "tags": [
+    "Lower Naryn District",
+    "Bazar-Korgon",
+    "irrigation",
+    "farm plots"
+   ]
+  },
+  {
+   "id": "2026-12-11-ministry-tests-satellite-crop-map-to-help-plan-f",
+   "date": "2026-12-11",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Agriculture and Water Resources",
+    "ir": "Ayyl charba jana suu resurstary ministrligi",
+    "ru": "Министерство сельского хозяйства и водных ресурсов"
+   },
+   "title": {
+    "en": "Ministry Tests Satellite Crop Map to Help Plan Fairer Spring Canal Water",
+    "ir": "Ministrlik sputniktik egin kartasyn synaktan ötkördü",
+    "ru": "Министерство опробовало спутниковую карту посевов для более справедливого распределения весенней воды"
+   },
+   "summary": {
+    "en": "The Ministry of Agriculture and Water Resources has run a pilot satellite crop map on the 2026 season in the Talas valley and the Chu oasis. The map is a planning aid for the 2027 spring water schedule, not an inspection tool.",
+    "ir": "Ministrlik 2026-jylky mezgilde Talas jana Chu üchün sputniktik egin kartasyn synaktan ötkördü. Karta 2027-jylky bakyt suusun plandoo üchün, teksherüü üchün emes.",
+    "ru": "Министерство сельского хозяйства и водных ресурсов провело пилотный проект спутниковой карты посевов по сезону 2026 года в Таласской долине и Чуйском оазисе. Карта служит пособием для планирования весеннего графика воды 2027 года, а не инструментом проверок."
+   },
+   "body": {
+    "en": [
+     "The Ministry of Agriculture and Water Resources has run a pilot satellite \"crop map\" on the 2026 season and on 8 December informed farmers of the results. The web map, built from public satellite images, shows what was grown in each field of the Talas valley and the Chu oasis and marks fields whose yield fell well below that of their neighbours.",
+     "The pilot covers about 31,000 hectares and flagged roughly 1,900 fields. Agronomists from Talas State University then walked a sample of the flagged fields to compare what the images showed with conditions on the ground, looking at soil, seed and the way each field was watered.",
+     "Ministry staff report that the clearest pattern was found at the tail of the Eski-Aryk canal, whose rebuilt sections are due to carry spring water more evenly. The ministry regards the finding as a useful guide to where water arrived late or thin during the season.",
+     "Minister Melis Nurmatov presented the map as a tool for planners. \"It helps us see where water arrived late or thin, so the spring schedule can be drawn with that in mind,\" the Minister said. The crop map is a planning aid for the 2027 spring water schedule and for the ministry's small processing lines, which are due to open to Talas and Chu farms in 2027. Results are not published field by field, and canal turns continue to be set by the canal rota.",
+     "Because the fields now lie under snow, no new images can be used this winter. The first live season for the crop map will be spring 2027, when the rebuilt Eski-Aryk sections will see their first full test in the farmers' own fields. The Ministry of Agriculture and Water Resources will continue its work with Talas State University and with farm households of the Talas and Chu districts."
+    ]
+   },
+   "tags": [
+    "agriculture",
+    "irrigation",
+    "Talas",
+    "Chu"
    ]
   }
  ]
