@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "releases": [
   {
    "id": "2026-10-19-nurzhan-compute-park",
@@ -2447,6 +2447,79 @@
     "irrigation",
     "Talas",
     "Chu"
+   ]
+  },
+  {
+   "id": "2026-12-12-iradenergo-explores-carbon-credits-to-help-finan",
+   "date": "2026-12-12",
+   "type": "ministry",
+   "source": {
+    "en": "Department of Energy",
+    "ir": "Energetika departamenti",
+    "ru": "Департамент энергетики"
+   },
+   "title": {
+    "en": "Iradenergo Explores Carbon Credits to Help Finance Modernised City Grids",
+    "ir": "Iradenergo uglerod kreditterin tarmaktardy jangyrtuuga jardam bere alaryn surap jatat",
+    "ru": "«Ирадэнерго» изучает возможность использования углеродных кредитов для финансирования модернизации городских сетей"
+   },
+   "summary": {
+    "en": "The state utility Iradenergo has asked two consultancies and a Bishkek broker whether voluntary carbon credits could help pay for the Network Losses Programme. The Department of Energy says any income would go back into the networks.",
+    "ir": "Iradenergo eki konsultatsiyalyk kompaniyadan jana Bishkektegi brokerden uglerod kreditterin satyp, Tarmaktardagy jogotuulardy azaytuu programmasyna karajat tabuuga bolobu, dep surady.",
+    "ru": "Государственная компания «Ирадэнерго» обратилась к двум консалтинговым фирмам и бишкекскому брокеру с вопросом, можно ли с помощью добровольных углеродных кредитов профинансировать Программу сокращения потерь в сетях. Департамент энергетики сообщает, что любые поступления будут направлены на модернизацию сетей."
+   },
+   "body": {
+    "en": [
+     "Iradenergo is exploring whether voluntary carbon credits could help pay for the modernisation of the electricity networks serving Talas, Nurzhan and the districts, the state utility said on Wednesday 9 December.",
+     "The company has put the question to two consultancies and a Bishkek broker. The aim is to support the Network Losses Programme, which funds new meters and the rebuilding of ageing lines in order to reduce the power lost between the station and the consumer.",
+     "Iradenergo spokesman Vladislav Ten described the step as an early one. No buyer, registry, price or contract has been agreed, and the company will report to the Department of Energy if the consultants and the broker identify a workable route.",
+     "As the certificates of the Irad Special Economic Zone are not recognised abroad and Irad has no country code of its own, any credits would be registered through a Kyrgyz-registered company, following the arrangement already used for the Zone's exports.",
+     "The first consultant estimate is that cutting network losses could save between 40,000 and 70,000 tonnes of carbon dioxide equivalent a year. Most of the saving would come from leaving more power in the Naryn cascade available for export. The Toktogul dam and the cascade stations themselves are not part of the proposal.",
+     "The Department of Energy, which holds the state's shares in Iradenergo, confirmed that any income would be used for the programme. \"If money comes, it goes to the networks, not to the budget,\" said Director Sofya Kuznetsova.",
+     "Iradenergo, led by General Director Toktosun Baitikov, continues its work towards the programme's target of reducing network losses to 11 per cent. For households and businesses the objective is a steadier supply during the heating season and fewer line failures in cold weather."
+    ]
+   },
+   "tags": [
+    "energy",
+    "Iradenergo",
+    "Network Losses Programme",
+    "carbon credits"
+   ]
+  },
+  {
+   "id": "2026-12-12-autumn-overhauls-on-the-lower-naryn-cascade-comp",
+   "date": "2026-12-12",
+   "type": "ministry",
+   "source": {
+    "en": "Department of Energy",
+    "ir": "Energetika departamenti",
+    "ru": "Департамент энергетики"
+   },
+   "title": {
+    "en": "Autumn Overhauls on the Lower Naryn Cascade Completed Ahead of the Winter Peak",
+    "ir": "Naryn kaskadyndagy küzgü abaldoo ishteri kyshtyn aldynda tamamdaldy",
+    "ru": "Осенний ремонт на нижнем Нарынском каскаде завершён до зимнего пика"
+   },
+   "summary": {
+    "en": "Iradenergo has completed its autumn overhaul programme on the lower Naryn cascade under the oversight of the Department of Energy. All four Toktogul units are available, and supply is normal in Talas, Nurzhan and Iyık Janyl.",
+    "ir": "Iradenergo Energetika departamentinin közömölü astynda töömönkü Naryn kaskadyndagy küzgü abaldoo ishterin tamamdady. Toktogulda tört agregattyn bardygy daiyn, Talas, Nurzhan jana Iyık Janylda energiya menen kamsyzdoo kadimkidey.",
+    "ru": "«Ирадэнерго» завершило программу осеннего ремонта на нижнем Нарынском каскаде под надзором Департамента энергетики. Все четыре агрегата Токтогула готовы к зиме, электроснабжение в Таласе, Нуржане и Иык-Жаныле в норме."
+   },
+   "body": {
+    "en": [
+     "The state utility Iradenergo has completed its autumn overhaul programme on the lower Naryn cascade, the company reported on Wednesday 9 December. The stations that feed the Zone's grid now enter the coldest weeks of the year with every generating unit available.",
+     "Two units at the Tash-Kömür Hydroelectric Station and one unit at Shamaldy-Sai were stripped down, repaired and returned to service. Routine maintenance was also finished at the Kurpsai and Uch-Kurgan stations. The work was scheduled for the low-demand weeks after the irrigation season, when water could be spared and the grid had room to manage without the machines.",
+     "Iradenergo spokesman Vladislav Ten confirmed that all four units at Toktogul, which were refitted this year, are available for the winter and that none had to be taken out for overhaul. \"The cascade goes into the cold weeks with every unit ready,\" Mr Ten said. The programme was carried out under the oversight of the Department of Energy, and the company credited its station engineers and crews for finishing the work ahead of the January peak.",
+     "Toktogul is drawing down on the schedule published earlier this month. According to Iradenergo, the reservoir stood at 14.59 cubic kilometres of its 19 (76.8 per cent full) on 9 December. By Saturday morning the figure was 14.39 cubic kilometres, or 75.7 per cent, with a daily drawdown of 62 million cubic metres.",
+     "Exports of electricity to Uzbekistan and Kazakhstan continue on the contract schedule, and no power imports are planned for the winter. Supply is normal in Talas, Nurzhan and Iyık Janyl, with no scheduled cuts.",
+     "Iradenergo will continue to publish the Toktogul reservoir level and drawdown through the winter. Households may reach the company's faults line on 1-55 on weekdays."
+    ]
+   },
+   "tags": [
+    "energy",
+    "Iradenergo",
+    "Toktogul",
+    "Naryn cascade"
    ]
   }
  ]
