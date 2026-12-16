@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-16",
  "releases": [
   {
    "id": "2026-10-19-nurzhan-compute-park",
@@ -2591,6 +2591,78 @@
     "cotton",
     "Lower Naryn",
     "border trade"
+   ]
+  },
+  {
+   "id": "2026-12-15-forestry-and-protected-areas-service-records-thr",
+   "date": "2026-12-15",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Natural Resources",
+    "ir": "Tabigyy Resurstar Ministrligi",
+    "ru": "Министерство природных ресурсов"
+   },
+   "title": {
+    "en": "Forestry and Protected Areas Service Records Three Unpermitted Hand-Dug Sites in Upper Besh-Tash",
+    "ir": "Tokoy jana Korgolgon Aymaktar Kyzmaty Besh-Tash parkynyn jogorku jagynda üch jerde ruksatsyz kazuunun izderin tapty",
+    "ru": "Служба лесного хозяйства и охраняемых территорий зафиксировала три несанкционированных участка ручных раскопок в верховьях Бешташа"
+   },
+   "summary": {
+    "en": "The Ministry of Natural Resources reports that autumn ranger surveys found hand-dug pits and sluice-box remains at three spots on a stream in upper Besh-Tash National Park. No mining licence exists for the park or its buffer zone; the sites have been mapped and will be re-checked in spring.",
+    "ir": "Tabigyy Resurstar Ministrligi rejyerlerdin küzgü tekshermesinde Besh-Tash uluttuk parkynyn jogorku jagyndagy agymda üch jerde kol menen kazylgan orlor jana juuu kutularynyn kaldyktary tabylganyn kabar kyldy. Park jana anyn korgoo zonasy üchün tokoy-tashtoo ruksaty berilgen emes; jerler kartaga tüshürülüp, jazda kaita teksherilet.",
+    "ru": "Министерство природных ресурсов сообщает, что осенние обследования рейнджеров выявили ручные ямы и остатки промывочных лотков в трёх местах на ручье в верховьях национального парка Бешташ. Лицензии на добычу для парка и его буферной зоны не существует; участки нанесены на карту и будут проверены повторно весной."
+   },
+   "body": {
+    "en": [
+     "The Forestry and Protected Areas Service of the Ministry of Natural Resources has reported that this autumn's ranger survey of Besh-Tash National Park found fresh hand-dug pits and the remains of sluice boxes at three spots on a stream in the upper valley. The Service announced the findings on 12 December.",
+     "The sites lie where the edge of the park meets Akjele pastures in the Talas Alatau. Together they account for about 0.6 hectares of disturbed stream bank. Rangers have photographed and mapped each site.",
+     "The Ministry's licensing register lists no mining licence for Besh-Tash National Park or its buffer zone, and the Service has confirmed that the workings form no part of any permitted activity. \"Nothing here was authorised, and nothing here is on our register,\" said Asylbek Toktomushev, Director of the Forestry and Protected Areas Service.",
+     "Because the upper stream runs close to land covered by the Iradi Freedom Society's moratorium on open-pit mining, the Service has written to the Akjele elders' council to share what the rangers have mapped and to ask for the elders' assistance. No arrests have been made, and no individual has been named.",
+     "Rangers will return to the three sites in spring, once the snow has melted, to establish whether any digging has continued or whether the stream banks are recovering. The ground lies under snow through the winter months, and no new work is expected before then. The Ministry will publish the spring findings.",
+     "The Service asks hikers and herders who use the new winter route through the upper valley to report any digging they observe to the Besh-Tash Ranger Headquarters."
+    ]
+   },
+   "tags": [
+    "Natural Resources",
+    "Besh-Tash",
+    "Protected Areas",
+    "Rangers"
+   ]
+  },
+  {
+   "id": "2026-12-15-ministry-compares-satellite-images-of-besh-tash",
+   "date": "2026-12-15",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Natural Resources",
+    "ir": "Tabigyy resurstar ministrligi",
+    "ru": "Министерство природных ресурсов"
+   },
+   "title": {
+    "en": "Ministry Compares Satellite Images of Besh-Tash Park with Rangers' Notes, Marks Three Patches of Disturbed Ground",
+    "ir": "Besh-Tash Uluttuk Parkynda sputnik suröttörü üch buzulgan jerdi körsöttü",
+    "ru": "Министерство сравнило спутниковые снимки парка «Беш-Таш» с записями рейнджеров и отметило три участка нарушенной земли"
+   },
+   "summary": {
+    "en": "The Ministry of Natural Resources has set September and November satellite images of upper Besh-Tash beside rangers' field notes and marked three patches of turned ground, about 1.4 hectares in all, in the park's buffer zone. The ministry repeated that no gold licence has ever been issued in the park.",
+    "ir": "Tabigyy resurstar ministrligi sentyabr jana noyabr aylaryndagy sputnik suröttörün parktyn korgoochularynyn jazuulary menen salyshtyryp, buferdik zonadan üch buzulgan jerdi belgiledi. Parkta altyn üchün ech kachan litsenziya berilgen emes.",
+    "ru": "Министерство природных ресурсов сопоставило сентябрьские и ноябрьские спутниковые снимки верховий «Беш-Таш» с полевыми записями рейнджеров и отметило три участка вскопанной земли общей площадью около 1,4 гектара в буферной зоне парка. Министерство подтвердило, что лицензий на добычу золота в парке никогда не выдавалось."
+   },
+   "body": {
+    "en": [
+     "The Ministry of Natural Resources has compared satellite images of the upper valley of Besh-Tash National Park, taken in September and November, with the field notes of park rangers on hand digging for gold. The comparison has marked three patches of disturbed ground.",
+     "Together the patches cover about 1.4 hectares along a single upper stream. They lie in the park's buffer zone, outside the core area of roughly 11,000 hectares, which makes up a third of the park's 32,400 hectares.",
+     "Asylbek Toktomushev, director of the Forestry and Protected Areas Service, said the images give the rangers a view that foot patrols cannot give in winter. \"The images tell us where to look; the rangers tell us what we are looking at,\" he said. \"The damage is small, and we intend to keep it small.\"",
+     "The ministry, headed by Minister Chingiz Asanov, confirmed that no gold licence has ever been issued in the park. Placer gold work anywhere in the Irad Special Economic Zone requires a licence under the 1995 Hydrocarbon and Mining Code.",
+     "Rangers from the Besh-Tash Ranger Headquarters will walk the three sites on the first clear day, mark each one and photograph it for the file. No arrests have been made and no suspects have been named. The inspection will establish what was done and when before any further step is considered.",
+     "Visitors are not affected. The winter route to the Lower Tarn remains open. The Forestry and Protected Areas Service asks walkers who come across freshly turned soil or spoil heaps along the upper stream to report them to the Ranger Headquarters rather than approach the workings."
+    ]
+   },
+   "tags": [
+    "Besh-Tash",
+    "Natural Resources",
+    "Protected areas",
+    "Satellite monitoring"
    ]
   }
  ]
