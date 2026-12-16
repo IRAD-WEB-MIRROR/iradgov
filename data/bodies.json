@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-16",
  "items": [
+  {
+   "date": "2026-12-16",
+   "body": {
+    "en": "Ministry of Economy",
+    "ir": "Ekonomika ministrligi",
+    "ru": "Министерство экономики"
+   },
+   "title": {
+    "en": "Ministry of Economy Studies Chamber's Proposal for Delegation to 2027 Eurasian Economic Forum in Bishkek",
+    "ir": "Ekonomika ministrligi Talas palatasynyn 2027-jylky Bishkek forumuna delegatsiya jönündögü suroosun karap jatat",
+    "ru": "Министерство экономики изучает предложение Палаты о делегации на Евразийский экономический форум в Бишкеке в 2027 году"
+   },
+   "url": "https://economy.iradgov.org/news/2026-12-16-1.html"
+  },
+  {
+   "date": "2026-12-15",
+   "body": {
+    "en": "Ministry of Natural Resources",
+    "ir": "Jaratılısh baylıktarı ministrligi",
+    "ru": "Министерство природных ресурсов"
+   },
+   "title": {
+    "en": "Forestry and Protected Areas Service Records Three Unpermitted Hand-Dug Sites in Upper Besh-Tash",
+    "ir": "Tokoy jana Korgolgon Aymaktar Kyzmaty Besh-Tash parkynyn jogorku jagynda üch jerde ruksatsyz kazuunun izderin tapty",
+    "ru": "Служба лесного хозяйства и охраняемых территорий зафиксировала три несанкционированных участка ручных раскопок в верховьях Бешташа"
+   },
+   "url": "https://resources.iradgov.org/news/2026-12-15-1.html"
+  },
+  {
+   "date": "2026-12-15",
+   "body": {
+    "en": "Ministry of Natural Resources",
+    "ir": "Jaratılısh baylıktarı ministrligi",
+    "ru": "Министерство природных ресурсов"
+   },
+   "title": {
+    "en": "Ministry Compares Satellite Images of Besh-Tash Park with Rangers' Notes, Marks Three Patches of Disturbed Ground",
+    "ir": "Besh-Tash Uluttuk Parkynda sputnik suröttörü üch buzulgan jerdi körsöttü",
+    "ru": "Министерство сравнило спутниковые снимки парка «Беш-Таш» с записями рейнджеров и отметило три участка нарушенной земли"
+   },
+   "url": "https://resources.iradgov.org/news/2026-12-15-2.html"
+  },
   {
    "date": "2026-12-13",
    "body": {
@@ -38,48 +80,6 @@
     "ru": "Выпуск стройматериалов за десять месяцев вырос на 29%, Аккыр-цемент увеличил производство"
    },
    "url": "https://stats.iradgov.org/news/2026-12-10-1.html"
-  },
-  {
-   "date": "2026-12-10",
-   "body": {
-    "en": "Ministry of Economy",
-    "ir": "Ekonomika ministrligi",
-    "ru": "Министерство экономики"
-   },
-   "title": {
-    "en": "Building-Materials Output Up 29% in Ten Months as Ak-Kyr Cement Works Raises Production",
-    "ir": "On ayda kurulush materialdary 29% köp öndürüldü: Ak-Kyr tsement zavody önümdü kötördü",
-    "ru": "Выпуск стройматериалов за десять месяцев вырос на 29%, Аккыр-цемент увеличил производство"
-   },
-   "url": "https://economy.iradgov.org/news/2026-12-10-1.html"
-  },
-  {
-   "date": "2026-12-10",
-   "body": {
-    "en": "Ministry of Education",
-    "ir": "Bilim berüü ministrligi",
-    "ru": "Министерство образования"
-   },
-   "title": {
-    "en": "Education Minister Receives Turkish Scholarship Delegation",
-    "ir": "Bilim berüü ministrligi Türkiyadan kelgen delegatsiyany kabyl aldy",
-    "ru": "Министр образования приняла делегацию из Турции по вопросам стипендий для выпускников"
-   },
-   "url": "https://education.iradgov.org/news/2026-12-10-1.html"
-  },
-  {
-   "date": "2026-12-09",
-   "body": {
-    "en": "Ministry of Economy",
-    "ir": "Ekonomika ministrligi",
-    "ru": "Министерство экономики"
-   },
-   "title": {
-    "en": "ISEZ Economy Grew 9.1% in First Ten Months of 2026",
-    "ir": "IAEZ ekonomikasy on ayda 9,1 payyzga östü",
-    "ru": "Экономика ОЭЗИ за десять месяцев 2026 года выросла на 9,1%"
-   },
-   "url": "https://economy.iradgov.org/news/2026-12-09-1.html"
   }
  ]
 }
