@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "releases": [
   {
    "id": "2026-10-19-nurzhan-compute-park",
@@ -2735,6 +2735,77 @@
     "Bishkek",
     "Chamber of Commerce",
     "food producers"
+   ]
+  },
+  {
+   "id": "2026-12-16-1-860-families-on-migrants-register-have-returne",
+   "date": "2026-12-16",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Labour and Social Protection",
+    "ir": "Emgek jana sotsialdyk korgoo ministrligi",
+    "ru": "Министерство труда и социальной защиты"
+   },
+   "title": {
+    "en": "1,860 Families on Migrants' Register Have Returned From Russia Since September",
+    "ir": "Sentyabrdan beri Rossiyadan 1 860 migrant üy-bölösü kaytty",
+    "ru": "С сентября из России вернулись 1 860 семей, состоящих в реестре семей мигрантов"
+   },
+   "summary": {
+    "en": "The Ministry of Labour and Social Protection reports that 1,860 families on its migrants' families register returned to the Zone between September and November. Minister Aikerim Kalbaeva asked them to update their records before January so that allowances are paid at the right counter.",
+    "ir": "Ministrlik kaytkan üy-bölölörgö Üchtün ayyna cheyin jazuularyn jangyrtuuga chakyrdy; UNMI kyshky jardam tizmelerin bölüshüügö dayar.",
+    "ru": "Министерство сообщает, что с сентября по ноябрь в ОЭЗИ вернулись 1 860 семей из реестра семей мигрантов. Министр Айкерим Калбаева просит обновить записи до января, чтобы пособия выплачивались в нужной кассе."
+   },
+   "body": {
+    "en": [
+     "The Ministry of Labour and Social Protection announced on Monday that 1,860 families on its migrants' families register returned to the Irad Special Economic Zone between September and November, as seasonal work in Russia came to its winter close.",
+     "Most of the households went back to Chu and Kara-Buura districts, where many of them are registered. By the Ministry's count, about 410 of the returning children have already re-enrolled in schools of the Zone.",
+     "Minister Aikerim Kalbaeva presented the figures at a working meeting in Talas. She asked every returning family to update its record at a post office or district office before January, so that allowances are paid at the correct counter from the first payment day of the new year. \"A few minutes at the counter now saves weeks of queuing in January,\" the Minister said.",
+     "The register, kept by the Ministry since 2022, links each family's allowance to a named Irad Pochtasy counter or district office. Pensions and allowances are paid in som at those counters, and a change of village usually means a change of counter. Families may ask at any district office which counter currently holds their record.",
+     "Humanitarian staff of the UN Mission in Irad (UNMI) attended the meeting. Marit Haugen, a humanitarian affairs officer with the mission, said UNMI was ready to share its winter-aid distribution lists for hill villages with the Ministry. She noted that allowances of the Zone are not paid across the line to the tribal regions.",
+     "The Ministry will check the register again after the January payments."
+    ]
+   },
+   "tags": [
+    "Labour and Social Protection",
+    "Allowances",
+    "UNMI",
+    "Migrants' families"
+   ]
+  },
+  {
+   "id": "2026-12-16-2027-budget-contains-no-new-taxes-ministry-turns",
+   "date": "2026-12-16",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Economy",
+    "ir": "Ekonomika Ministrligi",
+    "ru": "Министерство экономики"
+   },
+   "title": {
+    "en": "2027 Budget Contains No New Taxes; Ministry Turns to Easier Tax Administration",
+    "ir": "2027-jylky büdjetinde jaña salyktar jok; ministrlik salykty uchuroonu jeñildetüügö köñül burat",
+    "ru": "Бюджет-2027 не содержит новых налогов; министерство сосредоточится на упрощении налогового администрирования"
+   },
+   "summary": {
+    "en": "The Ministry of Economy has confirmed that the 2027 budget before the Mejlis adds no new taxes and leaves all Tax Code 2009 rates unchanged. In the coming year the ministry will focus on easier filing and collection through the State Tax Service.",
+    "ir": "Ekonomika Ministrligi Mejliste karalyp jatkan 2027-jylky büdjetinde jaña salyktar jok ekenin, 2009-jylky Salyk Kodeksinin chenemderi özgörüüsüz kalaarın bildirdi.",
+    "ru": "Министерство экономики подтвердило, что бюджет на 2027 год, находящийся в Мейджлисе, не вводит новых налогов и сохраняет все ставки Налогового кодекса 2009 года. В наступающем году ведомство сосредоточится на более простой подаче деклараций и сборе налогов силами Государственной налоговой службы."
+   },
+   "body": {
+    "en": [
+     "The Ministry of Economy on Monday confirmed that the 2027 budget now before the Mejlis contains no new taxes. The rates set by the Tax Code 2009 remain unchanged: profit tax at 15 per cent, flat income tax at 10 per cent and sales tax at 12 per cent.",
+     "Ministry press secretary Bekbolot Sherov said the ministry, headed by Minister Dinara Usupova, will concentrate in the coming year on the way taxes are handled. \"Our effort in 2027 goes into administration, not rates,\" he said.",
+     "The State Tax Service, led by Nadezhda Kovalenko, will work to improve how existing taxes are collected and filed. The measures include wider use of e-Irad for declarations, checks that shop cash registers are registered and sealed, and fewer occasions on which taxpayers need to visit a counter.",
+     "The ministry stated that no new rule, fee or filing deadline has been introduced. The yearly declaration remains due on 31 March. The State Tax Service will set out how the e-Irad filing arrangements will work for businesses ahead of that date.",
+     "The aim, the ministry said, is a simpler system rather than a heavier one. Households and businesses can plan for 2027 knowing that the rates they pay will not change. The Mejlis is expected to vote on the budget in December."
+    ]
+   },
+   "tags": [
+    "budget",
+    "taxes",
+    "Ministry of Economy",
+    "e-Irad"
    ]
   }
  ]

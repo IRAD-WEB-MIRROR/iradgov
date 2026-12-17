@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "items": [
   {
    "date": "2026-12-16",
@@ -14,6 +14,20 @@
     "ru": "Министерство экономики изучает предложение Палаты о делегации на Евразийский экономический форум в Бишкеке в 2027 году"
    },
    "url": "https://economy.iradgov.org/news/2026-12-16-1.html"
+  },
+  {
+   "date": "2026-12-16",
+   "body": {
+    "en": "Ministry of Economy",
+    "ir": "Ekonomika ministrligi",
+    "ru": "Министерство экономики"
+   },
+   "title": {
+    "en": "2027 Budget Contains No New Taxes; Ministry Turns to Easier Tax Administration",
+    "ir": "2027-jylky büdjetinde jaña salyktar jok; ministrlik salykty uchuroonu jeñildetüügö köñül burat",
+    "ru": "Бюджет-2027 не содержит новых налогов; министерство сосредоточится на упрощении налогового администрирования"
+   },
+   "url": "https://economy.iradgov.org/news/2026-12-16-2.html"
   },
   {
    "date": "2026-12-15",
@@ -66,20 +80,6 @@
     "en": "Lower Naryn District to Take Applications for Re-Measuring of Bazar-Korgon Farm Plots in January"
    },
    "url": "https://agriculture.iradgov.org/news-2026-12-11-lower-naryn-district-to-take-application.html"
-  },
-  {
-   "date": "2026-12-10",
-   "body": {
-    "en": "Statistics Office",
-    "ir": "Statistika keñsesi",
-    "ru": "Статистическое управление"
-   },
-   "title": {
-    "en": "Building-Materials Output Up 29% in Ten Months as Ak-Kyr Cement Works Raises Production",
-    "ir": "On ayda kurulush materialdary 29% köp öndürüldü: Ak-Kyr tsement zavody önümdü kötördü",
-    "ru": "Выпуск стройматериалов за десять месяцев вырос на 29%, Аккыр-цемент увеличил производство"
-   },
-   "url": "https://stats.iradgov.org/news/2026-12-10-1.html"
   }
  ]
 }
