@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "items": [
+  {
+   "date": "2026-12-18",
+   "body": {
+    "en": "Ministry of Economy",
+    "ir": "Ekonomika ministrligi",
+    "ru": "Министерство экономики"
+   },
+   "title": {
+    "en": "Ministry of Economy Staff Team Wins Tenth Civil Service Futsal Tournament",
+    "ir": "Ekonomika Ministrliginin komandasy onunchu futsal turnirinde jengdi",
+    "ru": "Команда Министерства экономики выиграла десятый турнир по футзалу среди государственных служащих"
+   },
+   "url": "https://economy.iradgov.org/news/2026-12-18-1.html"
+  },
   {
    "date": "2026-12-16",
    "body": {
@@ -14,20 +28,6 @@
     "ru": "Министерство экономики изучает предложение Палаты о делегации на Евразийский экономический форум в Бишкеке в 2027 году"
    },
    "url": "https://economy.iradgov.org/news/2026-12-16-1.html"
-  },
-  {
-   "date": "2026-12-16",
-   "body": {
-    "en": "Ministry of Economy",
-    "ir": "Ekonomika ministrligi",
-    "ru": "Министерство экономики"
-   },
-   "title": {
-    "en": "2027 Budget Contains No New Taxes; Ministry Turns to Easier Tax Administration",
-    "ir": "2027-jylky büdjetinde jaña salyktar jok; ministrlik salykty uchuroonu jeñildetüügö köñül burat",
-    "ru": "Бюджет-2027 не содержит новых налогов; министерство сосредоточится на упрощении налогового администрирования"
-   },
-   "url": "https://economy.iradgov.org/news/2026-12-16-2.html"
   },
   {
    "date": "2026-12-15",

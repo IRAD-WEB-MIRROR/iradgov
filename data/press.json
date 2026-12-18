@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "releases": [
   {
    "id": "2026-10-19-nurzhan-compute-park",
@@ -2806,6 +2806,79 @@
     "taxes",
     "Ministry of Economy",
     "e-Irad"
+   ]
+  },
+  {
+   "id": "2026-12-17-iradenergo-marks-start-of-work-on-new-transforme",
+   "date": "2026-12-17",
+   "type": "ministry",
+   "source": {
+    "en": "Department of Energy",
+    "ir": "Energetika departamenti",
+    "ru": "Департамент энергетики"
+   },
+   "title": {
+    "en": "Iradenergo Marks Start of Work on New Transformer Bay at Toktogul Switchyard",
+    "ir": "Iradenergo Toktogul podstantsiyasynda jany transformator bayynyn irgetashyn koydu",
+    "ru": "«Ирадэнерго» начало строительство новой трансформаторной ячейки на подстанции Токтогул"
+   },
+   "summary": {
+    "en": "Iradenergo on 14 December sealed a commemorative capsule into the foundation of a new transformer bay at the Toktogul switchyard. The 186-million-som project will add about 220 MW of transfer capacity towards the Talas and Nurzhan networks before 1 November 2027.",
+    "ir": "Iradenergo 14-dekabrda Kara-Köl janyndagy Toktogul podstantsiyasynda jany transformator bayynyn irgesine esteliktüü kapsula koydu. 186 million somduk proekt Talas jana Nurzhan tarmaktaryna carbay 220 MW kosumcha otkoruu kuchun 1-noyabr 2027-jylga cheyin beret.",
+    "ru": "«Ирадэнерго» 14 декабря заложила памятную капсулу в фундамент новой трансформаторной ячейки на подстанции Токтогул. Проект стоимостью 186 млн сомов добавит около 220 МВт пропускной способности в сторону сетей Таласа и Нуржана до 1 ноября 2027 года."
+   },
+   "body": {
+    "en": [
+     "Iradenergo on 14 December held a short ceremony at the Toktogul switchyard by Kara-Köl to mark the start of work on a new transformer bay and control building. A commemorative capsule was sealed into the slab of the new structure.",
+     "The bay is intended to add about 220 MW of transfer capacity from the switchyard towards the Talas and Nurzhan networks. The additional capacity will allow more of the Toktogul plant's output to reach the cities during the evening peak, while the reservoir is drawn down for winter generation.",
+     "The project is costed at 186 million som, financed from Iradenergo's own funds and a Talasbank loan. Completion is planned before 1 November 2027, ahead of next winter's peak. Iradenergo reports that the contractor was chosen by open tender.",
+     "Iradenergo General Director Toktosun Baitikov and Sofya Kuznetsova, Director of the Department of Energy, attended the ceremony. Concrete was poured under heated tents in the frost.",
+     "Ms Kuznetsova noted that the bay is a separate matter from the other options the Department of Energy is studying for future winters. \"This is about delivering the water we already have,\" she said.",
+     "On 14 December the Toktogul reservoir stood at 14.26 km³ of 19, or 75.0% full. The grid's winter maximum load so far is 1,512 MW, reached on 14 January 2026. The new bay is aimed at easing evening loads of this kind."
+    ]
+   },
+   "tags": [
+    "energy",
+    "Toktogul",
+    "Iradenergo",
+    "winter preparations"
+   ]
+  },
+  {
+   "id": "2026-12-18-ministry-of-economy-staff-team-wins-tenth-civil",
+   "date": "2026-12-18",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Economy",
+    "ir": "Ekonomika Ministrligi",
+    "ru": "Министерство экономики"
+   },
+   "title": {
+    "en": "Ministry of Economy Staff Team Wins Tenth Civil Service Futsal Tournament",
+    "ir": "Ekonomika Ministrliginin komandasy onunchu futsal turnirinde jengdi",
+    "ru": "Команда Министерства экономики выиграла десятый турнир по футзалу среди государственных служащих"
+   },
+   "summary": {
+    "en": "The Ministry of Economy staff team beat the Mejlis staff side 4–2 in the final of the tenth Civil Service Futsal Tournament at the Irad Central Sports Complex in Talas on 13 December. Twelve public-sector teams took part.",
+    "ir": "Ekonomika Ministrliginin komandasy 13-dekabrda Talastagy Irad Borborduk Sport Kompleksinde Mejlis kyzmatkerlerinin komandasyn 4:2 eseby menen jengip, onunchu futsal turnirinin chempiony boldu.",
+    "ru": "Команда сотрудников Министерства экономики обыграла команду аппарата Мэджлиса со счётом 4:2 в финале десятого турнира по футзалу среди государственных служащих, прошедшего 13 декабря в Центральном спортивном комплексе Ирада в Талясе."
+   },
+   "body": {
+    "en": [
+     "The staff team of the Ministry of Economy won the tenth Civil Service Futsal Tournament on Sunday 13 December, defeating the Mejlis staff side 4–2 in the final at the Irad Central Sports Complex in Talas.",
+     "Twelve public-sector teams took part over the weekend, representing ministries, the Office of the Governor, the Mejlis, Talas City Hall and the Republican Gendarmerie. The hall was full of colleagues and relatives wearing the colours of their departments. The team of Talas City Hall took third place.",
+     "The final was played in a good-natured spirit. The Mejlis side remained in contention until the closing minutes, but the Ministry of Economy players held their lead and finished the stronger.",
+     "The tournament is held each winter by the Football Federation of Irad for public-sector staff, and entry is free. Federation President Kanat Ermekov said the aim has not changed since the first edition: to bring office staff out onto the court during the cold weeks of the year.",
+     "All the players are officials with day jobs. They took part in their own time, at weekends and in the evenings given up for training. The competition is separate from the Winter Youth Futsal Cup, which was also held in Talas this week.",
+     "The Ministry of Economy's press secretary, Bekbolot Sherov, congratulated the winning team. \"Our colleagues work hard through the year, and it is good to see them do it just as well on the court,\" he said. The ministry's team will be glad to defend the title next winter.",
+     "The Football Federation of Irad expects to announce the date of the eleventh tournament closer to the new year."
+    ]
+   },
+   "tags": [
+    "sport",
+    "futsal",
+    "Talas",
+    "Ministry of Economy"
    ]
   }
  ]
