@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "releases": [
   {
    "id": "2026-10-19-nurzhan-compute-park",
@@ -2879,6 +2879,78 @@
     "futsal",
     "Talas",
     "Ministry of Economy"
+   ]
+  },
+  {
+   "id": "2026-12-18-social-workers-visit-5-420-households-where-a-pa",
+   "date": "2026-12-18",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Labour and Social Protection",
+    "ir": "Emgek jana Sotsialdyk Korgoo Ministrligi",
+    "ru": "Министерство труда и социальной защиты"
+   },
+   "title": {
+    "en": "Social Workers Visit 5,420 Households Where a Parent Is Working Abroad",
+    "ir": "Sotsialdyk kyzmatkerler chet jerde emgektengen ata-enesi bar 5 420 üy-bülögö bardy",
+    "ru": "Социальные работники посетили 5 420 домохозяйств, где один из родителей работает за границей"
+   },
+   "summary": {
+    "en": "Between January and September, social workers of the Ministry of Labour and Social Protection called on 5,420 households in the Irad Special Economic Zone where a parent works abroad and counted 11,900 children. The ministry invites families to approach their district office.",
+    "ir": "Yanvardan sentyabrga chejin sotsialdyk kyzmatkerler chet jerde emgektengen ata-enesi bar 5 420 üy-bülögö baryp, 11 900 balany sanady. Ministrlik üy-bülölörgö rayondyk bölümgö kayrylyshyn chakyrat.",
+    "ru": "С января по сентябрь социальные работники министерства посетили 5 420 домохозяйств Особой экономической зоны, где один из родителей трудится за границей, и насчитали в них 11 900 детей. Министерство приглашает семьи обращаться в районные отделения."
+   },
+   "body": {
+    "en": [
+     "Social workers from the district offices of the Ministry of Labour and Social Protection called on 5,420 households across the Irad Special Economic Zone between January and September 2026 where a parent is working abroad, the ministry announced on Friday. The visits counted 11,900 children living in those homes.",
+     "Most of the parents work in Russia and Kazakhstan. The households visited were concentrated in Kara-Buura District, Lower Naryn District and the outskirts of Nurzhan. The figures cover the Special Economic Zone only; the ministry holds no figures for the autonomous tribal regions.",
+     "The programme is separate from the register of returned migrant families announced by the government on Thursday. Those families are back at home; the household visits concern the children of families where a parent is still away.",
+     "Minister of Labour and Social Protection Aikerim Kalbaeva said the visits serve a practical purpose: to check that the children's allowance reaches \"the person who is actually raising them\", that every child is enrolled in school, and that a grandparent caring for children has the papers needed to collect the money.",
+     "Social workers found that about 640 of the children had missed more than a month of school. In 310 households a grandparent was the only adult at home. Where papers were incomplete, social workers helped families put them in order on the spot, and questions of school places and attendance were passed to the education offices of each district.",
+     "The ministry asks families who have not been visited, and who have a child without a school place or an allowance that is not arriving, to go to their district office of the Ministry of Labour and Social Protection without waiting for a visit."
+    ]
+   },
+   "tags": [
+    "welfare",
+    "labour",
+    "children",
+    "migration"
+   ]
+  },
+  {
+   "id": "2026-12-19-ministry-of-labour-advises-job-seekers-pay-nothi",
+   "date": "2026-12-19",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Labour and Social Protection",
+    "ir": "Emgek jana sotsialdyk korgoo ministrligi",
+    "ru": "Министерство труда и социальной защиты"
+   },
+   "title": {
+    "en": "Ministry of Labour Advises Job Seekers: Pay Nothing Before You Sign a Contract",
+    "ir": "Ministrlik jumush izdegenderge eskertet: kontrakt imzalanganga cheyin akcha tölöbönüz",
+    "ru": "Министерство труда напоминает ищущим работу: ничего не платите до подписания договора"
+   },
+   "summary": {
+    "en": "The Ministry of Labour and Social Protection has reported 41 cases this year of residents losing money to fake offers of work in Russia and Kazakhstan, and urges job seekers to pay nothing before signing a contract.",
+    "ir": "Emgek jana sotsialdyk korgoo ministrligi bıyıl Rossiyada jana Kazakstanda jumush bar degen jalgan usunushtar sebebinen 41 adam akchasyn jogotkonun bildirdi jana kontrakt imzalanganga cheyin eç nerse tölöbösök dep chakyrdy.",
+    "ru": "Министерство труда и социальной защиты сообщило о 41 случае потери денег жителями из-за ложных предложений работы в России и Казахстане и призвало ничего не платить до подписания договора."
+   },
+   "body": {
+    "en": [
+     "The Ministry of Labour and Social Protection announced on Wednesday that 41 residents of the Irad Special Economic Zone have reported losing money to fake offers of work abroad since 1 January 2026. Twenty-six of the reports came from Talas, 12 from Nurzhan and three from elsewhere in the Zone. The ministry estimates the total loss at about 52,000 som.",
+     "According to the ministry, the offers were for building-site and shift (vakhta) work in Russia and for farm work in Kazakhstan, and were spread through chat apps and classified boards. Applicants were asked to send an advance fee, described as \"registration\", a \"medical check\" or a \"visa letter\", before seeing any contract. The sums ranged from about 400 to 2,000 som. Several of the offers promised pay in hard currency.",
+     "The ministry linked the warning to the figures announced on 17 December, according to which 1,860 families on the migrants' register have returned from Russia since September. Men who are back home and still looking for work are the people such advertisements are written for, the ministry noted.",
+     "\"A real employer does not ask you to pay before you sign. Pay nothing first,\" Minister of Labour and Social Protection Aikerim Kalbaeva said.",
+     "The police press services of Talas and Nurzhan have confirmed that every report is entered in the register and checked. Maj. Kanat Abdyrakhmanov of Talas City Police asked anyone who has sent money to come to a police station with their messages and payment receipts. Capt. Yelena Gavrilyuk of Nurzhan City Police gave the same advice for her city.",
+     "The ministry asks job seekers to take three steps: pay nothing before a signed contract; check any offer with the ministry's family-allowance office or at a police station before sending money; and, if money has already been paid, keep all messages and receipts."
+    ]
+   },
+   "tags": [
+    "Labour",
+    "Migrants' families",
+    "Public advice",
+    "Talas and Nurzhan"
    ]
   }
  ]
