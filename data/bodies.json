@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-20",
  "items": [
+  {
+   "date": "2026-12-20",
+   "body": {
+    "en": "Mejlis",
+    "ir": "Mejlis",
+    "ru": "Меджлис"
+   },
+   "title": {
+    "en": "Ministries and Railway Study Up to Eight Farm Freight Points for 2027",
+    "ir": "Ministrlikter jana temir jol 2027-jyl üchün sekizge cheyin aiyl charba jük punktun üyrönüp jatat",
+    "ru": "Министерства и железная дорога прорабатывают до восьми сельскохозяйственных грузовых пунктов на 2027 год"
+   },
+   "url": "https://mejlis.iradgov.org/news/2026-12-20-1.html"
+  },
+  {
+   "date": "2026-12-20",
+   "body": {
+    "en": "Irad Temir Jolu",
+    "ir": "Irad Temir Jolu",
+    "ru": "«Ирад Темир Жолу»"
+   },
+   "title": {
+    "en": "Ministries and Railway Study Up to Eight Farm Freight Points for 2027",
+    "ir": "Ministrlikter jana temir jol 2027-jyl üchün sekizge cheyin aiyl charba jük punktun üyrönüp jatat",
+    "ru": "Министерства и железная дорога прорабатывают до восьми сельскохозяйственных грузовых пунктов на 2027 год"
+   },
+   "url": "https://railways.iradgov.org/news/2026-12-20-1.html"
+  },
   {
    "date": "2026-12-18",
    "body": {
@@ -56,30 +84,6 @@
     "ru": "Министерство сравнило спутниковые снимки парка «Беш-Таш» с записями рейнджеров и отметило три участка нарушенной земли"
    },
    "url": "https://resources.iradgov.org/news/2026-12-15-2.html"
-  },
-  {
-   "date": "2026-12-13",
-   "body": {
-    "en": "Ministry of Agriculture and Water Resources",
-    "ir": "Ayıl charba jana suu bayliktarı ministrligi",
-    "ru": "Министерство сельского хозяйства и водных ресурсов"
-   },
-   "title": {
-    "en": "Livestock and Cotton Working Group Signs Protocol at Tash-Kömür; Ministry Equips Veterinary Posts"
-   },
-   "url": "https://agriculture.iradgov.org/news-2026-12-13-livestock-and-cotton-working-group-signs.html"
-  },
-  {
-   "date": "2026-12-11",
-   "body": {
-    "en": "Ministry of Agriculture and Water Resources",
-    "ir": "Ayıl charba jana suu bayliktarı ministrligi",
-    "ru": "Министерство сельского хозяйства и водных ресурсов"
-   },
-   "title": {
-    "en": "Lower Naryn District to Take Applications for Re-Measuring of Bazar-Korgon Farm Plots in January"
-   },
-   "url": "https://agriculture.iradgov.org/news-2026-12-11-lower-naryn-district-to-take-application.html"
   }
  ]
 }
