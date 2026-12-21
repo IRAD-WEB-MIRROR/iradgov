@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "releases": [
   {
    "id": "2026-10-19-nurzhan-compute-park",
@@ -3021,6 +3021,42 @@
     "railways",
     "Mejlis",
     "freight"
+   ]
+  },
+  {
+   "id": "2026-12-21-ministry-of-education-publishes-december-count-o",
+   "date": "2026-12-21",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Education",
+    "ir": "Bilim beruu ministrligi",
+    "ru": "Министерство образования"
+   },
+   "title": {
+    "en": "Ministry of Education Publishes December Count of Teaching Posts",
+    "ir": "Bilim beruu ministrligi: 1-dekabrga karata 1 520 mugalimdik orun bosh",
+    "ru": "Министерство образования опубликовало декабрьский подсчёт вакансий учителей"
+   },
+   "summary": {
+    "en": "The Ministry of Education today published its December count, which found 1,520 vacant teaching posts in ISEZ state schools on 1 December 2026. The ministry is tracking the Russian-language gap in Nurzhan and Chu District alongside the Russian textbook count and will repeat the count after the winter break.",
+    "ir": "Bilim beruu ministrligi dekabr sanagyn jarialady: 1-dekabrga karata mamlekettik mektepterde 1 520 mugalimdik orun bosh. Ministrlik Rus tili boyuncha orundardy Nurzhanda jana Chu aimagynda kuzötüp jatat.",
+    "ru": "Министерство образования опубликовало декабрьский подсчёт: на 1 декабря 2026 года в государственных школах ОЭЗИ вакантны 1520 учительских должностей. Министерство отслеживает нехватку учителей русского языка в Нуржане и Чуйском районе наряду с подсчётом учебников."
+   },
+   "body": {
+    "en": [
+     "The Ministry of Education today published its December count of teaching posts in state schools of the Irad Special Economic Zone. On 1 December 2026 the ministry counted 1,520 vacant posts, compared with about 1,400 a year earlier.",
+     "English and physics remain the subjects for which specialists are hardest to find. The shortage is most keenly felt in the districts, including Kara-Buura and Lower Naryn, where a vacancy can mean a class waiting a term for a specialist teacher.",
+     "Minister of Education Kanykei Umotova said the ministry publishes the count each December \"so that schools, district administrations and parents see the same numbers\". She added that hiring and retraining teachers remain the ministry's priority.",
+     "The count also shows a Russian-language gap concentrated in Nurzhan and Chu District. About 190 posts for Russian language and literature are either open or covered by teachers who are not specialists in the subject.",
+     "Dinara Seitkulova, head of the ministry's curriculum section, said the ministry is tracking this gap together with the Russian textbook count for Nurzhan schools, which was completed earlier this month. Books and teachers, the ministry notes, are being counted side by side so that each school's needs can be seen in full.",
+     "The ministry will repeat the count after the winter break and will continue to publish vacancy figures by district. This will allow schools and district administrations to plan staffing for the final two quarters of the school year."
+    ]
+   },
+   "tags": [
+    "education",
+    "teachers",
+    "Nurzhan",
+    "Ministry of Education"
    ]
   }
  ]

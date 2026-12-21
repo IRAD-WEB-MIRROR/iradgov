@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "items": [
+  {
+   "date": "2026-12-21",
+   "body": {
+    "en": "Ministry of Education",
+    "ir": "Bilim berüü ministrligi",
+    "ru": "Министерство образования"
+   },
+   "title": {
+    "en": "Ministry of Education Publishes December Count of Teaching Posts",
+    "ir": "Bilim beruu ministrligi: 1-dekabrga karata 1 520 mugalimdik orun bosh",
+    "ru": "Министерство образования опубликовало декабрьский подсчёт вакансий учителей"
+   },
+   "url": "https://education.iradgov.org/news/2026-12-21-1.html"
+  },
   {
    "date": "2026-12-20",
    "body": {
@@ -70,20 +84,6 @@
     "ru": "Служба лесного хозяйства и охраняемых территорий зафиксировала три несанкционированных участка ручных раскопок в верховьях Бешташа"
    },
    "url": "https://resources.iradgov.org/news/2026-12-15-1.html"
-  },
-  {
-   "date": "2026-12-15",
-   "body": {
-    "en": "Ministry of Natural Resources",
-    "ir": "Jaratılısh baylıktarı ministrligi",
-    "ru": "Министерство природных ресурсов"
-   },
-   "title": {
-    "en": "Ministry Compares Satellite Images of Besh-Tash Park with Rangers' Notes, Marks Three Patches of Disturbed Ground",
-    "ir": "Besh-Tash Uluttuk Parkynda sputnik suröttörü üch buzulgan jerdi körsöttü",
-    "ru": "Министерство сравнило спутниковые снимки парка «Беш-Таш» с записями рейнджеров и отметило три участка нарушенной земли"
-   },
-   "url": "https://resources.iradgov.org/news/2026-12-15-2.html"
   }
  ]
 }
