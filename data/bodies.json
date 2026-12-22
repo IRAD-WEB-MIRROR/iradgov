@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-23",
  "items": [
+  {
+   "date": "2026-12-22",
+   "body": {
+    "en": "Ministry of Agriculture and Water Resources",
+    "ir": "Ayıl charba jana suu bayliktarı ministrligi",
+    "ru": "Министерство сельского хозяйства и водных ресурсов"
+   },
+   "title": {
+    "en": "Ministries Begin Drafting Options for Subsidised Beef and Mutton Sales in Talas and Nurzhan"
+   },
+   "url": "https://agriculture.iradgov.org/news-2026-12-22-ministries-begin-drafting-options-for-su.html"
+  },
+  {
+   "date": "2026-12-22",
+   "body": {
+    "en": "Ministry of Natural Resources",
+    "ir": "Jaratılısh baylıktarı ministrligi",
+    "ru": "Министерство природных ресурсов"
+   },
+   "title": {
+    "en": "Ministry of Natural Resources Presents Draft Visitor-Zone Map of Besh-Tash National Park for Consultation",
+    "ir": "Besh-Tash Milliy Parkynyn zonalar kartasynyn proekti talkuuga koyuldu",
+    "ru": "Минприроды представило на обсуждение проект карты посетительских зон национального парка «Беш-Таш»"
+   },
+   "url": "https://resources.iradgov.org/news/2026-12-22-1.html"
+  },
   {
    "date": "2026-12-21",
    "body": {
@@ -56,34 +82,6 @@
     "ru": "Команда Министерства экономики выиграла десятый турнир по футзалу среди государственных служащих"
    },
    "url": "https://economy.iradgov.org/news/2026-12-18-1.html"
-  },
-  {
-   "date": "2026-12-16",
-   "body": {
-    "en": "Ministry of Economy",
-    "ir": "Ekonomika ministrligi",
-    "ru": "Министерство экономики"
-   },
-   "title": {
-    "en": "Ministry of Economy Studies Chamber's Proposal for Delegation to 2027 Eurasian Economic Forum in Bishkek",
-    "ir": "Ekonomika ministrligi Talas palatasynyn 2027-jylky Bishkek forumuna delegatsiya jönündögü suroosun karap jatat",
-    "ru": "Министерство экономики изучает предложение Палаты о делегации на Евразийский экономический форум в Бишкеке в 2027 году"
-   },
-   "url": "https://economy.iradgov.org/news/2026-12-16-1.html"
-  },
-  {
-   "date": "2026-12-15",
-   "body": {
-    "en": "Ministry of Natural Resources",
-    "ir": "Jaratılısh baylıktarı ministrligi",
-    "ru": "Министерство природных ресурсов"
-   },
-   "title": {
-    "en": "Forestry and Protected Areas Service Records Three Unpermitted Hand-Dug Sites in Upper Besh-Tash",
-    "ir": "Tokoy jana Korgolgon Aymaktar Kyzmaty Besh-Tash parkynyn jogorku jagynda üch jerde ruksatsyz kazuunun izderin tapty",
-    "ru": "Служба лесного хозяйства и охраняемых территорий зафиксировала три несанкционированных участка ручных раскопок в верховьях Бешташа"
-   },
-   "url": "https://resources.iradgov.org/news/2026-12-15-1.html"
   }
  ]
 }
