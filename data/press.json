@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "releases": [
   {
    "id": "2026-10-19-nurzhan-compute-park",
@@ -3057,6 +3057,77 @@
     "teachers",
     "Nurzhan",
     "Ministry of Education"
+   ]
+  },
+  {
+   "id": "2026-12-22-ministry-of-natural-resources-presents-draft-vis",
+   "date": "2026-12-22",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Natural Resources",
+    "ir": "Tabiy Resurstar Ministrligi",
+    "ru": "Министерство природных ресурсов"
+   },
+   "title": {
+    "en": "Ministry of Natural Resources Presents Draft Visitor-Zone Map of Besh-Tash National Park for Consultation",
+    "ir": "Besh-Tash Milliy Parkynyn zonalar kartasynyn proekti talkuuga koyuldu",
+    "ru": "Минприроды представило на обсуждение проект карты посетительских зон национального парка «Беш-Таш»"
+   },
+   "summary": {
+    "en": "The Ministry of Natural Resources has presented to guides and district officials in Talas a draft map dividing Besh-Tash National Park into visitor zones ahead of the summer 2027 season. The draft is open to comment and changes no rule or fee.",
+    "ir": "Tabiy Resurstar Ministrligi Talasta gidderge jana aymak kyzmatkerlerine Besh-Tash parkynyn 2027-jylky jaz mezgilinen aldyn zonalar kartasynyn proektin körsöttü. Karta talkuu üchün; erejeler jana tölömdör özgörböyt.",
+    "ru": "Министерство природных ресурсов представило в Таласе гидам и районным работникам проект карты, разделяющей национальный парк «Беш-Таш» на посетительские зоны перед летним сезоном 2027 года. Проект открыт для замечаний и не меняет ни правил, ни сборов."
+   },
+   "body": {
+    "en": [
+     "The Ministry of Natural Resources on Sunday, 20 December, presented to guides and district officials in Talas a draft map that divides Besh-Tash National Park into visitor zones. The map sets out where walkers and campers are welcome ahead of the summer 2027 season.",
+     "The draft marks open trails and camps, a quiet zone in the upper valley and closed ground. The Ministry stressed that the map is a basis for consultation and changes no rule or fee. Minister Chingiz Asanov, presenting the draft, said the Ministry would rather plan early for visitors than react later.",
+     "Asylbek Toktomushev, Director of the Forestry and Protected Areas Service, said the quiet zone follows the upper-valley ground where rangers mapped sites on 15 December, which the Ministry described in its announcement of 16 December. \"Visitors will still be able to see the upper valley's character,\" Mr Toktomushev said. \"The quiet zone is there so that the ground is left alone while we learn what is on it.\"",
+     "Navruz Khudoiberdiev, Director of the Heritage Protection Service, whose office was consulted on trail routes, said the two services had tried to keep marked paths away from places of archaeological interest.",
+     "The map also shows where the ISEZ side of the Chatkal road and the Kök-Bel road ends and clan permits begin, since the Chatkal Highlands and the Kyrgyz Range pastures are tribal land. On the Chatkal road that point lies at the Qara-Chik Border Checkpoint; on the Kök-Bel road it falls at the Toguz-Bulak crossing.",
+     "Routes will be settled in spring. The Fergana Gateway and the Chatkal and Kök-Bel passes are closed by snow, and the Ministry will confirm trails once the passes reopen and rangers have walked the ground. Guides and district offices are invited to send their comments to the Ministry in the meantime."
+    ]
+   },
+   "tags": [
+    "Besh-Tash",
+    "Natural Resources",
+    "tourism",
+    "protected areas"
+   ]
+  },
+  {
+   "id": "2026-12-22-ministries-begin-drafting-options-for-subsidised",
+   "date": "2026-12-22",
+   "type": "gov",
+   "source": {
+    "en": "Government of the ISEZ",
+    "ir": "AEZ Ökmötü",
+    "ru": "Правительство ОЭЗ"
+   },
+   "title": {
+    "en": "Ministries Begin Drafting Options for Subsidised Beef and Mutton Sales in Talas and Nurzhan",
+    "ir": "Ministrlikter Talas jana Nurzhanda üy-bülölör üchün arzandatylgan et satuunun variantlaryn ishtep jatat",
+    "ru": "Министерства начали прорабатывать варианты продажи говядины и баранины по сниженным ценам в Таласе и Нуржане"
+   },
+   "summary": {
+    "en": "The Ministry of Agriculture and Water Resources and the Ministry of Economy have begun drafting options for subsidised sales of beef and mutton to households in Talas and Nurzhan at fixed sales points. The work is at an early stage and the working group will report to the Lieutenant Governor's cabinet in the new year.",
+    "ir": "Ayyl Charba jana Suu Resurstary ministrligi menen Ekonomika ministrligi Talas jana Nurzhandagy üy-bülölör üchün sigir jana koy etin belgilüü nuktalarda arzandatyp satuunun variantlaryn ishtep chygyp jatat. Ish endi ele bashtaldy; ishchi topko jangy jyly Vitse-Gubernatordun kabinetine sunush beret.",
+    "ru": "Министерство сельского хозяйства и водных ресурсов и Министерство экономики приступили к подготовке вариантов продажи говядины и баранины домохозяйствам Таласа и Нуржана по сниженным ценам в фиксированных точках. Работа на начальном этапе; рабочая группа представит варианты кабинету вице-губернатора в новом году."
+   },
+   "body": {
+    "en": [
+     "The Ministry of Agriculture and Water Resources and the Ministry of Economy have begun drafting options for subsidised sales of beef and mutton to households in Talas and Nurzhan, officials said on 19 and 20 December. The two ministries are working together on the proposal.",
+     "Under the options being discussed, meat would be sold at a few fixed sales points rather than under a price cap in shops. The points named so far are the meat hall of the Talas Central Cattle Mart, Bazar-i Kalan and the Nurzhan Central Bazaar.",
+     "Ministry of Economy press secretary Bekbolot Sherov said a working group has been set up and is drafting options. \"No decision has been taken,\" he said. No start date, budget line or list of eligible buyers has been set, and any scheme would have to fit inside the 2027 budget as the Mejlis passes it.",
+     "The Ministry of Agriculture and Water Resources, under Minister Melis Nurmatov, is leading work on the supply side. It is looking at Aulie-Ata cattle and the feedlot beef raised in the Talas valley, much of which now goes to base contracts and export. The aim, Mr Nurmatov said, is to see how more of the local herd could reach local counters. Economy Minister Dinara Usupova said her ministry is costing the options and considering how eligibility could be set.",
+     "The working group is due to report its options to the Lieutenant Governor's cabinet in the new year. The ministries stress that until then no part of the scheme is settled, and any further decisions will be announced through the official channels."
+    ]
+   },
+   "tags": [
+    "agriculture",
+    "economy",
+    "Talas",
+    "Nurzhan"
    ]
   }
  ]
