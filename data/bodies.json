@@ -2,6 +2,20 @@
  "updated": "2026-12-23",
  "items": [
   {
+   "date": "2026-12-23",
+   "body": {
+    "en": "Ministry of Education",
+    "ir": "Bilim berüü ministrligi",
+    "ru": "Министерство образования"
+   },
+   "title": {
+    "en": "Education Minister Sends Greetings to Teachers' Union Delegates' Conference",
+    "ir": "Bilim berüü ministri Mugalimder jana tarbiyachylar kesiptik soyuzunun delegattar konferentsiyasyna salam jollodu",
+    "ru": "Министр образования направила приветствие делегатской конференции профсоюза учителей и воспитателей"
+   },
+   "url": "https://education.iradgov.org/news/2026-12-23-1.html"
+  },
+  {
    "date": "2026-12-22",
    "body": {
     "en": "Ministry of Agriculture and Water Resources",
@@ -68,20 +82,6 @@
     "ru": "Министерства и железная дорога прорабатывают до восьми сельскохозяйственных грузовых пунктов на 2027 год"
    },
    "url": "https://railways.iradgov.org/news/2026-12-20-1.html"
-  },
-  {
-   "date": "2026-12-18",
-   "body": {
-    "en": "Ministry of Economy",
-    "ir": "Ekonomika ministrligi",
-    "ru": "Министерство экономики"
-   },
-   "title": {
-    "en": "Ministry of Economy Staff Team Wins Tenth Civil Service Futsal Tournament",
-    "ir": "Ekonomika Ministrliginin komandasy onunchu futsal turnirinde jengdi",
-    "ru": "Команда Министерства экономики выиграла десятый турнир по футзалу среди государственных служащих"
-   },
-   "url": "https://economy.iradgov.org/news/2026-12-18-1.html"
   }
  ]
 }

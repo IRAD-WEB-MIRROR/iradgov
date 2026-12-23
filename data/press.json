@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "releases": [
   {
    "id": "2026-10-19-nurzhan-compute-park",
@@ -3128,6 +3128,41 @@
     "economy",
     "Talas",
     "Nurzhan"
+   ]
+  },
+  {
+   "id": "2026-12-23-education-minister-sends-greetings-to-teachers-u",
+   "date": "2026-12-23",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Education",
+    "ir": "Bilim berüü ministrligi",
+    "ru": "Министерство образования"
+   },
+   "title": {
+    "en": "Education Minister Sends Greetings to Teachers' Union Delegates' Conference",
+    "ir": "Bilim berüü ministri Mugalimder jana tarbiyachylar kesiptik soyuzunun delegattar konferentsiyasyna salam jollodu",
+    "ru": "Министр образования направила приветствие делегатской конференции профсоюза учителей и воспитателей"
+   },
+   "summary": {
+    "en": "The Teachers' and Educators' Union held its yearly delegates' conference in Talas on 19 December with 700 delegates. Education Minister Kanykei Umotova sent a message of greeting, thanking teachers for the school year.",
+    "ir": "Mugalimder jana tarbiyachylar kesiptik soyuzunun jylduk delegattar konferentsiyasy 19-dekabrda Talasta 700 delegattyn katyshuusu menen öttü. Bilim berüü ministri Kanykei Umotova salam jollop, mugalimderge okuu jyly üchün rahmat aytty.",
+    "ru": "Профсоюз учителей и воспитателей провёл 19 декабря в Таласе ежегодную делегатскую конференцию, на которой присутствовали 700 делегатов. Министр образования Каныкей Умотова направила приветствие и поблагодарила педагогов за учебный год."
+   },
+   "body": {
+    "en": [
+     "The Teachers' and Educators' Union held its yearly delegates' conference at the Talas Philharmonic Hall, known as Tündük, on Saturday 19 December. Seven hundred delegates from the six districts and the three cities attended, and the sessions ran to the printed programme.",
+     "The Union reported that 520 of the delegates were attending a conference for the first time, while 180 had sat at an earlier one. Union officials described the split as a sign that the teaching profession is renewing itself.",
+     "Education Minister Kanykei Umotova sent a message of greeting, which was read to the hall. In it the Minister thanked teachers for the school year and said that the Ministry of Education would continue its work with the Union.",
+     "Union chair Rahat Osmon kyzy opened the conference and repeated the Union's request of June that public pay be indexed to the street rate. The position of the Ministry of Economy, that public pay is \"set in som and paid in som\", was also read to delegates. Ms Osmon kyzy said the Union's path was \"the table, not the street\"; no strike was proposed and no notice has been served.",
+     "The Ministry of Education published its December count of teaching posts on Monday 21 December. The Union, which has about 38,000 members, will report to its members on the conference's resolutions in the new year. The Ministry thanks the delegates who travelled to Talas from the districts in winter conditions."
+    ]
+   },
+   "tags": [
+    "education",
+    "teachers",
+    "Talas",
+    "union"
    ]
   }
  ]
