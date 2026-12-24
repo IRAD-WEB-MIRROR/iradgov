@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "releases": [
   {
    "id": "2026-10-19-nurzhan-compute-park",
@@ -3163,6 +3163,78 @@
     "teachers",
     "Talas",
     "union"
+   ]
+  },
+  {
+   "id": "2026-12-23-year-end-count-shows-piped-water-in-184-of-402-v",
+   "date": "2026-12-23",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Agriculture and Water Resources",
+    "ir": "Ayyl Charba jana Suu Resurstary Ministrligi",
+    "ru": "Министерство сельского хозяйства и водных ресурсов"
+   },
+   "title": {
+    "en": "Year-End Count Shows Piped Water in 184 of 402 Villages and Will Guide 2027 Village Grants",
+    "ir": "Ayyldardagy suu sanagy: 402 ayyldyn 184 ayylynda suu kuburu bar",
+    "ru": "Итоговый подсчёт: водопровод есть в 184 из 402 сёл, он определит порядок грантов на 2027 год"
+   },
+   "summary": {
+    "en": "The Rural Development Fund and the Ministry of Agriculture and Water Resources have published a year-end count of piped drinking water in the ISEZ's villages outside the three cities. The Fund will use it to rank villages for its 2027 grants.",
+    "ir": "Ayyldyk Onuguu Fondu jana Ayyl Charba jana Suu Resurstary Ministrligi uch shaardan tashkaryky ayyldardagy suu kuburunun jyl akyrky sanagyn jarialady. Fond anyn negizinde 2027-jylga grant beriluuchu ayyldardyn tartibin tuzot.",
+    "ru": "Фонд развития села и Министерство сельского хозяйства и водных ресурсов опубликовали итоговый за год подсчёт водопровода в сёлах ОЭЗИ за пределами трёх городов. По нему Фонд расставит сёла по очерёдности для грантов 2027 года."
+   },
+   "body": {
+    "en": [
+     "The Rural Development Fund and the Ministry of Agriculture and Water Resources on 20 December published their year-end count of piped drinking water in the villages and hamlets of the ISEZ outside Talas, Nurzhan and Iyık Janyl. Of 402 settlements, 184 have a network that reaches most houses, 137 are supplied through standpipes or yard taps, and 81 draw on wells, springs or tankers.",
+     "Fund Director Kanybek Zhorobekov said the count is the first complete picture the Fund has had in one place, and that it will now be put to work. \"We will rank villages by it for the 2027 grants, so that the money goes first where a pipe is missing or a network does not do its job,\" he said. The Fund will announce the order of villages once the ministry has reviewed the list.",
+     "The ministry, headed by Minister Melis Nurmatov, said the figures will also be used in its irrigation and water planning.",
+     "In the Fergana rim farm belt of Lower Naryn District, 19 of 46 villages have house connections. The Korgoncho Rural Water Supply Scheme, finished in 2021 with a foreign development partner's grant and Rural Development Fund co-financing, serves three of them: Korgoncho, Sopol-Tepa and Kyzyl-Oktyabr. The Fund counts it a success that is now being completed.",
+     "An October survey of about 640 households in the three villages, led by Dr Bermet Asylova of Talas State University, found that taps ran 11.4 hours a day on average. Alisher Kholmatov, head of the Lower Naryn District administration, said the district will fund completion of the scheme's storage tank in its 2027 budget.",
+     "The Fund and the ministry also expect the ranking to show which villages most need regular tap-water checks as new pipes are laid."
+    ]
+   },
+   "tags": [
+    "water",
+    "villages",
+    "Rural Development Fund",
+    "Lower Naryn"
+   ]
+  },
+  {
+   "id": "2026-12-23-public-reception-of-the-office-of-the-governor-p",
+   "date": "2026-12-23",
+   "type": "gov",
+   "source": {
+    "en": "Government of the ISEZ",
+    "ir": "AEZ Ökmötü",
+    "ru": "Правительство ОЭЗ"
+   },
+   "title": {
+    "en": "Public Reception of the Office of the Governor Publishes Year-End Count of 47,860 Appeals",
+    "ir": "Gubernatordun Jarandardy kabyl aluusu 2026-jyly 47 860 kayryluu aldy",
+    "ru": "Общественная приёмная Губернатора подвела итоги года: 47 860 обращений граждан"
+   },
+   "summary": {
+    "en": "The Public Reception of the Office of the Governor received 47,860 appeals from 1 January to 15 December 2026, and 68% were answered within the deadline. The e-Irad online reception, open since 1 October, has taken 5,230.",
+    "ir": "Gubernatordun Jarandardy kabyl aluusu 2026-jyldyn 1-yanvaryna 15-dekabryna cheyin 47 860 kayryluu aldy; 68 payyzy belgilengen merzimde jooplondu. 1-oktyabrdan beri e-Irad arkyluu 5 230 kayryluu keldi.",
+    "ru": "Общественная приёмная Аппарата Губернатора получила с 1 января по 15 декабря 2026 года 47 860 обращений, 68% из них рассмотрены в установленный срок. Через онлайн-приёмную e-Irad с 1 октября поступило 5 230 обращений."
+   },
+   "body": {
+    "en": [
+     "The Public Reception of the Office of the Governor on 21 December published its year-end count of citizens' appeals. Between 1 January and 15 December 2026 it received 47,860 appeals.",
+     "Of the total, 38,412 arrived by post or in person up to 30 September, and 9,448 have been received since. Of the later appeals, 5,230 were sent through the online reception on the e-Irad portal, which opened on 1 October.",
+     "Meerim Kenzhebaeva, spokeswoman of the Department of Public Information, said that 68% of appeals were answered within the deadline set by the Directive on Appeals of Citizens. Where a request was judged on its merits, 31% ended with the request granted in whole or in part. \"Every letter is read, and the figures show where people are asking for help,\" she said.",
+     "Five subjects accounted for most letters: housing and the Talas housing list, heating and utility bills, pensions and allowances, passport and residence services, and water supply. The six districts accounted for 44% of all appeals. In line with the directive, 4,310 anonymous appeals and repeats of matters already answered were counted separately and left unconsidered.",
+     "The Department of Public Information said the Public Reception reads the year's letters in bulk as well as one by one, and that the subjects raised most often are passed to the ministries concerned as they prepare their 2027 programmes. The online reception is finding its place among younger residents and families with relatives abroad, while post and in-person visits remain the main route in the districts.",
+     "The Public Reception will publish its next count after the first quarter of 2027."
+    ]
+   },
+   "tags": [
+    "Public Reception",
+    "appeals",
+    "e-Irad",
+    "Office of the Governor"
    ]
   }
  ]

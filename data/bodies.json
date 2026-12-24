@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "items": [
+  {
+   "date": "2026-12-23",
+   "body": {
+    "en": "Ministry of Agriculture and Water Resources",
+    "ir": "Ayıl charba jana suu bayliktarı ministrligi",
+    "ru": "Министерство сельского хозяйства и водных ресурсов"
+   },
+   "title": {
+    "en": "Year-End Count Shows Piped Water in 184 of 402 Villages and Will Guide 2027 Village Grants"
+   },
+   "url": "https://agriculture.iradgov.org/news-2026-12-23-year-end-count-shows-piped-water-in-184.html"
+  },
   {
    "date": "2026-12-23",
    "body": {
@@ -68,20 +80,6 @@
     "ru": "Министерства и железная дорога прорабатывают до восьми сельскохозяйственных грузовых пунктов на 2027 год"
    },
    "url": "https://mejlis.iradgov.org/news/2026-12-20-1.html"
-  },
-  {
-   "date": "2026-12-20",
-   "body": {
-    "en": "Irad Temir Jolu",
-    "ir": "Irad Temir Jolu",
-    "ru": "«Ирад Темир Жолу»"
-   },
-   "title": {
-    "en": "Ministries and Railway Study Up to Eight Farm Freight Points for 2027",
-    "ir": "Ministrlikter jana temir jol 2027-jyl üchün sekizge cheyin aiyl charba jük punktun üyrönüp jatat",
-    "ru": "Министерства и железная дорога прорабатывают до восьми сельскохозяйственных грузовых пунктов на 2027 год"
-   },
-   "url": "https://railways.iradgov.org/news/2026-12-20-1.html"
   }
  ]
 }
