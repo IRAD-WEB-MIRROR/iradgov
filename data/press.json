@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "releases": [
   {
    "id": "2026-10-19-nurzhan-compute-park",
@@ -3235,6 +3235,77 @@
     "appeals",
     "e-Irad",
     "Office of the Governor"
+   ]
+  },
+  {
+   "id": "2026-12-24-department-of-energy-and-iradenergo-present-2027",
+   "date": "2026-12-24",
+   "type": "ministry",
+   "source": {
+    "en": "Department of Energy",
+    "ir": "Energetika departamenti",
+    "ru": "Департамент энергетики"
+   },
+   "title": {
+    "en": "Department of Energy and Iradenergo Present 2027 Planning Range for Net Power Exports",
+    "ir": "Energetika departamenti jana Iradenergo 2027-jylga netto eksporttun jobolgolonuuchu diapazonun jariyaladı",
+    "ru": "Департамент энергетики и «Ирадэнерго» представили плановый диапазон чистого экспорта электроэнергии на 2027 год"
+   },
+   "summary": {
+    "en": "The Department of Energy and Iradenergo have set a first planning range of 0.9 to 1.3 TWh for net electricity exports in 2027. Household and industrial supply stays first, and winter exports continue on contract.",
+    "ir": "Energetika departamenti jana Iradenergo 2027-jyl üchün elektr energiyasynyn netto eksportunun algachky jobolgolonuuchu diapazonun, 0,9–1,3 TWh, jariyaladı. Üy-jay jana ónördürüshtü üzgüksüz üzgüksüz kamsyzdoo birinchi orunda kalat.",
+    "ru": "Департамент энергетики и «Ирадэнерго» назвали первый плановый диапазон чистого экспорта электроэнергии на 2027 год: от 0,9 до 1,3 ТВт·ч. Снабжение населения и промышленности остаётся приоритетом, зимние поставки идут по контрактам."
+   },
+   "body": {
+    "en": [
+     "The Department of Energy and Iradenergo on 21 December presented at a briefing in Talas a first planning range for the Irad Special Economic Zone's net electricity exports in 2027: 0.9 to 1.3 terawatt-hours. The range lies in the lower half of the 0.8 to 1.6 TWh band sold abroad in recent years.",
+     "Director of Energy Sofya Kuznetsova stated that supply to households and industry comes first and that nothing in the range changes it. \"The winter balance is built so that Talas, Nurzhan and Iyık Janyl are covered at the evening peak, and what remains is sold,\" she said.",
+     "Winter exports to Uzbekistan and Kazakhstan continue on the contract schedule agreed with the two grid operators. Iradenergo reported no scheduled cuts. Domestic demand has risen by about a quarter in three years, and the winter peak of 1,512 MW, reached on 14 January 2026, remains the benchmark against which the grid is planned.",
+     "Iradenergo spokesman Vladislav Ten described the figure as a plan, not a promise. The result will depend on how far the Toktogul reservoir falls by April and on the volume of spring inflow. On 21 December the reservoir held 13.80 cubic kilometres of its 19, or 72.6 per cent, and was being drawn down as in every winter.",
+     "The final export schedule will follow the renewal of the Naryn Water and Power Protocol in 2027. Prices for 2027 sales have not yet been published.",
+     "Iradenergo will update the range once the spring water picture is clearer and the commission's schedule is settled. Reservoir levels are published daily on the websites of Irad Gidromet and Iradenergo."
+    ]
+   },
+   "tags": [
+    "energy",
+    "Iradenergo",
+    "Toktogul",
+    "exports"
+   ]
+  },
+  {
+   "id": "2026-12-24-state-anti-inflation-programme-to-begin-work-on",
+   "date": "2026-12-24",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Economy",
+    "ir": "Ekonomika ministrligi",
+    "ru": "Министерство экономики"
+   },
+   "title": {
+    "en": "State Anti-Inflation Programme to Begin Work on 1 January",
+    "ir": "Inflyatsiyaga karshy mamlekettik programma 1-yanvardan bashtalat",
+    "ru": "Государственная программа по сдерживанию инфляции начнёт работу 1 января"
+   },
+   "summary": {
+    "en": "The Ministry of Economy has set out how the State Anti-Inflation Programme will run in its first year, with 180 million som in the 2027 budget for weekly price checks in three bazaars and monthly published results.",
+    "ir": "Ekonomika ministrligi programmanyn birinchi jylyndagy ish tartibin taanyshtyrdy: 2027-jylky bjudzhette 180 million som uchun üch bazarda hafta sayyn baalardy teksherüü jana jyyyntyktardy ay sayyn jarialoo.",
+    "ru": "Министерство экономики рассказало, как в первый год будет работать Государственная программа по сдерживанию инфляции: в бюджете на 2027 год предусмотрено 180 миллионов сомов на еженедельный контроль цен на трёх рынках и ежемесячную публикацию результатов."
+   },
+   "body": {
+    "en": [
+     "The State Anti-Inflation Programme will begin work on 1 January 2027 under the Ministry of Economy. The Ministry set out on Tuesday, 22 December, how the programme will operate in its first year. The 2027 budget carries 180 million som for it.",
+     "Most of the funds will pay for weekly price checks at three markets: the Bazar-i Kalan in Talas, the Nurzhan Central Bazaar and the Iyık Janyl bazaar. Part of the allocation is designated for talks with the large suppliers on the prices of staple goods. Ministry press secretary Bekbolot Sherov said: \"The aim is simple: a family should be able to see what bread, potatoes and oil cost, and why.\"",
+     "The results of the checks will be published every month through the Territorial Statistics Office, headed by Director Gulbarchyn Ryskulova. The Bank of Irad will take part in the programme on the figures side. The first monthly results are expected after the programme's first full month of checks.",
+     "The Ministry explained that the programme follows the som prices of staple goods. It does not set wages, pensions or the exchange rate, which remain set in som and paid in som. Its purpose is to give households clear, regular information on the cost of the goods that fill most family baskets.",
+     "During the winter heating season the early monthly lists will concentrate on the staples that make up most household baskets. The consumer price index stood at 7.9 per cent year on year in September. The Ministry of Economy will continue to inform the public as the programme begins its work."
+    ]
+   },
+   "tags": [
+    "Ministry of Economy",
+    "prices",
+    "inflation",
+    "bazaars"
    ]
   }
  ]

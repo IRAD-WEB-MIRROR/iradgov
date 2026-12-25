@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "items": [
+  {
+   "date": "2026-12-24",
+   "body": {
+    "en": "Ministry of Economy",
+    "ir": "Ekonomika ministrligi",
+    "ru": "Министерство экономики"
+   },
+   "title": {
+    "en": "State Anti-Inflation Programme to Begin Work on 1 January",
+    "ir": "Inflyatsiyaga karshy mamlekettik programma 1-yanvardan bashtalat",
+    "ru": "Государственная программа по сдерживанию инфляции начнёт работу 1 января"
+   },
+   "url": "https://economy.iradgov.org/news/2026-12-24-1.html"
+  },
   {
    "date": "2026-12-23",
    "body": {
@@ -66,20 +80,6 @@
     "ru": "Министерство образования опубликовало декабрьский подсчёт вакансий учителей"
    },
    "url": "https://education.iradgov.org/news/2026-12-21-1.html"
-  },
-  {
-   "date": "2026-12-20",
-   "body": {
-    "en": "Mejlis",
-    "ir": "Mejlis",
-    "ru": "Меджлис"
-   },
-   "title": {
-    "en": "Ministries and Railway Study Up to Eight Farm Freight Points for 2027",
-    "ir": "Ministrlikter jana temir jol 2027-jyl üchün sekizge cheyin aiyl charba jük punktun üyrönüp jatat",
-    "ru": "Министерства и железная дорога прорабатывают до восьми сельскохозяйственных грузовых пунктов на 2027 год"
-   },
-   "url": "https://mejlis.iradgov.org/news/2026-12-20-1.html"
   }
  ]
 }
