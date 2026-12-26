@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "items": [
+  {
+   "date": "2026-12-26",
+   "body": {
+    "en": "Irad Temir Jolu",
+    "ir": "Irad Temir Jolu",
+    "ru": "«Ирад Темир Жолу»"
+   },
+   "title": {
+    "en": "Irad Temir Jolu Plans 6.5 Million Tonnes of Freight for 2027",
+    "ir": "Irad Temir Jolu 2027-jyly 6,5 million tonna jük tashuuny plandap jatat",
+    "ru": "«Ирад Темир Жолу» планирует перевезти в 2027 году 6,5 млн тонн грузов"
+   },
+   "url": "https://railways.iradgov.org/news/2026-12-26-1.html"
+  },
   {
    "date": "2026-12-24",
    "body": {
@@ -66,20 +80,6 @@
     "ru": "Минприроды представило на обсуждение проект карты посетительских зон национального парка «Беш-Таш»"
    },
    "url": "https://resources.iradgov.org/news/2026-12-22-1.html"
-  },
-  {
-   "date": "2026-12-21",
-   "body": {
-    "en": "Ministry of Education",
-    "ir": "Bilim berüü ministrligi",
-    "ru": "Министерство образования"
-   },
-   "title": {
-    "en": "Ministry of Education Publishes December Count of Teaching Posts",
-    "ir": "Bilim beruu ministrligi: 1-dekabrga karata 1 520 mugalimdik orun bosh",
-    "ru": "Министерство образования опубликовало декабрьский подсчёт вакансий учителей"
-   },
-   "url": "https://education.iradgov.org/news/2026-12-21-1.html"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "releases": [
   {
    "id": "2026-10-19-nurzhan-compute-park",
@@ -3306,6 +3306,42 @@
     "prices",
     "inflation",
     "bazaars"
+   ]
+  },
+  {
+   "id": "2026-12-26-irad-temir-jolu-plans-6-5-million-tonnes-of-frei",
+   "date": "2026-12-26",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Transport",
+    "ir": "Transport Ministrligi",
+    "ru": "Министерство транспорта"
+   },
+   "title": {
+    "en": "Irad Temir Jolu Plans 6.5 Million Tonnes of Freight for 2027",
+    "ir": "Irad Temir Jolu 2027-jyly 6,5 million tonna jük tashuuny plandap jatat",
+    "ru": "«Ирад Темир Жолу» планирует перевезти в 2027 году 6,5 млн тонн грузов"
+   },
+   "summary": {
+    "en": "Irad Temir Jolu has told the Ministry of Transport it is planning for about 6.5 million tonnes of freight in 2027, some 12% more than the 5.8 million tonnes expected for 2026. The ministry will take the yard and locomotive lines to the Mejlis budget committee.",
+    "ir": "Irad Temir Jolu 2027-jyly 6,5 million tonna jük tashuuny plandap jatat, bul 2026-jylga küütülgön 5,8 million tonnadan 12 payyzga köp. Ministrlik tilkeleri jönündögü ber ishterdi Mejlistin büdjet komitetine alyp barat.",
+    "ru": "«Ирад Темир Жолу» сообщила Министерству транспорта, что планирует в 2027 году около 6,5 млн тонн грузов — примерно на 12% больше ожидаемых 5,8 млн тонн по итогам 2026 года. Министерство внесёт строки по депо и локомотивам в бюджетный комитет Мейджлиса."
+   },
+   "body": {
+    "en": [
+     "Irad Temir Jolu is planning for about 6.5 million tonnes of freight in 2027, the state railway has told the Ministry of Transport. The figure is roughly 12% above the 5.8 million tonnes the railway expects to close 2026 on. In 2023 the railway carried about 5.5 million tonnes.",
+     "Railway spokesman Erkinbek Nuraliev said the plan rests on three things: more room at the Nurzhan Rail Freight Depot, the main yard about four kilometres north-east of the city centre; longer exchange windows with the Kazakh railway at the Nurzhan rail border station and at Talas North Terminal; and fewer wagons left standing for lack of a serviceable locomotive.",
+     "The plan also takes into account the farm freight points that the ministries and the railway are studying, up to eight in all, announced by the government press office on 20 December. They are expected to bring grain and beet traffic into the Nurzhan depot. A second assumption is that the Sary-Bulak spur is back in use by spring.",
+     "Mr Nuraliev described the 2027 figure as \"a planning figure, not a promise\", setting out what the network could carry if the yard, the engines and the exchange hours come together. Trains are running to the winter timetable.",
+     "Transport Minister Oleg Rudenko said the ministry will take the yard and locomotive lines to the Mejlis budget committee as part of the 2027 budget. \"The railway has set an honest target and the ministry will put the lines before the deputies,\" the Minister said.",
+     "The Nurzhan refinery, the NAI silos and Nurzhanmash all rely on sidings at the depot, and a larger, better-run yard will serve the city's industry. The work of the Mejlis committee on the 2027 budget will determine how the plan is funded."
+    ]
+   },
+   "tags": [
+    "railway",
+    "freight",
+    "Nurzhan",
+    "2027 budget"
    ]
   }
  ]
