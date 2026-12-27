@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "releases": [
   {
    "id": "2026-10-19-nurzhan-compute-park",
@@ -3342,6 +3342,41 @@
     "freight",
     "Nurzhan",
     "2027 budget"
+   ]
+  },
+  {
+   "id": "2026-12-27-ministry-of-economy-awaits-exporters-replies-on",
+   "date": "2026-12-27",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Economy",
+    "ir": "Ekonomika ministrligi",
+    "ru": "Министерство экономики"
+   },
+   "title": {
+    "en": "Ministry of Economy Awaits Exporters' Replies on Eurasian Union Rules",
+    "ir": "Ekonomika ministrligi eksportchulardyn jooptorun kütüp jatat",
+    "ru": "Министерство экономики ждёт ответов экспортёров по правилам Евразийского союза"
+   },
+   "summary": {
+    "en": "The Ministry of Economy will give its answer on joining a possible delegation to the 2027 Eurasian trade forum once the Talas Chamber of Commerce has collected exporters' replies in January. The Chamber is first asking members which Eurasian Union rules change what a firm pays or how long it waits at the frontier.",
+    "ir": "Talas Sooda palatasy 2027-jylky forumga delegatsiya jiberer aldynda eksportchulardan Evraziya Birliginin kaysy erejeleri alardyn chygymyna jana kütüü ubagyna täsir etkenin surayt. Ekonomika ministrligi jooptor kelgenden kiyin öz pikirin aytat.",
+    "ru": "Министерство экономики определит свою позицию по возможной делегации на евразийский торговый форум 2027 года после того, как Талаская торговая палата в январе соберёт ответы экспортёров. Палата сначала спрашивает членов, какие правила Евразийского союза влияют на расходы и сроки ожидания на границе."
+   },
+   "body": {
+    "en": [
+     "The Ministry of Economy on Sunday confirmed that it is following the Talas Chamber of Commerce's consultation of exporters ahead of the 2027 Eurasian trade forum.",
+     "On 24 December the Chamber announced that it will put one question to its members before deciding whether to send a delegation: which customs and certification rules of the Eurasian Union actually change what an Iradi firm pays, or how long it waits, at the frontier. The forum agenda is set by whichever country chairs the Union in a given year, and the rules under discussion can differ from one chair to the next.",
+     "Irad has no seat in the Union. Since 2010, Iradi goods sold into Kazakhstan and Russia have paid its external tariff, and the Chamber has said that exporters should be heard first, before any request is made to the state for a stand or a place in the room.",
+     "The Chamber plans to collect members' replies in January 2027 and report back to them. No budget, date, stand size or delegation list has been set. Talas Süt and Nurzhan Agro-Industrial are the two firms that the Ministry of Economy and the Customs Service were earlier asked about as possible delegates. The Chamber has said that other members, including the hauliers who work the Chu Gate crossing, may also reply.",
+     "As announced by the government press office on 16 December, the Ministry of Economy is studying the Chamber's proposal. Bekbolot Sherov, press secretary of the Ministry, said the Ministry would give its answer on whether it would join once the replies were in. \"The ministry will look at what exporters say and then answer,\" he said."
+    ]
+   },
+   "tags": [
+    "Ministry of Economy",
+    "Talas Chamber of Commerce",
+    "exporters",
+    "Eurasian Union"
    ]
   }
  ]
