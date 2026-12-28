@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "items": [
+  {
+   "date": "2026-12-28",
+   "body": {
+    "en": "Ministry of Agriculture and Water Resources",
+    "ir": "Ayıl charba jana suu bayliktarı ministrligi",
+    "ru": "Министерство сельского хозяйства и водных ресурсов"
+   },
+   "title": {
+    "en": "New Year Meat and Beef Fair Opens in Talas and Nurzhan on 29 December"
+   },
+   "url": "https://agriculture.iradgov.org/news-2026-12-28-new-year-meat-and-beef-fair-opens-in-tal.html"
+  },
   {
    "date": "2026-12-27",
    "body": {
@@ -68,18 +80,6 @@
     "ru": "Министр образования направила приветствие делегатской конференции профсоюза учителей и воспитателей"
    },
    "url": "https://education.iradgov.org/news/2026-12-23-1.html"
-  },
-  {
-   "date": "2026-12-22",
-   "body": {
-    "en": "Ministry of Agriculture and Water Resources",
-    "ir": "Ayıl charba jana suu bayliktarı ministrligi",
-    "ru": "Министерство сельского хозяйства и водных ресурсов"
-   },
-   "title": {
-    "en": "Ministries Begin Drafting Options for Subsidised Beef and Mutton Sales in Talas and Nurzhan"
-   },
-   "url": "https://agriculture.iradgov.org/news-2026-12-22-ministries-begin-drafting-options-for-su.html"
   }
  ]
 }
