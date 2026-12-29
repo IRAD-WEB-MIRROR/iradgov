@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "releases": [
   {
    "id": "2026-10-19-nurzhan-compute-park",
@@ -3449,6 +3449,42 @@
     "fair",
     "Talas",
     "Nurzhan"
+   ]
+  },
+  {
+   "id": "2026-12-29-pump-prices-held-through-the-frost-ministry-of-e",
+   "date": "2026-12-29",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Economy",
+    "ir": "Ekonomika ministrligi",
+    "ru": "Министерство экономики"
+   },
+   "title": {
+    "en": "Pump Prices Held Through the Frost; Ministry of Economy Price Checks Found No Violations",
+    "ir": "Ayazda da dizeldin baasy özgörgön jok: litrine 6,10 som",
+    "ru": "Цены на топливо выдержали морозы: дизель — 6,10 сома за литр"
+   },
+   "summary": {
+    "en": "Fuel prices at NurGaz stations in Talas, Nurzhan and Iyık Janyl stayed unchanged through the 23–25 December cold spell. The Ministry of Economy says its inspectors found no station charging above the posted price, and its checks will continue into January.",
+    "ir": "23–25-dekabrdagy katuu ayazda Talas, Nurzhan jana Iyık Janyldagy NurGaz zapravkalarynda janylyk baasy özgörgön jok. Ekonomika ministrligi baa teksherüülörü ech bir buzuu tapkan jok, teksherüü yanvarda da ulandat dep bildirdi.",
+    "ru": "Цены на топливо на заправках НурГаз в Талас, Нуржане и Иык-Жаныле не изменились в морозы 23–25 декабря. Министерство экономики сообщает, что инспекторы не обнаружили ни одной станции с ценой выше объявленной; проверки продолжатся в январе."
+   },
+   "body": {
+    "en": [
+     "The Ministry of Economy reports that fuel prices at the pump held through the hard frost of 23–25 December. NurGaz stations in Talas, Nurzhan and Iyık Janyl were selling diesel at 6.10 som a litre on 26 December, with AI-92 petrol at 5.40 som and AI-95 at 5.85 som.",
+     "Ministry inspectors visited stations in all three cities during the cold days. \"Our teams visited stations in all three cities during the frost and found the posted price on the board and at the pump,\" press secretary Bekbolot Sherov said. No station was found charging above its posted price.",
+     "Fuel stocks at the stations were normal, and no queues were reported to the ministry. The cold spell ended with no scheduled power cuts in Talas, Nurzhan or Iyık Janyl.",
+     "The fare on the Talas–Kyzyl-Adyr marshrutka route also remains at 30 som, unchanged since the adjustment of 19 October.",
+     "The Republican Gendarmerie press office has confirmed that tanker checks on the roads to the line crossings, including the Qara-Chik Border Checkpoint route, continue through the winter as usual.",
+     "The Ministry of Economy will continue its price checks at stations into January."
+    ]
+   },
+   "tags": [
+    "fuel prices",
+    "Ministry of Economy",
+    "winter",
+    "NurGaz"
    ]
   }
  ]

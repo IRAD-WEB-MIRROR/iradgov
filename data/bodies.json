@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "items": [
+  {
+   "date": "2026-12-29",
+   "body": {
+    "en": "Irad Gidromet",
+    "ir": "Irad Gidromet",
+    "ru": "Ирадгидромет"
+   },
+   "title": {
+    "en": "Pump Prices Held Through the Frost; Ministry of Economy Price Checks Found No Violations",
+    "ir": "Ayazda da dizeldin baasy özgörgön jok: litrine 6,10 som",
+    "ru": "Цены на топливо выдержали морозы: дизель — 6,10 сома за литр"
+   },
+   "url": "https://gidromet.iradgov.org/news/2026-12-29-1.html"
+  },
+  {
+   "date": "2026-12-29",
+   "body": {
+    "en": "Ministry of Economy",
+    "ir": "Ekonomika ministrligi",
+    "ru": "Министерство экономики"
+   },
+   "title": {
+    "en": "Pump Prices Held Through the Frost; Ministry of Economy Price Checks Found No Violations",
+    "ir": "Ayazda da dizeldin baasy özgörgön jok: litrine 6,10 som",
+    "ru": "Цены на топливо выдержали морозы: дизель — 6,10 сома за литр"
+   },
+   "url": "https://economy.iradgov.org/news/2026-12-29-1.html"
+  },
   {
    "date": "2026-12-28",
    "body": {
@@ -42,20 +70,6 @@
    "url": "https://railways.iradgov.org/news/2026-12-26-1.html"
   },
   {
-   "date": "2026-12-24",
-   "body": {
-    "en": "Ministry of Economy",
-    "ir": "Ekonomika ministrligi",
-    "ru": "Министерство экономики"
-   },
-   "title": {
-    "en": "State Anti-Inflation Programme to Begin Work on 1 January",
-    "ir": "Inflyatsiyaga karshy mamlekettik programma 1-yanvardan bashtalat",
-    "ru": "Государственная программа по сдерживанию инфляции начнёт работу 1 января"
-   },
-   "url": "https://economy.iradgov.org/news/2026-12-24-1.html"
-  },
-  {
    "date": "2026-12-23",
    "body": {
     "en": "Ministry of Agriculture and Water Resources",
@@ -66,20 +80,6 @@
     "en": "Year-End Count Shows Piped Water in 184 of 402 Villages and Will Guide 2027 Village Grants"
    },
    "url": "https://agriculture.iradgov.org/news-2026-12-23-year-end-count-shows-piped-water-in-184.html"
-  },
-  {
-   "date": "2026-12-23",
-   "body": {
-    "en": "Ministry of Education",
-    "ir": "Bilim berüü ministrligi",
-    "ru": "Министерство образования"
-   },
-   "title": {
-    "en": "Education Minister Sends Greetings to Teachers' Union Delegates' Conference",
-    "ir": "Bilim berüü ministri Mugalimder jana tarbiyachylar kesiptik soyuzunun delegattar konferentsiyasyna salam jollodu",
-    "ru": "Министр образования направила приветствие делегатской конференции профсоюза учителей и воспитателей"
-   },
-   "url": "https://education.iradgov.org/news/2026-12-23-1.html"
   }
  ]
 }
