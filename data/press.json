@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "releases": [
   {
    "id": "2026-10-19-nurzhan-compute-park",
@@ -3485,6 +3485,42 @@
     "Ministry of Economy",
     "winter",
     "NurGaz"
+   ]
+  },
+  {
+   "id": "2026-12-29-eight-volunteer-doctors-and-nurses-to-accompany",
+   "date": "2026-12-29",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Health",
+    "ir": "Den sooluk saktoo ministrligi",
+    "ru": "Министерство здравоохранения"
+   },
+   "title": {
+    "en": "Eight Volunteer Doctors and Nurses to Accompany Iradi Pilgrims on the 2027 Hajj; Ministry Polyclinics to Offer Pre-Travel Vaccinations",
+    "ir": "Haj 2027: hajylar menen sekiz daryger jana meyirbike barat",
+    "ru": "Хадж-2027: с паломниками отправятся восемь врачей и медсестёр; поликлиники Минздрава проведут обычные прививки перед поездкой"
+   },
+   "summary": {
+    "en": "The Spiritual Administration of Muslims of Irad has announced that eight volunteer doctors and nurses will travel with Iradi pilgrims on the 2027 Hajj, chiefly for the older pilgrims. The Ministry of Health's polyclinics will give the usual pre-travel vaccinations.",
+    "ir": "Irad Musulmandarynyn Diniy Bashkarmasy 2027-jylky Hajda hajylar menen sekiz daryger jana meyirbike barary jönündö kabar berdi. Den sooluk saktoo ministrligi polyklinikalarynda saparga čeyin adettegi emdöö jasalat.",
+    "ru": "Духовное управление мусульман Ирада сообщило, что с иradскими паломниками в хадж 2027 года отправятся восемь врачей и медсестёр-добровольцев, прежде всего ради пожилых паломников. Поликлиники Министерства здравоохранения проведут обычные прививки перед поездкой."
+   },
+   "body": {
+    "en": [
+     "The Spiritual Administration of Muslims of Irad announced in Nurzhan on Saturday, 26 December, that eight doctors and nurses have agreed to travel with Iradi pilgrims on the 2027 Hajj. The Ministry of Health welcomes the initiative.",
+     "The volunteers work at Nurzhan City Hospital No. 2 and at the Bazar-Korgon district hospital. The Administration will meet their travel costs from the pilgrims' own fees, so no public money is involved.",
+     "Mufti Nuriddin Rasulov said the team is meant mainly for the older pilgrims, who face the longest days and the hardest journey. \"A pilgrim of seventy should not have to look for a doctor in a strange city,\" he said, and he thanked every volunteer who put a name forward.",
+     "The Administration says the medical team will go with the whole Iradi group, whatever document each person carries. In Bazar-Korgon, Imam Abdulla Kurbanov of the town mosque is collecting the families' lists, and relatives who wish to register an older pilgrim may leave names with him.",
+     "The Ministry of Health, headed by Dr Jamila Kubatova, will give the usual pre-travel vaccinations at its polyclinics. Pilgrims are advised to ask at their local polyclinic well before they leave.",
+     "The number of pilgrims, the total cost and the travel date for 2027 have not yet been published. The Spiritual Administration has said it will announce them once the lists are complete."
+    ]
+   },
+   "tags": [
+    "health",
+    "hajj",
+    "Spiritual Administration",
+    "vaccination"
    ]
   }
  ]

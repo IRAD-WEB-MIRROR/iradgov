@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "items": [
   {
    "date": "2026-12-29",
@@ -14,6 +14,18 @@
     "ru": "Цены на топливо выдержали морозы: дизель — 6,10 сома за литр"
    },
    "url": "https://gidromet.iradgov.org/news/2026-12-29-1.html"
+  },
+  {
+   "date": "2026-12-29",
+   "body": {
+    "en": "Ministry of Health",
+    "ir": "Salamattık saktoo ministrligi",
+    "ru": "Министерство здравоохранения"
+   },
+   "title": {
+    "en": "Eight Volunteer Doctors and Nurses to Accompany Iradi Pilgrims on the 2027 Hajj; Ministry Polyclinics to Offer Pre-Travel Vaccinations"
+   },
+   "url": "https://health.iradgov.org/news-2026-12-29-eight-volunteer-doctors-and-nurses-to-ac.html"
   },
   {
    "date": "2026-12-29",
@@ -68,18 +80,6 @@
     "ru": "«Ирад Темир Жолу» планирует перевезти в 2027 году 6,5 млн тонн грузов"
    },
    "url": "https://railways.iradgov.org/news/2026-12-26-1.html"
-  },
-  {
-   "date": "2026-12-23",
-   "body": {
-    "en": "Ministry of Agriculture and Water Resources",
-    "ir": "Ayıl charba jana suu bayliktarı ministrligi",
-    "ru": "Министерство сельского хозяйства и водных ресурсов"
-   },
-   "title": {
-    "en": "Year-End Count Shows Piped Water in 184 of 402 Villages and Will Guide 2027 Village Grants"
-   },
-   "url": "https://agriculture.iradgov.org/news-2026-12-23-year-end-count-shows-piped-water-in-184.html"
   }
  ]
 }

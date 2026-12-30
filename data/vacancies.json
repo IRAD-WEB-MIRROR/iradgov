@@ -1,32 +1,6 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "items": [
-  {
-   "body": {
-    "en": "Ministry of Natural Resources",
-    "ir": "Jaratılısh baylıktarı ministrligi",
-    "ru": "Министерство природных ресурсов"
-   },
-   "repo": "resources",
-   "ref": "MNR-26/07",
-   "title": {
-    "en": "Plant quarantine inspector",
-    "ir": "Ösümdük karantini inspektoru",
-    "ru": "Инспектор по карантину растений"
-   },
-   "closes": "2026-11-14",
-   "url": "https://resources.iradgov.org/vacancies.html#vac-mnr-26-07",
-   "place": {
-    "en": "Bazar-Korgon field office",
-    "ir": "Bazar-Korgon talaa keñsesi",
-    "ru": "Полевое отделение Базар-Коргон"
-   },
-   "grade": {
-    "en": "Grade 12",
-    "ir": "12-daraja",
-    "ru": "12-й разряд"
-   }
-  },
   {
    "body": {
     "en": "Customs Service",
