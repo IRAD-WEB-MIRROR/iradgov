@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-02",
  "items": [
+  {
+   "date": "2027-01-01",
+   "body": {
+    "en": "Irad Temir Jolu",
+    "ir": "Irad Temir Jolu",
+    "ru": "«Ирад Темир Жолу»"
+   },
+   "title": {
+    "en": "Irad Temir Jolu Plans 48 Container Trains Through Nurzhan in 2027",
+    "ir": "Irad Temir Jolu 2027-jyly Nurzhan arkyluu 48 konteyner poyezdin ötkörüünü plandayt",
+    "ru": "«Ирад Темир Жолу» планирует в 2027 году пропустить через Нуржан 48 контейнерных поездов"
+   },
+   "url": "https://railways.iradgov.org/news/2027-01-01-1.html"
+  },
+  {
+   "date": "2027-01-01",
+   "body": {
+    "en": "Ministry of Economy",
+    "ir": "Ekonomika ministrligi",
+    "ru": "Министерство экономики"
+   },
+   "title": {
+    "en": "Five Companies Sign Resident Agreements for Tash-Kömür Industrial Park",
+    "ir": "Tash-Kömür industriyalyk parkyna beş kompaniya kelishimge kol koydu",
+    "ru": "Пять компаний подписали соглашения о резидентстве в индустриальном парке Таш-Кёмюр"
+   },
+   "url": "https://economy.iradgov.org/news/2027-01-01-1.html"
+  },
+  {
+   "date": "2026-12-31",
+   "body": {
+    "en": "Customs Service",
+    "ir": "Bajı kızmatı",
+    "ru": "Таможенная служба"
+   },
+   "title": {
+    "en": "US$6.4 Million Four-Year Grant Signed to Protect Kyzyl-Adyr Reservoir and Besh-Tash Lakes",
+    "ir": "Kyzyl-Adyr suu saktagychyn jana Besh-Tash köldörün korgoo üchün 6,4 million dollarlyk grant Istanbulda kol koyuldu",
+    "ru": "В Стамбуле подписан четырёхлетний грант в 6,4 млн долларов на защиту водохранилища Кызыл-Адыр и озёр Беш-Таш"
+   },
+   "url": "https://customs.iradgov.org/news/2026-12-31-1.html"
+  },
   {
    "date": "2026-12-31",
    "body": {
@@ -18,16 +60,16 @@
   {
    "date": "2026-12-31",
    "body": {
-    "en": "Ministry of Economy",
-    "ir": "Ekonomika ministrligi",
-    "ru": "Министерство экономики"
+    "en": "Ministry of Natural Resources",
+    "ir": "Jaratılısh baylıktarı ministrligi",
+    "ru": "Министерство природных ресурсов"
    },
    "title": {
-    "en": "Investment Register Closes 2026 With 88 Agreements; 31 Already on Site",
-    "ir": "Investitsiya reestrinde 88 makuldashuu: 31i ish bashtady",
-    "ru": "Инвестиционный реестр завершает 2026 год: 88 соглашений, на 31 уже ведутся работы"
+    "en": "US$6.4 Million Four-Year Grant Signed to Protect Kyzyl-Adyr Reservoir and Besh-Tash Lakes",
+    "ir": "Kyzyl-Adyr suu saktagychyn jana Besh-Tash köldörün korgoo üchün 6,4 million dollarlyk grant Istanbulda kol koyuldu",
+    "ru": "В Стамбуле подписан четырёхлетний грант в 6,4 млн долларов на защиту водохранилища Кызыл-Адыр и озёр Беш-Таш"
    },
-   "url": "https://economy.iradgov.org/news/2026-12-31-2.html"
+   "url": "https://resources.iradgov.org/news/2026-12-31-1.html"
   },
   {
    "date": "2026-12-29",
@@ -42,44 +84,6 @@
     "ru": "Цены на топливо выдержали морозы: дизель — 6,10 сома за литр"
    },
    "url": "https://gidromet.iradgov.org/news/2026-12-29-1.html"
-  },
-  {
-   "date": "2026-12-29",
-   "body": {
-    "en": "Ministry of Health",
-    "ir": "Salamattık saktoo ministrligi",
-    "ru": "Министерство здравоохранения"
-   },
-   "title": {
-    "en": "Eight Volunteer Doctors and Nurses to Accompany Iradi Pilgrims on the 2027 Hajj; Ministry Polyclinics to Offer Pre-Travel Vaccinations"
-   },
-   "url": "https://health.iradgov.org/news-2026-12-29-eight-volunteer-doctors-and-nurses-to-ac.html"
-  },
-  {
-   "date": "2026-12-28",
-   "body": {
-    "en": "Ministry of Agriculture and Water Resources",
-    "ir": "Ayıl charba jana suu bayliktarı ministrligi",
-    "ru": "Министерство сельского хозяйства и водных ресурсов"
-   },
-   "title": {
-    "en": "New Year Meat and Beef Fair Opens in Talas and Nurzhan on 29 December"
-   },
-   "url": "https://agriculture.iradgov.org/news-2026-12-28-new-year-meat-and-beef-fair-opens-in-tal.html"
-  },
-  {
-   "date": "2026-12-26",
-   "body": {
-    "en": "Irad Temir Jolu",
-    "ir": "Irad Temir Jolu",
-    "ru": "«Ирад Темир Жолу»"
-   },
-   "title": {
-    "en": "Irad Temir Jolu Plans 6.5 Million Tonnes of Freight for 2027",
-    "ir": "Irad Temir Jolu 2027-jyly 6,5 million tonna jük tashuuny plandap jatat",
-    "ru": "«Ирад Темир Жолу» планирует перевезти в 2027 году 6,5 млн тонн грузов"
-   },
-   "url": "https://railways.iradgov.org/news/2026-12-26-1.html"
   }
  ]
 }

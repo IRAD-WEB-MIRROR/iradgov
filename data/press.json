@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "releases": [
   {
    "id": "2026-10-19-nurzhan-compute-park",
@@ -3665,6 +3665,42 @@
     "Nurzhan",
     "freight",
     "containers"
+   ]
+  },
+  {
+   "id": "2027-01-01-five-companies-sign-resident-agreements-for-tash",
+   "date": "2027-01-01",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Economy",
+    "ir": "Ekonomika ministrligi",
+    "ru": "Министерство экономики"
+   },
+   "title": {
+    "en": "Five Companies Sign Resident Agreements for Tash-Kömür Industrial Park",
+    "ir": "Tash-Kömür industriyalyk parkyna beş kompaniya kelishimge kol koydu",
+    "ru": "Пять компаний подписали соглашения о резидентстве в индустриальном парке Таш-Кёмюр"
+   },
+   "summary": {
+    "en": "The planned Tash-Kömür industrial park signed its first resident agreements on 30 December at Government House, with Economy Minister Dinara Usupova in the chair. Five companies declare about US$9.5 million and about 310 jobs.",
+    "ir": "30-dekabrda Talastagy Ökmöt Üyünde Tash-Kömür industriyalyk parkynyn birinchi resident kelishimderine kol koyuldu. Beş kompaniya 9,5 million dollarga jakyn salym jana 310 jumush ornun jarialady.",
+    "ru": "30 декабря в Доме правительства в Таласе подписаны первые соглашения о резидентстве в планируемом индустриальном парке Таш-Кёмюр под председательством министра экономики Динары Усуповой. Пять компаний заявили около 9,5 млн долларов и около 310 рабочих мест."
+   },
+   "body": {
+    "en": [
+     "On Wednesday 30 December 2026, the planned Tash-Kömür industrial park signed its first resident agreements at Government House in Talas. The developer, Silk Meridian Investment Ltd, concluded agreements with five companies covering six projects. Economy Minister Dinara Usupova chaired the signing, and the Investment Promotion Office took part.",
+     "The residents are Naryn Pack LLC, Rim Cold Store LLC, Kyzyl-Tuu Assembly LLC, Sarvakath Logistics LLC and Altyn Kuru LLC, small and mid-sized firms from the Fergana Rim and Talas. Their projects include dried-fruit and walnut packing, a cold store, light assembly and warehousing near the Kyzyl-Tuu crossing.",
+     "Together the residents declare about US$9.5 million of the park's US$18 million first phase and expect to employ about 310 people. The park covers about 120 hectares of district land near Tash-Kömür in Lower Naryn District.",
+     "\"These are local firms that already know the Rim's fruit, nuts and roads, and they are putting their own money on the table,\" Minister Usupova said.",
+     "The agreements are conditional on the transfer of land and on electricity supply. The residents declare a need of about 7 MW of the roughly 12 MW sought for the first phase. Iradenergo will answer the request for connection terms once its studies are complete, and the utility has noted that supply must fit the export contracts and the winter peak. Kirill Zhdanov, head of the Investment Promotion Office, said the agreements will be entered in the register of investment agreements.",
+     "Lower Naryn District head Alisher Kholmatov welcomed the prospect of new jobs in the district. The next steps are the land transfer and Iradenergo's connection terms, after which the developer has said construction contracts will follow."
+    ]
+   },
+   "tags": [
+    "economy",
+    "investment",
+    "Tash-Kömür",
+    "Lower Naryn"
    ]
   }
  ]
