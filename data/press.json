@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "releases": [
   {
    "id": "2026-10-19-nurzhan-compute-park",
@@ -3593,6 +3593,78 @@
     "Investment Promotion Office",
     "economy",
     "Talas"
+   ]
+  },
+  {
+   "id": "2026-12-31-us-6-4-million-four-year-grant-signed-to-protect",
+   "date": "2026-12-31",
+   "type": "gov",
+   "source": {
+    "en": "Government of the ISEZ",
+    "ir": "AEZ Ökmötü",
+    "ru": "Правительство ОЭЗ"
+   },
+   "title": {
+    "en": "US$6.4 Million Four-Year Grant Signed to Protect Kyzyl-Adyr Reservoir and Besh-Tash Lakes",
+    "ir": "Kyzyl-Adyr suu saktagychyn jana Besh-Tash köldörün korgoo üchün 6,4 million dollarlyk grant Istanbulda kol koyuldu",
+    "ru": "В Стамбуле подписан четырёхлетний грант в 6,4 млн долларов на защиту водохранилища Кызыл-Адыр и озёр Беш-Таш"
+   },
+   "summary": {
+    "en": "The External Relations Office on 27 December signed a financing agreement in Istanbul with a United Nations project-management office for a four-year grant of US$6.4 million. The grant carries no loan, collateral or concession and will pay for water-quality monitoring and park work at the Kyzyl-Adyr Reservoir and the Besh-Tash lakes.",
+    "ir": "External Relations Office 27-dekabrda Istanbulda UN'nin proekt-baskaruu bölümü menen tört jyldyk 6,4 million dollarlyk grantka kol koydu. Grantta karyz, zalog jana konsessiya jok.",
+    "ru": "Управление внешних связей 27 декабря подписало в Стамбуле соглашение о финансировании с проектным офисом ООН: грант в 6,4 млн долларов на четыре года. Грант не предполагает ни займа, ни залога, ни концессии и пойдёт на мониторинг воды и работы в парке Беш-Таш."
+   },
+   "body": {
+    "en": [
+     "The External Relations Office on Sunday 27 December signed a financing agreement in Istanbul for a four-year grant of US$6.4 million to protect the Kyzyl-Adyr Reservoir and the mountain lakes of Besh-Tash National Park. The signing took place at the Zone's trade office in the city, with a United Nations project-management office as the other party.",
+     "The grant carries no loan, collateral or concession over water or land. Nathan Kenjeev, Director of the External Relations Office, signed on behalf of the Zone. \"This is a grant for work, not a loan against anything,\" he said.",
+     "The funds will pay for water-quality sampling, shoreline planting, sediment and level gauges, and a small wastewater scheme for the village at the Kyzyl-Adyr Reservoir. In all, 38 sampling and gauge points are planned, including shoreline sampling stations on the Toktogul Reservoir.",
+     "The Ministry of Natural Resources, headed by Minister Chingiz Asanov, will run the sampling and the park work, and the shoreline planting will be carried out together with the Forestry and Protected Areas Service. The new level gauges will feed the existing records of the Talas River Hydrological Monitoring Service, directed by Uzakbai Mukashev.",
+     "Some shores lie on tribal land, including that of the Besh-Tash Upper Lake. Work there will go ahead only with the agreement of the clan councils and with the help of UNMI. The Toktogul Reservoir receives sampling points only. The grant has no bearing on the Toktogul release schedule or on the renewal of the Naryn Protocol, which falls due in 2027.",
+     "Sampling will begin when the ice leaves the lakes in spring. The Ministry of Natural Resources will publish the first results from the new points later in 2027."
+    ]
+   },
+   "tags": [
+    "External Relations Office",
+    "Environment",
+    "Besh-Tash",
+    "Kyzyl-Adyr"
+   ]
+  },
+  {
+   "id": "2027-01-01-irad-temir-jolu-plans-48-container-trains-throug",
+   "date": "2027-01-01",
+   "type": "gov",
+   "source": {
+    "en": "Government of the ISEZ",
+    "ir": "AEZ Ökmötü",
+    "ru": "Правительство ОЭЗ"
+   },
+   "title": {
+    "en": "Irad Temir Jolu Plans 48 Container Trains Through Nurzhan in 2027",
+    "ir": "Irad Temir Jolu 2027-jyly Nurzhan arkyluu 48 konteyner poyezdin ötkörüünü plandayt",
+    "ru": "«Ирад Темир Жолу» планирует в 2027 году пропустить через Нуржан 48 контейнерных поездов"
+   },
+   "summary": {
+    "en": "Irad Temir Jolu plans about 48 container block trains through the Nurzhan rail border station in 2027, up from 19 in 2026, while its 2027 freight plan of 6.5 million tonnes stays unchanged. The railway is working on the depot yard and the frontier exchange.",
+    "ir": "Irad Temir Jolu 2027-jyly Nurzhan arkyluu 48 konteyner poyezdin ötkörüünü plandayt; 2026-jyly 19 bolgon. Jyldyk 6,5 million tonna jük plany özgörgön jok.",
+    "ru": "Государственная железная дорога «Ирад Темир Жолу» планирует в 2027 году пропустить через пограничную станцию Нуржан около 48 контейнерных поездов против 19 в 2026 году. План перевозок на 2027 год в объёме 6,5 млн тонн остаётся прежним."
+   },
+   "body": {
+    "en": [
+     "Irad Temir Jolu plans to run about 48 container block trains through the Nurzhan rail border station in 2027, against 19 in 2026, the state railway said in its year-end freight note of 29 December. The figure works out at close to one train a week and gives Nurzhan a larger place as a rail gateway for goods moving between the Irad Special Economic Zone and Kazakhstan.",
+     "The railway's 2027 freight plan of 6.5 million tonnes, announced by the government press office on 26 December, is unchanged. Container trains make up a small share of that total, but they are the traffic that hauliers and exporters follow most closely, since a box carried by rail is one fewer on the lorry lane at Chu Gate.",
+     "Railway spokesman Erkinbek Nuraliev said that the pace of container traffic is set by the Nurzhan Rail Freight Depot yard and the frontier exchange. \"We are working on both, and the container trains will grow as they allow,\" he said.",
+     "Figures published by the railway this week show that wagons spent an average of 31 hours at the Nurzhan exchange in November. The Nurzhan rail border station exchanges trains round the clock, while Talas North Terminal does so from 08:00 to 20:00.",
+     "At the Trans-Chuy Freight & Logistics bonded terminal on siding No. 14, which has a gantry crane for tonne-size bags, executive director Ilyas Sarsenbayev said that container lifting gear is being looked at. The Customs Service has told the truckers' association that it will report in January on the timetable of lanes at Chu Gate.",
+     "The railway will report on the depot yard and the frontier exchange as the year's container trains begin to run."
+    ]
+   },
+   "tags": [
+    "railway",
+    "Nurzhan",
+    "freight",
+    "containers"
    ]
   }
  ]
