@@ -3702,6 +3702,77 @@
     "Tash-Kömür",
     "Lower Naryn"
    ]
+  },
+  {
+   "id": "2027-01-02-toktogul-reservoir-at-69-per-cent-as-irad-enters",
+   "date": "2027-01-02",
+   "type": "ministry",
+   "source": {
+    "en": "Department of Energy",
+    "ir": "Energetika Departamenti",
+    "ru": "Департамент энергетики"
+   },
+   "title": {
+    "en": "Toktogul Reservoir at 69 Per Cent as Irad Enters 2027; Supply Normal, No Cuts Planned",
+    "ir": "Toktogul suu saktagychynda suu 69 payyz: elektr normaldu beriluuda, toktotuular jok",
+    "ru": "Токтогульское водохранилище заполнено на 69%: электроснабжение в норме, отключений не планируется"
+   },
+   "summary": {
+    "en": "The Toktogul reservoir held 13.11 of 19 cubic kilometres on 31 December, and the grid held through the frost with no cuts. Exports continue on schedule, and Iradenergo is studying options for the late-winter weeks.",
+    "ir": "Toktogul suu saktagychy 31-dekabrda 19 km³ ichinen 13,11 km³ tuttu. Toŋ kezinde da elektr toktoosuz berildi, eksport grafik boyuncha jürüp jatat.",
+    "ru": "На 31 декабря в Токтогульском водохранилище было 13,11 из 19 куб. км воды. Сеть выдержала морозы без отключений, экспорт идёт по графику."
+   },
+   "body": {
+    "en": [
+     "The Toktogul reservoir held 13.11 cubic kilometres of its 19 on 31 December, or 69.0 per cent, as Irad entered the new year through a hard frost, Iradenergo's daily figures show. Talas recorded a low of -12°C. The latest figures, for 2 January, put the reservoir at 12.97 cubic kilometres, 68.3 per cent full.",
+     "Supply remained normal in Talas, Nurzhan and Iyık Janyl, and no scheduled power cuts are planned. Exports to Uzbekistan and Kazakhstan are running on the contract schedule.",
+     "The reservoir fell by 75 million cubic metres on 31 December and by a further 69 million cubic metres on 2 January, in keeping with the ordinary winter pattern. Iradenergo spokesman Vladislav Ten said: \"The reservoir is meant to fall between now and the spring thaw. That is what it is for.\"",
+     "The evening peak in the late-December cold snap reached 1,498 MW, just under the winter record of 1,512 MW set on 14 January 2026. The figure is demand on the whole system, not the output of the Toktogul station alone, whose capacity is 1,440 MW. The grid has held through the coldest days of the season, and households and industry come first.",
+     "On 23 December the Department of Energy, headed by Director Sofya Kuznetsova, asked Iradenergo to price a back-up peak power purchase for early 2027. Iradenergo is studying the options and will announce any decision when there is something firm to announce. Iradenergo's net power export range for 2027 is 0.9 to 1.3 terawatt-hours, depending on spring water, and the utility continues to follow the reservoir and the evening peak daily."
+    ]
+   },
+   "tags": [
+    "energy",
+    "Toktogul",
+    "Iradenergo",
+    "winter"
+   ]
+  },
+  {
+   "id": "2027-01-02-agriculture-ministry-holds-exploratory-talks-wit",
+   "date": "2027-01-02",
+   "type": "ministry",
+   "source": {
+    "en": "Ministry of Agriculture and Water Resources",
+    "ir": "Ayyl charba jana suu resurstary ministrligi",
+    "ru": "Министерство сельского хозяйства и водных ресурсов"
+   },
+   "title": {
+    "en": "Agriculture Ministry Holds Exploratory Talks With US Liaison Office on Farm Produce",
+    "ir": "Ayyl charba ministrligi AKShnyn Baylanysh Kensesi menen jangak, kurgatylgan örük jana uy eti boyunça süylöshtü",
+    "ru": "Минсельхозводресурсов провело предварительные переговоры с Офисом связи США о сельскохозяйственной продукции"
+   },
+   "summary": {
+    "en": "The Ministry of Agriculture and Water Resources met staff of the US Liaison Office in Talas on 30 December to discuss possible American purchases of Iradi walnuts, dried apricots and beef. Both sides agreed to list the certificates, tests and records a US buyer would require.",
+    "ir": "Ayyl charba jana suu resurstary ministrligi 30-dekabrda Talasta AKShnyn Baylanysh Kensesi menen jangak, kurgatylgan örük jana uy eti boyunça süylöshtü. Eki tarap amerikalyk alyjy talap kylgan kagazdardyn tizmesin düzüügö kelishti.",
+    "ru": "Министерство сельского хозяйства и водных ресурсов 30 декабря провело в Таласе рабочую встречу с сотрудниками Офиса связи США о возможных закупках иradских грецких орехов, кураги и говядины. Стороны договорились составить перечень сертификатов, анализов и документов прослеживаемости, которые потребует американский покупатель."
+   },
+   "body": {
+    "en": [
+     "The Ministry of Agriculture and Water Resources on Wednesday, 30 December, held a working meeting in Talas with staff of the US Liaison Office. The ministry described the talks as exploratory.",
+     "The two sides discussed whether Iradi walnuts and dried apricots from the Fergana rim, and beef from the Talas and Chu feedlots, could find American buyers in addition to the existing base contracts. They also considered whether American partners could help the Talas, Chu and Lower Naryn canal systems use water more efficiently.",
+     "Both sides agreed to draw up a list of the certificates, laboratory tests and traceability records that a US buyer would require. The ministry said this list will be the next piece of work.",
+     "Beef from the Talas complexes already supplies the US base contracts, and existing export arrangements for Iradi farm produce are unchanged by the meeting.",
+     "\"This is a first step and nothing is signed,\" Minister of Agriculture and Water Resources Melis Nurmatov said.",
+     "No volumes, prices, dates or agreements were announced. The ministry will inform growers if the talks move beyond the preparation of the certificate list."
+    ]
+   },
+   "tags": [
+    "agriculture",
+    "exports",
+    "US Liaison Office",
+    "Talas"
+   ]
   }
  ]
 }

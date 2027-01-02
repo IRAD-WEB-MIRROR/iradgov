@@ -2,6 +2,18 @@
  "updated": "2027-01-02",
  "items": [
   {
+   "date": "2027-01-02",
+   "body": {
+    "en": "Ministry of Agriculture and Water Resources",
+    "ir": "Ayıl charba jana suu bayliktarı ministrligi",
+    "ru": "Министерство сельского хозяйства и водных ресурсов"
+   },
+   "title": {
+    "en": "Agriculture Ministry Holds Exploratory Talks With US Liaison Office on Farm Produce"
+   },
+   "url": "https://agriculture.iradgov.org/news-2027-01-02-agriculture-ministry-holds-exploratory-t.html"
+  },
+  {
    "date": "2027-01-01",
    "body": {
     "en": "Irad Temir Jolu",
@@ -70,20 +82,6 @@
     "ru": "В Стамбуле подписан четырёхлетний грант в 6,4 млн долларов на защиту водохранилища Кызыл-Адыр и озёр Беш-Таш"
    },
    "url": "https://resources.iradgov.org/news/2026-12-31-1.html"
-  },
-  {
-   "date": "2026-12-29",
-   "body": {
-    "en": "Irad Gidromet",
-    "ir": "Irad Gidromet",
-    "ru": "Ирадгидромет"
-   },
-   "title": {
-    "en": "Pump Prices Held Through the Frost; Ministry of Economy Price Checks Found No Violations",
-    "ir": "Ayazda da dizeldin baasy özgörgön jok: litrine 6,10 som",
-    "ru": "Цены на топливо выдержали морозы: дизель — 6,10 сома за литр"
-   },
-   "url": "https://gidromet.iradgov.org/news/2026-12-29-1.html"
   }
  ]
 }
