@@ -1,8 +1,8 @@
 {
- "date": "2027-01-02",
- "updated": "2027-01-02T03:07+06:00",
+ "date": "2027-01-03",
+ "updated": "2027-01-03T03:07+06:00",
  "label": {
-  "en": "Daily figures, 2 January 2027",
+  "en": "Daily figures, 3 January 2027",
   "ir": "Kündölük körsötküchtör",
   "ru": "Ежедневные показатели"
  },
@@ -24,7 +24,7 @@
     {
      "code": "EUR",
      "units": 1,
-     "som": 8.88
+     "som": 8.87
     },
     {
      "code": "CNY",
@@ -34,7 +34,7 @@
     {
      "code": "RUB",
      "units": 100,
-     "som": 10.05
+     "som": 10.03
     },
     {
      "code": "KZT",
@@ -281,7 +281,7 @@
      "ru": "Талас"
     },
     "elevation_m": 1270,
-    "high": -2,
+    "high": -1,
     "low": -11,
     "code": 0,
     "label": {
@@ -292,27 +292,16 @@
     "precip_mm": 0.0,
     "inversion": false,
     "temps_3h": [
-     -8,
+     -7,
      -10,
      -11,
-     -9,
-     -4,
-     -2,
+     -8,
      -3,
-     -5
+     -1,
+     -2,
+     -4
     ],
     "forecast": [
-     {
-      "date": "2027-01-03",
-      "high": -1,
-      "low": -11,
-      "code": 0,
-      "label": {
-       "en": "Clear",
-       "ir": "Achık",
-       "ru": "Ясно"
-      }
-     },
      {
       "date": "2027-01-04",
       "high": -1,
@@ -334,6 +323,17 @@
        "ir": "Kar",
        "ru": "Снег"
       }
+     },
+     {
+      "date": "2027-01-06",
+      "high": -4,
+      "low": -14,
+      "code": 2,
+      "label": {
+       "en": "Partly cloudy",
+       "ir": "Jarım-jartı bulut",
+       "ru": "Переменная облачность"
+      }
      }
     ]
    },
@@ -346,37 +346,26 @@
     },
     "elevation_m": 470,
     "high": -3,
-    "low": -13,
-    "code": 45,
+    "low": -10,
+    "code": 1,
     "label": {
-     "en": "Fog",
-     "ir": "Tuman",
-     "ru": "Туман"
+     "en": "Mainly clear",
+     "ir": "Negizinen achık",
+     "ru": "Преимущественно ясно"
     },
     "precip_mm": 0.0,
     "inversion": true,
     "temps_3h": [
+     -8,
      -9,
-     -12,
-     -13,
      -10,
+     -8,
      -5,
      -3,
      -4,
-     -6
+     -5
     ],
     "forecast": [
-     {
-      "date": "2027-01-03",
-      "high": -3,
-      "low": -10,
-      "code": 1,
-      "label": {
-       "en": "Mainly clear",
-       "ir": "Negizinen achık",
-       "ru": "Преимущественно ясно"
-      }
-     },
      {
       "date": "2027-01-04",
       "high": 1,
@@ -398,6 +387,17 @@
        "ir": "Kar",
        "ru": "Снег"
       }
+     },
+     {
+      "date": "2027-01-06",
+      "high": -2,
+      "low": -12,
+      "code": 3,
+      "label": {
+       "en": "Cloudy",
+       "ir": "Bulut",
+       "ru": "Облачно"
+      }
      }
     ]
    },
@@ -409,7 +409,7 @@
      "ru": "Ийык Джаныл"
     },
     "elevation_m": 650,
-    "high": -1,
+    "high": 1,
     "low": -6,
     "code": 45,
     "label": {
@@ -420,27 +420,16 @@
     "precip_mm": 0.0,
     "inversion": true,
     "temps_3h": [
-     -4,
-     -6,
-     -6,
+     -3,
      -5,
-     -2,
-     -1,
-     -1,
-     -2
+     -6,
+     -4,
+     0,
+     1,
+     1,
+     -1
     ],
     "forecast": [
-     {
-      "date": "2027-01-03",
-      "high": 1,
-      "low": -6,
-      "code": 45,
-      "label": {
-       "en": "Fog",
-       "ir": "Tuman",
-       "ru": "Туман"
-      }
-     },
      {
       "date": "2027-01-04",
       "high": 0,
@@ -462,6 +451,17 @@
        "ir": "Kar",
        "ru": "Снег"
       }
+     },
+     {
+      "date": "2027-01-06",
+      "high": 2,
+      "low": -6,
+      "code": 3,
+      "label": {
+       "en": "Cloudy",
+       "ir": "Bulut",
+       "ru": "Облачно"
+      }
      }
     ]
    },
@@ -474,7 +474,7 @@
     },
     "elevation_m": 880,
     "high": 2,
-    "low": -9,
+    "low": -8,
     "code": 0,
     "label": {
      "en": "Clear",
@@ -484,27 +484,16 @@
     "precip_mm": 0.0,
     "inversion": false,
     "temps_3h": [
-     -5,
+     -4,
+     -7,
      -8,
-     -9,
-     -6,
+     -5,
      -1,
      2,
      1,
-     -2
+     -1
     ],
     "forecast": [
-     {
-      "date": "2027-01-03",
-      "high": 2,
-      "low": -8,
-      "code": 0,
-      "label": {
-       "en": "Clear",
-       "ir": "Achık",
-       "ru": "Ясно"
-      }
-     },
      {
       "date": "2027-01-04",
       "high": 0,
@@ -526,6 +515,17 @@
        "ir": "Kar",
        "ru": "Снег"
       }
+     },
+     {
+      "date": "2027-01-06",
+      "high": -2,
+      "low": -11,
+      "code": 3,
+      "label": {
+       "en": "Cloudy",
+       "ir": "Bulut",
+       "ru": "Облачно"
+      }
      }
     ]
    },
@@ -537,8 +537,8 @@
      "ru": "Токтогул"
     },
     "elevation_m": 1000,
-    "high": -6,
-    "low": -9,
+    "high": -3,
+    "low": -12,
     "code": 0,
     "label": {
      "en": "Clear",
@@ -548,27 +548,16 @@
     "precip_mm": 0.0,
     "inversion": true,
     "temps_3h": [
-     -8,
      -9,
-     -9,
-     -9,
-     -7,
-     -6,
-     -7,
-     -7
+     -11,
+     -12,
+     -10,
+     -5,
+     -3,
+     -4,
+     -6
     ],
     "forecast": [
-     {
-      "date": "2027-01-03",
-      "high": -3,
-      "low": -12,
-      "code": 0,
-      "label": {
-       "en": "Clear",
-       "ir": "Achık",
-       "ru": "Ясно"
-      }
-     },
      {
       "date": "2027-01-04",
       "high": 0,
@@ -589,6 +578,17 @@
        "en": "Snow",
        "ir": "Kar",
        "ru": "Снег"
+      }
+     },
+     {
+      "date": "2027-01-06",
+      "high": -1,
+      "low": -11,
+      "code": 2,
+      "label": {
+       "en": "Partly cloudy",
+       "ir": "Jarım-jartı bulut",
+       "ru": "Переменная облачность"
       }
      }
     ]
@@ -615,24 +615,13 @@
      -4,
      -6,
      -7,
-     -5,
+     -4,
      0,
      2,
-     1,
+     2,
      -1
     ],
     "forecast": [
-     {
-      "date": "2027-01-03",
-      "high": 2,
-      "low": -7,
-      "code": 0,
-      "label": {
-       "en": "Clear",
-       "ir": "Achık",
-       "ru": "Ясно"
-      }
-     },
      {
       "date": "2027-01-04",
       "high": 3,
@@ -654,6 +643,17 @@
        "ir": "Kar",
        "ru": "Снег"
       }
+     },
+     {
+      "date": "2027-01-06",
+      "high": 1,
+      "low": -6,
+      "code": 3,
+      "label": {
+       "en": "Cloudy",
+       "ir": "Bulut",
+       "ru": "Облачно"
+      }
      }
     ]
    },
@@ -665,7 +665,7 @@
      "ru": "Мерке"
     },
     "elevation_m": 700,
-    "high": 0,
+    "high": -2,
     "low": -10,
     "code": 0,
     "label": {
@@ -677,26 +677,15 @@
     "inversion": false,
     "temps_3h": [
      -7,
-     -9,
+     -10,
      -10,
      -8,
+     -4,
+     -2,
      -3,
-     0,
-     -1,
-     -4
+     -5
     ],
     "forecast": [
-     {
-      "date": "2027-01-03",
-      "high": -2,
-      "low": -10,
-      "code": 0,
-      "label": {
-       "en": "Clear",
-       "ir": "Achık",
-       "ru": "Ясно"
-      }
-     },
      {
       "date": "2027-01-04",
       "high": -2,
@@ -717,6 +706,17 @@
        "en": "Snow",
        "ir": "Kar",
        "ru": "Снег"
+      }
+     },
+     {
+      "date": "2027-01-06",
+      "high": -3,
+      "low": -12,
+      "code": 2,
+      "label": {
+       "en": "Partly cloudy",
+       "ir": "Jarım-jartı bulut",
+       "ru": "Переменная облачность"
       }
      }
     ]
@@ -739,7 +739,7 @@
      "ru": "Нуржан"
     },
     "aqi": 225,
-    "pm25": 149.4,
+    "pm25": 149.7,
     "category": "very-unhealthy",
     "label": {
      "en": "Very unhealthy",
@@ -756,13 +756,13 @@
      "ir": "Talas",
      "ru": "Талас"
     },
-    "aqi": 146,
-    "pm25": 53.7,
-    "category": "sensitive",
+    "aqi": 153,
+    "pm25": 58.8,
+    "category": "unhealthy",
     "label": {
-     "en": "Unhealthy for sensitive groups",
-     "ir": "Sezgich adamdarga ziyan",
-     "ru": "Вредно для чувствительных групп"
+     "en": "Unhealthy",
+     "ir": "Den sooluk üchün ziyan",
+     "ru": "Вредно"
     },
     "heating_season": true,
     "inversion": false
@@ -774,8 +774,8 @@
      "ir": "Iyık Janyl",
      "ru": "Ийык Джаныл"
     },
-    "aqi": 156,
-    "pm25": 62.2,
+    "aqi": 188,
+    "pm25": 108.7,
     "category": "unhealthy",
     "label": {
      "en": "Unhealthy",
@@ -794,10 +794,10 @@
    "ru": "Ежедневная сводка Ирадэнерго по водохранилищу"
   },
   "toktogul": {
-   "storage_km3": 12.97,
+   "storage_km3": 12.9,
    "total_km3": 19.0,
-   "fill_pct": 68.3,
-   "change_mcm": -69,
+   "fill_pct": 67.9,
+   "change_mcm": -67,
    "trend": "drawing-down",
    "trend_label": {
     "en": "Drawing down",
@@ -857,7 +857,7 @@
      "ir": "Achık",
      "ru": "Открыто"
     },
-    "high": -3,
+    "high": -2,
     "low": -12,
     "snow": false
    },
@@ -875,7 +875,7 @@
      "ir": "Chınjır je kıshkı döñgölök",
      "ru": "Цепи или зимние шины"
     },
-    "high": -7,
+    "high": -6,
     "low": -16,
     "snow": false
    },
@@ -893,7 +893,7 @@
      "ir": "Kıshka jabık",
      "ru": "Закрыто на зиму"
     },
-    "high": -11,
+    "high": -10,
     "low": -20,
     "snow": false
    },
@@ -911,7 +911,7 @@
      "ir": "Chınjır je kıshkı döñgölök",
      "ru": "Цепи или зимние шины"
     },
-    "high": -14,
+    "high": -13,
     "low": -23,
     "snow": false
    },
@@ -929,7 +929,7 @@
      "ir": "Chınjır je kıshkı döñgölök",
      "ru": "Цепи или зимние шины"
     },
-    "high": -14,
+    "high": -13,
     "low": -23,
     "snow": false
    },
@@ -947,7 +947,7 @@
      "ir": "Kıshka jabık",
      "ru": "Закрыто на зиму"
     },
-    "high": -15,
+    "high": -14,
     "low": -24,
     "snow": false
    },
@@ -965,7 +965,7 @@
      "ir": "Chınjır je kıshkı döñgölök",
      "ru": "Цепи или зимние шины"
     },
-    "high": -11,
+    "high": -10,
     "low": -20,
     "snow": false
    },
@@ -983,7 +983,7 @@
      "ir": "Kıshka jabık",
      "ru": "Закрыто на зиму"
     },
-    "high": -14,
+    "high": -13,
     "low": -23,
     "snow": false
    },
@@ -1001,7 +1001,7 @@
      "ir": "Kıshka jabık",
      "ru": "Закрыто на зиму"
     },
-    "high": -15,
+    "high": -14,
     "low": -24,
     "snow": false
    }
@@ -1058,69 +1058,6 @@
    "ir": "Irad Gidromet; Avtojol patrul korpusu; Irad Temir Jolu; Talas aeroterminalı; Iradenergo; Talas Suu; Nurzhan Vodokanalı",
    "ru": "Ирадгидромет; Корпус дорожного патруля; Ирад Темир Жолу; Аэровокзал Талас; Ирадэнерго; Талас Суу; Нуржанский водоканал"
   },
-  "list": [
-   {
-    "id": "main-20261230-talas",
-    "kind": "main",
-    "start": "2026-12-30T07:30+06:00",
-    "end": "2026-12-31T09:00+06:00",
-    "places": [
-     "talas"
-    ],
-    "source": {
-     "en": "Talas Suu",
-     "ir": "Talas Suu",
-     "ru": "Талас Суу"
-    },
-    "title": {
-     "en": "Burst water main in Talas",
-     "ir": "Talas: suu tüttügü jarıldı",
-     "ru": "Порыв водовода в Таласе"
-    },
-    "notice": {
-     "en": "Talas Suu: a water main burst in the night frost on Vokzal St. (Station District). Water is off in nearby houses until about 09:00, 31 Dec; buses 4 and 10 are diverted.",
-     "ir": "Talas Suu: tünkü suukta Vokzal St. (Vokzal rayonu) suu tüttügü jarıldı. Jakın üylördö 31.12, 09:00 chamasına cheyin suu jok; 4, 10-avtobustar aylanıp jüröt.",
-     "ru": "Талас Суу: ночью из-за мороза прорвало водовод (Vokzal St., Привокзальный район). Воды в соседних домах не будет примерно до 09:00 31 декабря; автобусы 4, 10 идут в объезд."
-    },
-    "lines": {
-     "water": {
-      "en": "Burst main on Vokzal St. (Station District) at 07:30. Water is off in the nearby houses until about 09:00, 31 Dec; a water tanker stands by. The street is dug up.",
-      "ir": "Saat 07:30de Vokzal St. (Vokzal rayonu) suu tüttügü jarıldı. Jakın üylördö 31.12, 09:00 chamasına cheyin suu jok; suu tashuuchu mashina turat.",
-      "ru": "В 07:30 прорвало водовод (Vokzal St., Привокзальный район). Воды в соседних домах не будет примерно до 09:00 31 декабря; дежурит водовоз. Улица перекопана."
-     },
-     "bus": {
-      "en": "Burst water main on Vokzal St.: buses 4 and 10 are diverted and do not stop in Station District until about 09:00, 31 Dec.",
-      "ir": "Vokzal St. suu tüttügü jarıldı: 4, 10-avtobustar aylanıp jüröt, Vokzal rayonu toktobojt.",
-      "ru": "Порыв водовода (Vokzal St.): автобусы 4, 10 идут в объезд и не останавливаются в районе «Привокзальный район»."
-     }
-    },
-    "water": [
-     {
-      "city": "talas",
-      "area": {
-       "en": "Station District",
-       "ir": "Vokzal rayonu",
-       "ru": "Привокзальный район"
-      },
-      "streets": "Vokzal St.",
-      "from": "2026-12-30 07:30",
-      "to": "2026-12-31 09:00"
-     }
-    ],
-    "bus": {
-     "routes": [
-      "4",
-      "10"
-     ],
-     "stop": "stationd",
-     "text": {
-      "en": "Burst water main on Vokzal St.: buses 4 and 10 are diverted and do not stop in Station District until about 09:00, 31 Dec.",
-      "ir": "Vokzal St. suu tüttügü jarıldı: 4, 10-avtobustar aylanıp jüröt, Vokzal rayonu toktobojt.",
-      "ru": "Порыв водовода (Vokzal St.): автобусы 4, 10 идут в объезд и не останавливаются в районе «Привокзальный район»."
-     }
-    },
-    "state": "ended"
-   }
-  ]
+  "list": []
  }
 }
